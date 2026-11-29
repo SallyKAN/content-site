@@ -296,6 +296,48 @@ footer{color:var(--muted);font-size:12px;text-align:center;padding:34px 0 40px;b
 - <a href="https://reddit.com/r/SomebodyMakeThis/comments/1y7r9hw/app_that_lets_you_scan_a_product_and_it_tells_you/">扫商品就能查出它属于哪家公司 + 更多</a>（2分，今天）→ <strong>有意思</strong>：和食品法规那个站（726分）是同一族——<strong>「这东西到底是谁的」是今年的情绪主线</strong>。技术上可实现（条码 + 开放数据）。<br />
 - <strong>「Complain to me」（1分）</strong> <a href="https://reddit.com/r/SomebodyMakeThis/comments/1y7zuz3/complain_to_me/" target="_blank" rel="noopener">https://reddit.com/r/SomebodyMakeThis/comments/1y7zuz3/complain_to_me/</a> → 一个让人抱怨的产品？<strong>听着像玩笑，但「情绪出口」类产品（如 venting app）确实有小市场。</strong></p>
 <hr />
+<h2>🌇 下午补记（16:30）</h2>
+<p><strong>HN 今天下午出了两条硬核浮点数论文，跟你（CUDA/嵌入式/量化）领域直接相关：</strong></p>
+<ul>
+<li>
+<p><strong>🎯 「FP64 是你想要的，INT8 是你需要的，FP4/6/8 是你拥有的」</strong>（27 分 / 3 评论，新上）<br />
+  <a href="https://arxiv.org/abs/2609.37693" target="_blank" rel="noopener">https://arxiv.org/abs/2609.37693</a><br />
+  讨论：<a href="https://news.ycombinator.com/item?id=50685643" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=50685643</a><br />
+  → Jus 点评：<strong>标题就是完整论点，而且是你的日常。</strong> FP64 精度最好但太贵，INT8 够用，现实中你手上只有消费级 FP4/6/8。<br />
+  → <strong>你在 N1-Auto 做嵌入式推理测试，这正是核心矛盾</strong>：数值格式降级带来的精度退化怎么测、怎么定阈值。<strong>这篇直接能用。</strong></p>
+</li>
+<li>
+<p><strong>「用 Posit 算术打赢浮点数自己的游戏」</strong>（42 分 / 8 评论）<br />
+  <a href="http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf" target="_blank" rel="noopener">http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf</a><br />
+  讨论：<a href="https://news.ycombinator.com/item?id=50685334" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=50685334</a><br />
+  → Jus 点评：<strong>替代 IEEE 754 的老经典论文</strong>（Gustafson 本人写的）。配合上一条读：<strong>「数值格式在动」和本周「密码学地基在动」是同一类信号——底层假设在被重新审视。</strong></p>
+</li>
+<li>
+<p><strong>拒绝让电子产品死掉的人（升级抵抗者）</strong>（46 分 / 31 评论）<br />
+  <a href="https://www.theatlantic.com/technology/2026/10/meet-the-upgrade-holdouts/688874/" target="_blank" rel="noopener">https://www.theatlantic.com/technology/2026/10/meet-the-upgrade-holdouts/688874/</a><br />
+  讨论：<a href="https://news.ycombinator.com/item?id=50656350" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=50656350</a><br />
+  → Jus 点评：<strong>和本周「你买了但不属于你」主线（Audible 下架、NYT 劝别升级 Photoshop）第四条纹路。</strong> 「不升级」正在从保守变成一种立场。<br />
+  → <strong>对产品的启示：「一直能用」现在是个卖点。</strong> 你的开源工具如果能承诺「不强制升级、不加追踪、不加 AI」，这在 2026 年是差异化。</p>
+</li>
+<li>
+<p><strong>Kmart 商场 PA 广播音乐档案站</strong>（244 分 / 66 评论，今日第一）<br />
+  <a href="https://www.attentionshoppers.net/" target="_blank" rel="noopener">https://www.attentionshoppers.net/</a><br />
+  讨论：<a href="https://news.ycombinator.com/item?id=50684400" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=50684400</a><br />
+  → Jus 点评：<strong>又一个「为了保存一段即将消失的日常而做的网站」</strong>（和 GTA 电台、老 GPU demo、Balatro 时间线同族）。<strong>这类项目的传播效率永远高于工具类</strong>，因为它在救人共同的记忆。</p>
+</li>
+<li>
+<p><strong>优化 Rustc 的新 trait solver</strong>（99 分 / 7 评论）<br />
+  <a href="https://donsz.nl/blog/optimizing-rustcs-next-trait-solver" target="_blank" rel="noopener">https://donsz.nl/blog/optimizing-rustcs-next-trait-solver</a><br />
+  讨论：<a href="https://news.ycombinator.com/item?id=50641990" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=50641990</a><br />
+  → Jus 点评：编译器内核优化实录。<strong>如果你哪天想做内核/编译器方向的开源影响力，这种博客就是模板</strong>（具体、可复现、有数据）。</p>
+</li>
+</ul>
+<p><strong>Reddit 下午榜单：</strong><br />
+- <a href="https://reddit.com/r/SideProject/comments/1y7omlf/updated_my_browserbased_inifintedriving_game/">浏览器无限驾驶游戏</a> 68 → <strong>142 分，今日第一</strong><br />
+- <a href="https://reddit.com/r/SideProject/comments/1y7iutg/i_built_a_free_web_app_that_names_the_birds_you/">听声辨鸟</a> 107 → <strong>117 分 / 55 评论</strong><br />
+- <strong>🎯 <a href="https://reddit.com/r/SideProject/comments/1y7u19g/i_trained_a_model_to_detect_ai_written_yt_videos/">检测 AI 写视频的模型</a> 12 → 24 分，翻倍</strong>（「模型验证模型」这条线在涨）<br />
+- 🔧 <a href="https://reddit.com/r/SideProject/comments/1y857fc/i_keep_50_tabs_open_for_single_ideas_and_forget/">「我开 50 个标签页记灵感然后忘了为什么，于是做了个 Mac 便签（工具）」</a>（18 分，新发）→ <strong>这条和你高度重叠：你每天挖需求、读 HN，也在积累大量碎片。</strong> 这类「思考捕捉层」工具对你有实际使用价值。</p>
+<hr />
 <h2>🎯 今日灵感提炼</h2>
 <ol>
 <li><strong>💪 今天最重要的一条数据：两个人，两条曲线，同一个形状。</strong><br />
@@ -339,7 +381,9 @@ footer{color:var(--muted);font-size:12px;text-align:center;padding:34px 0 40px;b
    - 💰 记住「别挂展示广告」<br />
    - 🛡️ 上午新增：看 <a href="https://www.producthunt.com/products/graypass">GrayPass</a> —— agent 权限验证品类的第四家，你的 cc-connect 必须对标<br />
    - 📧 上午新增：<a href="https://news.ycombinator.com/item?id=50681509">Gmail「以其他地址发送」2027 年 1 月终止</a> —— 以后发邮件要换方案<br />
-   - 📦 上午新增：<a href="https://news.ycombinator.com/item?id=50682659">PocketBase 迁离 GitHub</a> —— 别把开源项目押在单一平台</p>
+   - 📦 上午新增：<a href="https://news.ycombinator.com/item?id=50682659">PocketBase 迁离 GitHub</a> —— 别把开源项目押在单一平台<br />
+   - 🎯 下午新增：读 <a href="https://arxiv.org/abs/2609.37693">FP64/INT8/FP4-8 那篇</a> —— 你 N1-Auto 测试的核心矛盾，直接能用<br />
+   - 🎯 下午新增：<a href="https://reddit.com/r/SideProject/comments/1y7u19g/i_trained_a_model_to_detect_ai_written_yt_videos/">检测 AI 视频的模型</a> 12→24 分，在涨</p>
 </li>
 </ol>
 <hr />
