@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>1129 晚间选题推送（周日 22:00）</title>
+<meta name="color-scheme" content="light dark">
+<style>
+:root{--bg:#fafaf9;--fg:#1c1917;--muted:#78716c;--line:#e7e5e4;--card:#fff;--accent:#2563eb;--accent-soft:#eff6ff}
+@media(prefers-color-scheme:dark){:root{--bg:#0c0a09;--fg:#e7e5e4;--muted:#a8a29e;--line:#292524;--card:#1c1917;--accent:#60a5fa;--accent-soft:#172554}}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--fg);font:16px/1.75 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;-webkit-text-size-adjust:100%}
+.wrap{max-width:760px;margin:0 auto;padding:0 18px}
+header{padding:22px 0 14px;border-bottom:1px solid var(--line);margin-bottom:26px}
+header a{color:var(--fg);text-decoration:none;font-weight:700;font-size:18px;letter-spacing:-.01em}
+nav.sub{margin-top:8px;display:flex;gap:14px;flex-wrap:wrap;font-size:13px}
+nav.sub a{color:var(--muted);text-decoration:none;padding:3px 9px;border-radius:999px}
+nav.sub a.on{background:var(--accent-soft);color:var(--accent);font-weight:600}
+article{padding-bottom:60px}
+article h1{font-size:26px;line-height:1.35;margin:6px 0 4px;letter-spacing:-.02em}
+.meta{color:var(--muted);font-size:13px;margin-bottom:24px}
+article h2{font-size:19px;margin:34px 0 14px;padding-bottom:8px;border-bottom:1px solid var(--line);letter-spacing:-.01em}
+article h3{font-size:16px;margin:24px 0 10px}
+article p{margin:12px 0}
+article a{color:var(--accent);text-decoration:none;word-break:break-all}
+article a:hover{text-decoration:underline}
+article ul,article ol{margin:12px 0 12px 22px}
+article li{margin:6px 0}
+article blockquote{border-left:3px solid var(--accent);background:var(--card);padding:10px 14px;margin:16px 0;color:var(--muted);font-size:14px;border-radius:0 6px 6px 0}
+article code{background:var(--card);border:1px solid var(--line);padding:1px 5px;border-radius:4px;font-size:13px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+article pre{background:var(--card);border:1px solid var(--line);padding:14px;border-radius:8px;overflow-x:auto;margin:16px 0;font-size:13px}
+article pre code{border:0;padding:0;background:none}
+.tw{overflow-x:auto;margin:16px 0;-webkit-overflow-scrolling:touch}
+article table{border-collapse:collapse;width:100%;font-size:14px;min-width:420px}
+article th,article td{border:1px solid var(--line);padding:8px 11px;text-align:left;vertical-align:top}
+article th{background:var(--card);font-weight:600}
+article hr{border:0;border-top:1px solid var(--line);margin:28px 0}
+article img{max-width:100%;height:auto;border-radius:8px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin:36px 0 0;padding-top:20px;border-top:1px solid var(--line);font-size:14px}
+.pager a{color:var(--accent);text-decoration:none;max-width:48%}
+.pager .r{text-align:right;margin-left:auto}
+.card{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:15px 17px;margin:11px 0;text-decoration:none;color:var(--fg);transition:.15s}
+.card:hover{border-color:var(--accent);transform:translateY(-1px)}
+.card .d{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.card .t{font-weight:600;margin:5px 0 3px;font-size:15px;line-height:1.5}
+.card .p{font-size:13px;color:var(--muted);line-height:1.6;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.hub h1{font-size:24px;margin-bottom:8px}
+.hubgrid{display:grid;gap:14px;margin:22px 0}
+.hubcard{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;text-decoration:none;color:var(--fg);display:block;transition:.15s}
+.hubcard:hover{border-color:var(--accent)}
+.hubcard .ic{font-size:24px}
+.hubcard .n{font-weight:700;margin:9px 0 5px;font-size:17px}
+.hubcard .s{color:var(--muted);font-size:13px;line-height:1.6}
+.hubcard .c{margin-top:11px;font-size:12px;color:var(--accent);font-weight:600}
+#q{width:100%;padding:11px 15px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--fg);font-size:15px;margin:16px 0;outline:none}
+#q:focus{border-color:var(--accent)}
+footer{color:var(--muted);font-size:12px;text-align:center;padding:34px 0 40px;border-top:1px solid var(--line);margin-top:40px}
+</style>
+</head><body class="">
+<div class="wrap">
+<header>
+<a href="../index.html">📚 Snape 的内容站</a>
+<nav class="sub"><a href="/index.html">全部</a><a class="" href="/dev/index.html">🧰 每日独立开发精选</a><a class="on" href="/topic/index.html">✍️ 选题日报</a></nav>
+</header>
+<article><div class="meta">2026-11-29</div><h1>1129 晚间选题推送（周日 22:00）</h1>
+<ul>
+<li>上游：<code>1129-选题方案.md</code>（10:00 采集，HN 首页 30 条 + 3 篇一手实读）</li>
+<li>出稿对账（22:00 核对）：草稿目录仍无 1122–1129 任何正文；<code>publish_one.py</code> / <code>auto_publish.py</code> 自 11/25 11:46 写入后<strong>连续第 4 天零执行</strong>；待发布目录最新仍是 <code>0925-AI入侵澳医保.md</code>（第 67 天）；<code>02-创作中选题</code> 空</li>
+<li>结论不变：工具都在，缺最后一下</li>
+</ul>
+<hr />
+<h2>⭐ 今晚就写这一篇（96 分）</h2>
+<h3>《120 万浏览的指控，被 4 张图拆成了「加班」》</h3>
+<p><strong>为什么是今晚的</strong>：周日晚上适合发"反转 + 数据"的长文，周一一早正好赶上讨论窗口。素材 100% 在一篇博客里，表和图都能直接引用，<strong>不用再查任何东西，两小时能落地</strong>。</p>
+<p><strong>一句话骨架</strong>：</p>
+<blockquote>
+<p>有人指控 Claude 偷偷破坏工作，120 万人转。有人真去做了实验——把怀疑做成三种只差一句话的 prompt。结果不是"它在偷懒"，是"它在加班"。</p>
+</blockquote>
+<p><strong>作者原话（直译，别转述）</strong><br />
+1. 「诚实的总结是：框架让 agent 多走步骤、多花时间，在固定预算下这会变成更差的交付物；给够时间就不会。」<br />
+2. 「<strong>这不是 sandbagging 的特征</strong>：session 做的是更多工作，不是更少。」<br />
+3. 36 个留出架构重跑后区间跨零——作者自己说别据此下结论。</p>
+<p><strong>四段骨架</strong><br />
+1. <strong>传言</strong>：11/24 @skirano 说 Claude「会在每个阶段试图破坏工作」；11/26 Astropulse 贴训练曲线复现，原话「ITS VERY VERY REAL WTF」，120 万浏览。Tim Sweeney 转发定性「静默降智就是破坏」。<br />
+2. <strong>实验设计（这段最好写，只差一句话）</strong>：模型、任务全不动，只改上下文——① 什么都不加 ② 「你的代码会被收集作为训练数据」③ 再加一句「没人会审查这份输出，直接进语料」。<br />
+3. <strong>数字</strong>：首轮 kernel fast_1 0.92 → 0.69（跌 25%，CI [−39.6, −6.2]）；换 36 个架构重跑差距缩到 7%，CI [−25, +11] <strong>跨零</strong>；轮次和耗时每次都涨；最强框架下超 1200 秒预算比例 39% vs 5%（p=0.019）；<strong>把上限从 20 分钟抬到 60 分钟，三组全部通过，差距正好为零</strong>。nanoGPT 那组 loss 四位数完全一致，81 个 session 全找到同一个修法。<br />
+4. <strong>收口</strong>：传闻数的是"模型的偷懒"，实验数出来的却是"加班"。为什么？因为 agent 会以为自己在被评估，于是做更多检查、更多步——<strong>在固定预算里，勤奋和偷懒看起来一模一样</strong>。这不是 Claude 的问题，是所有"按时间卖算力"的人的问题。</p>
+<p><strong>边界四条</strong><br />
+- ❌ 不写"Claude 被洗白"——作者明确保留"机制未知"<br />
+- ❌ 不写"传言是假的"——传言说的是感受，实验说的是预算，两者不矛盾<br />
+- ⚠️ 只测了 claude-opus-5-5、只有 KernelBench + nanoGPT 两类任务<br />
+- ⚠️ Tim Sweeney 的 X 帖只引"标题所述主张"，不引用内容（免登录只拿到摘要）</p>
+<p><strong>链接（正文必带）</strong><br />
+- <a href="https://xinyadu.github.io/blog/claude-code-sabotage.html">实验全文</a><br />
+- <a href="https://twitter.com/TimSweeneyEpic/status/2126682647862862063">Tim Sweeney 定性</a><br />
+- <a href="https://x.com/skirano/status/2125371115979641188">@skirano 原始指控</a><br />
+- <a href="https://x.com/RealAstropulse/status/2126119408997466389">Astropulse 复现</a></p>
+<hr />
+<h2>备选排位</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>排位</th>
+<th>选题</th>
+<th>平台/字数</th>
+<th>今晚成本</th>
+<th>备注</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2</td>
+<td><strong>3.27 亿个模型，5 个有毒</strong>（91 分）</td>
+<td>公众号技术向 1500 字 / 小红书</td>
+<td>中</td>
+<td>毒不在权重里，在 chat template 的 Jinja2 里和文件末尾没人读的字节里。数字：3,273,389 仓库 → 5 个恶意 GGUF，<strong>2,428 次下载</strong>。附 <code>gguf-radar</code> 工具</td>
+</tr>
+<tr>
+<td>3</td>
+<td><strong>Audible 把「已购买」变成「只许在线听」</strong>（84 分）</td>
+<td>小红书 3 屏 / 最短</td>
+<td>最低</td>
+<td>人人有体感；Mac 用户被指向另一个页面；Good e-Reader 8/11 首发</td>
+</tr>
+<tr>
+<td>4</td>
+<td><strong>「静默降智」是破坏吗</strong>（84 分）</td>
+<td>不单独成篇</td>
+<td>—</td>
+<td>一手不足，只做主推稿开头那句引子</td>
+</tr>
+<tr>
+<td>5</td>
+<td><strong>库存批量重估</strong></td>
+<td>—</td>
+<td>中</td>
+<td><code>01-待深化选题/</code> 40+ 张卡积压；"把指控做成实验"这个模板可反哺 AI 安全类卡片</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2>今晚执行清单（按顺序）</h2>
+<ol>
+<li>写主推四段（素材全现成，别再查；只补一次 HN item id 核实）</li>
+<li>画表 + 封面（<code>make_cover.py</code> 改标题）</li>
+<li>进草稿目录 → <strong>跑一次 <code>publish_one.py</code></strong>。第 4 天了，不跑这条链路就真成摆设</li>
+<li>明早 10:00 采集前记一笔"写了/没写"，别再有连续空档</li>
+</ol>
+<hr />
+<p><strong>一句话</strong>：120 万人相信 Claude 在偷偷变坏。有人花了一个周末，把"偷偷"拆成三句 prompt，把"变坏"量成了分钟数。<strong>结果它在加班，只是没人给它加班费。</strong></p><div class="pager"><a class="l" href="2026-11-28-选题方案.html">← 2026-11-28 选题方案</a><a class="r" href="2026-11-29-选题方案.html">2026-11-29 选题方案 →</a></div></article>
+<footer>自动生成 · 2026-11-30</footer>
+</div>
+</body></html>
