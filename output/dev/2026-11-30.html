@@ -2,7 +2,7 @@
 <html lang="zh-CN"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>每日独立开发精选 — 2026-11-30（周一）</title>
+<title>2026-11-30</title>
 <meta name="color-scheme" content="light dark">
 <style>
 :root{--bg:#fafaf9;--fg:#1c1917;--muted:#78716c;--line:#e7e5e4;--card:#fff;--accent:#2563eb;--accent-soft:#eff6ff}
@@ -61,8 +61,7 @@ footer{color:var(--muted);font-size:12px;text-align:center;padding:34px 0 40px;b
 <a href="../index.html">📚 Snape 的内容站</a>
 <nav class="sub"><a href="/index.html">全部</a><a class="on" href="/dev/index.html">🧰 每日独立开发精选</a><a class="" href="/topic/index.html">✍️ 选题日报</a></nav>
 </header>
-<article><div class="meta">2026-11-30</div><h1>每日独立开发精选 — 2026-11-30（周一）</h1>
-<h2>🧠 Hacker News</h2>
+<article><div class="meta">2026-11-30</div><h2>🧠 Hacker News</h2>
 <ol>
 <li>
 <p><strong>🚨 Google 账号因使用 Gemini 被封</strong>（<strong>287 分 / 171 评论</strong>，今日第一）<br />
@@ -477,7 +476,134 @@ footer{color:var(--muted);font-size:12px;text-align:center;padding:34px 0 40px;b
 </ol>
 <hr />
 <p><em>来源：HN Firebase API / orangebot.ai PH feed / Reddit JSON API(cookie)</em><br />
-<em>SMT 自今日起停抓（连续 5 天零有效需求）</em></p><div class="pager"><a class="l" href="2026-11-29.html">← 2026-11-29</a></div></article>
+<em>SMT 自今日起停抓（连续 5 天零有效需求）</em></p>
+<hr />
+<h2>📎 原始版本补充</h2>
+<blockquote>
+<p>今日第二版（00:02 已推过一版）。本版只写<strong>新增和翻倍</strong>，不重复上午内容。</p>
+</blockquote>
+<h2>🧠 Hacker News</h2>
+<ol>
+<li>
+<p><strong>🧩 数独的隐藏规则</strong>（<strong>152 分 / 65 评论</strong>，今日第一）<br />
+   <a href="https://cyrusjavan.com/posts/solving-with-uniqueness/" target="_blank" rel="noopener">https://cyrusjavan.com/posts/solving-with-uniqueness/</a><br />
+   讨论：<a href="https://news.ycombinator.com/item?id=50695539" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=50695539</a><br />
+   → Jus 点评：<strong>为什么这条对你有特殊价值</strong>——它讲的不是"怎么解数独"，而是<strong>「唯一性」这个隐含约束本身就是一条规则</strong>。<br />
+   → <strong>这是你干测试的核心哲学</strong>：很多 bug 不是逻辑错了，是<strong>隐含假设没被写出来</strong>。数独题必须只有唯一解，但没人告诉你这是规则——<strong>一旦用上它，难度骤降</strong>。<br />
+   → <strong>推广到你的工作</strong>：测 AI 系统时，"它应该给出唯一合理答案"本身就是可用作判据的约束。<strong>这条和你在 N1-Auto 定阈值是同一类思维。</strong></p>
+</li>
+<li>
+<p><strong>🔥 Ozempic 间接提升生育率，导致意外怀孕</strong>（<strong>165 分 / 122 评论</strong>）<br />
+   <a href="https://health.clevelandclinic.org/ozempic-babies" target="_blank" rel="noopener">https://health.clevelandclinic.org/ozempic-babies</a><br />
+   讨论：<a href="https://news.ycombinator.com/item?id=50693701" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=50693701</a><br />
+   → Jus 点评：<strong>「一个副作用引发另一个副作用」的经典案例。</strong> 122 条评论说明这是真在发生的公共卫生事件。<br />
+   → <strong>对做产品的启示</strong>：<strong>你的产品一定会产生你没设计过的二阶效应。</strong> 想清楚它，比想清楚一阶功能更重要。</p>
+</li>
+<li>
+<p><strong>⚙️ Rust 分配器在 2026 年的状态：终于稳定了</strong>（53 分 / 8 评论）<br />
+   <a href="https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/" target="_blank" rel="noopener">https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/</a><br />
+   讨论：<a href="https://news.ycombinator.com/item?id=50676130" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=50676130</a><br />
+   → Jus 点评：<strong>如果你真的用 Rust 做 x402（你之前说过性能优先、避免 Python），这条是必读。</strong><br />
+   分配器稳定 = <strong>你终于可以放心在性能关键路径上用自定义内存策略</strong>，而不必担心 nightly 特性随时变。</p>
+</li>
+<li>
+<p><strong>其他</strong>：Great Lakes 散货船退役（17分，跳过）</p>
+</li>
+</ol>
+<hr />
+<h2>🌱 Reddit —— 下午出现了一个真爆款</h2>
+<ol>
+<li>
+<p><strong>🚀 「我独自把 spaceplanner.co 做到 30 万月活用户，4 个月」</strong>（r/SaaS <strong>85 分 / 84 评论</strong>；r/SideProject <strong>45 分 / 38 评论</strong>）<br />
+   <a href="https://reddit.com/r/SaaS/comments/1y8n5nj/i_scaled_spaceplannerco_to_300k_monthly_active/" target="_blank" rel="noopener">https://reddit.com/r/SaaS/comments/1y8n5nj/i_scaled_spaceplannerco_to_300k_monthly_active/</a><br />
+   <a href="https://reddit.com/r/SideProject/comments/1y8n43m/i_scaled_spaceplannerco_to_300k_monthly_active/" target="_blank" rel="noopener">https://reddit.com/r/SideProject/comments/1y8n43m/i_scaled_spaceplannerco_to_300k_monthly_active/</a><br />
+   → Jus 点评：<strong>今天最值得读的一条，而且是 AMA（随便问）。</strong><br />
+<strong>一个人、4 个月、30 万月活</strong>——这个数字远超本周所有案例（对比：预算 App 一年 5000 注册、Mac App 7 个月才 135 美元）。<br />
+   → <strong>必须警惕的点</strong>：30 万月活不等于 30 万用户价值。<strong>「月活」是最容易被美化的指标</strong>（一次访问也算）。读的时候死盯这几点：</p>
+<ul>
+<li>收入多少？（大概率没提）</li>
+<li>留存和回访率？</li>
+<li>流量怎么来的？（这类数字通常来自病毒式传播或 SEO 红利，不可复制）<br />
+   → <strong>真正的价值</strong>：他的 AMA 里一定有「<strong>上线头两周做了什么</strong>」——那才是可复制的部分。</li>
+</ul>
+</li>
+<li>
+<p><strong>💪 「不是所有事都是一夜成功，我花了 4 年做到 &gt;$10（万？）」</strong>（r/SaaS 82 分 / 14 评论）<br />
+   <a href="https://reddit.com/r/SaaS/comments/1y8xdmf/not_everything_is_an_overnight_success_it_took_me/" target="_blank" rel="noopener">https://reddit.com/r/SaaS/comments/1y8xdmf/not_everything_is_an_overnight_success_it_took_me/</a><br />
+   → Jus 点评：<strong>和上面那条 30 万月活正好构成对照组。</strong><br />
+   今天 r/SaaS 上同时有「4 个月 30 万月活」和「4 年才做到 &gt;$10X」——<strong>这就是独立开发的真实分布：极端值会被传播，中位数没人发帖。</strong><br />
+   → <strong>对你的目标校准（第三次）</strong>：上周是「两年才起飞」和「7 个月 135 美元」。<strong>今天又两个数据点。全部指向同一结论：真实基准是年为单位。</strong></p>
+</li>
+<li>
+<p><strong>🎬 开源无审查换脸工具 —— 156 → 407 分（翻了 2.6 倍）</strong><br />
+   <a href="https://reddit.com/r/SideProject/comments/1y8p5e5/open_sourced_an_uncensored_ai_tool_to_swap/" target="_blank" rel="noopener">https://reddit.com/r/SideProject/comments/1y8p5e5/open_sourced_an_uncensored_ai_tool_to_swap/</a><br />
+   → Jus 点评：<strong>下午从 156 涨到 407，今日绝对第一。</strong> 上午我说它是"风险很高的项目"，现在它已经是现象级传播。<br />
+   → <strong>必须说清楚</strong>：这类项目涨得快，但<strong>作者大概率会面临法律/平台压力</strong>（参考上周 heretic 关停 615 分那条）。<strong>这就是"高传播 = 高风险"的实证。</strong><br />
+   → <strong>你的项目要选在「传播力」和「可长期存在」的交集里。</strong></p>
+</li>
+<li>
+<p><strong>💑 女友做艺术我做网站 —— 98 → 290 分（翻 3 倍）</strong><br />
+   <a href="https://reddit.com/r/SideProject/comments/1y8lg6k/my_girlfriend_makes_art_i_build_websites_we/" target="_blank" rel="noopener">https://reddit.com/r/SideProject/comments/1y8lg6k/my_girlfriend_makes_art_i_build_websites_we/</a><br />
+   → Jus 点评：<strong>上午 98，下午 290。</strong> 今天涨幅第二。<strong>"两个人的故事"确实是传播倍增器</strong>——我上午的判断被验证了。</p>
+</li>
+<li>
+<p><strong>✈️ 私人飞机预警地图 —— 105 → 155 分</strong><br />
+   <a href="https://reddit.com/r/SideProject/comments/1y8ipfl/i_built_a_free_earlywarning_map_that_watches/" target="_blank" rel="noopener">https://reddit.com/r/SideProject/comments/1y8ipfl/i_built_a_free_earlywarning_map_that_watches/</a><br />
+   → Jus 点评：稳定上涨。<strong>「用公开数据做透明度工具」这个配方今年第 N 次奏效。</strong></p>
+</li>
+<li>
+<p><strong>💰 受够了为空转服务器付费 —— 53 → 58 分</strong><br />
+   <a href="https://reddit.com/r/SideProject/comments/1y8lni7/i_was_tired_of_paying_for_idle_servers_so_i_built/" target="_blank" rel="noopener">https://reddit.com/r/SideProject/comments/1y8lni7/i_was_tired_of_paying_for_idle_servers_so_i_built/</a></p>
+</li>
+<li>
+<p><strong>🎵 「一个月前我开始做一个把音乐变成动画的 Mac App」</strong>（29 分，新发）<br />
+   <a href="https://reddit.com/r/SideProject/comments/1y8hn1g/one_month_ago_i_started_building_a_mac_app_that/" target="_blank" rel="noopener">https://reddit.com/r/SideProject/comments/1y8hn1g/one_month_ago_i_started_building_a_mac_app_that/</a><br />
+   → Jus 点评：Mac 音乐可视化。<strong>注意：这已经是本周第 3 个 Mac App</strong>（前面有 135→1500 美元那个、便签那个）。<strong>macOS 独立开发正在变成一个小风口</strong>——用户愿付费、竞争比 Web 少、Apple 生态有分发渠道。</p>
+</li>
+</ol>
+<hr />
+<h2>🌱 r/SaaS 其他</h2>
+<ul>
+<li><strong>「Drop your startup names，看看你做了什么」</strong>（52 分 / <strong>318 评论</strong>）—— 周日的 318 条评论里全是项目自荐。<strong>这是一个免费的项目发现池</strong>，你可以翻一遍看有没有撞车的<br />
+  <a href="https://reddit.com/r/SaaS/comments/1y8gg8g/drop_your_startup_names_and_lets_see_what_youve/" target="_blank" rel="noopener">https://reddit.com/r/SaaS/comments/1y8gg8g/drop_your_startup_names_and_lets_see_what_youve/</a></li>
+<li><strong>「Claude 杀死了 SaaS，你取消了哪个工具」35 → 35 分 / 103 评论</strong>（评论从 57 → 103，几乎翻倍）—— <strong>我昨天让你读的那条，讨论还在加速。现在更值得读了</strong><br />
+  <a href="https://reddit.com/r/SaaS/comments/1y8aoo6/everyone_keeps_saying_claude_killed_saas_ok_so/" target="_blank" rel="noopener">https://reddit.com/r/SaaS/comments/1y8aoo6/everyone_keeps_saying_claude_killed_saas_ok_so/</a></li>
+<li><strong>「怎么检查 ChatGPT 是否推荐你的 SaaS」25 分</strong>（GEO 实操，昨天推过）<br />
+  <a href="https://reddit.com/r/SaaS/comments/1y8br1f/how_to_check_if_chatgpt_recommends_your_saas_10/" target="_blank" rel="noopener">https://reddit.com/r/SaaS/comments/1y8br1f/how_to_check_if_chatgpt_recommends_your_saas_10/</a></li>
+</ul>
+<hr />
+<h2>🎯 今日灵感提炼（下午版新增）</h2>
+<ol>
+<li>
+<p><strong>🎯 「数独的隐藏规则」（152分）是今天对你最有专业价值的一条。</strong><br />
+<strong>很多 bug 不是逻辑错了，是隐含假设没被写出来。</strong> 数独题必须唯一解，但没人说这是规则——用上它，难度骤降。<br />
+   → <strong>这可以直接变成你的测试方法论</strong>：测 AI 系统时，「应该给出唯一合理答案」本身就是可用判据。<strong>和你在 N1-Auto 定阈值是同一类思维。</strong></p>
+</li>
+<li>
+<p><strong>📊 今天 r/SaaS 上同时存在两个极端：4 个月 30 万月活 vs 4 年才 &gt;$10X。</strong><br />
+   → <strong>极端值会被传播，中位数没人发帖。</strong> 这是本周第三次校准你的时间预期。<br />
+   → <strong>读 30 万月活那条时，死盯：收入多少、留存多少、流量可不可复制。</strong> 「月活」是最容易被美化的指标。</p>
+</li>
+<li>
+<p><strong>⚠️ 无审查换脸工具 156 → 407（今日第一），是"高传播 = 高风险"的实证。</strong><br />
+   对照上周 heretic 关停（615分）。<strong>你的项目要选在「传播力」和「可长期存在」的交集里。</strong></p>
+</li>
+<li>
+<p><strong>🍎 本周第 3 个 Mac App 出现了。macOS 独立开发正在变成小风口</strong>——付费意愿高、竞争比 Web 少、有分发渠道。<strong>如果你要做通用工具，优先考虑 Mac 原生而不是 Web。</strong></p>
+</li>
+<li>
+<p><strong>可操作</strong>：<br />
+   - 🎯 <strong>读 <a href="https://cyrusjavan.com/posts/solving-with-uniqueness/">数独的隐藏规则</a></strong> —— 隐含假设没写出来就是 bug，你的测试方法论<br />
+   - 🚀 <strong>读 <a href="https://reddit.com/r/SaaS/comments/1y8n5nj/i_scaled_spaceplannerco_to_300k_monthly_active/">30 万月活的 AMA</a></strong> —— 只看「上线头两周做了什么」，别被数字带走<br />
+   - 📊 读 <a href="https://reddit.com/r/SaaS/comments/1y8xdmf/not_everything_is_an_overnight_success_it_took_me/">4 年才 &gt;$10X</a> —— 和上面那条是同一个分布的兩端<br />
+   - 🔁 <strong><a href="https://reddit.com/r/SaaS/comments/1y8aoo6/everyone_keeps_saying_claude_killed_saas_ok_so/">「你取消了哪个工具」评论已到 103 条</a></strong> —— 还在加速，现在读更值<br />
+   - 🍎 考虑 Mac 原生而不是 Web（本周第 3 个 Mac App 起来了）<br />
+   - ⚙️ 如果用 Rust 做 x402：<a href="https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/">读分配器现状</a>（已稳定，可放心优化）</p>
+</li>
+</ol>
+<hr />
+<p><em>来源：HN Firebase API / orangebot.ai PH feed / Reddit JSON API(cookie)</em><br />
+<em>SMT 继续停抓</em></p><div class="pager"><a class="l" href="2026-11-29.html">← 2026-11-29</a></div></article>
 <footer>自动生成 · 2026-11-30</footer>
 </div>
 </body></html>
