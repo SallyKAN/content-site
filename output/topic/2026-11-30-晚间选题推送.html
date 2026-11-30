@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>1130 晚间选题推送（周一 22:00）</title>
+<meta name="color-scheme" content="light dark">
+<style>
+:root{--bg:#fafaf9;--fg:#1c1917;--muted:#78716c;--line:#e7e5e4;--card:#fff;--accent:#2563eb;--accent-soft:#eff6ff}
+@media(prefers-color-scheme:dark){:root{--bg:#0c0a09;--fg:#e7e5e4;--muted:#a8a29e;--line:#292524;--card:#1c1917;--accent:#60a5fa;--accent-soft:#172554}}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--fg);font:16px/1.75 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;-webkit-text-size-adjust:100%}
+.wrap{max-width:760px;margin:0 auto;padding:0 18px}
+header{padding:22px 0 14px;border-bottom:1px solid var(--line);margin-bottom:26px}
+header a{color:var(--fg);text-decoration:none;font-weight:700;font-size:18px;letter-spacing:-.01em}
+nav.sub{margin-top:8px;display:flex;gap:14px;flex-wrap:wrap;font-size:13px}
+nav.sub a{color:var(--muted);text-decoration:none;padding:3px 9px;border-radius:999px}
+nav.sub a.on{background:var(--accent-soft);color:var(--accent);font-weight:600}
+article{padding-bottom:60px}
+article h1{font-size:26px;line-height:1.35;margin:6px 0 4px;letter-spacing:-.02em}
+.meta{color:var(--muted);font-size:13px;margin-bottom:24px}
+article h2{font-size:19px;margin:34px 0 14px;padding-bottom:8px;border-bottom:1px solid var(--line);letter-spacing:-.01em}
+article h3{font-size:16px;margin:24px 0 10px}
+article p{margin:12px 0}
+article a{color:var(--accent);text-decoration:none;word-break:break-all}
+article a:hover{text-decoration:underline}
+article ul,article ol{margin:12px 0 12px 22px}
+article li{margin:6px 0}
+article blockquote{border-left:3px solid var(--accent);background:var(--card);padding:10px 14px;margin:16px 0;color:var(--muted);font-size:14px;border-radius:0 6px 6px 0}
+article code{background:var(--card);border:1px solid var(--line);padding:1px 5px;border-radius:4px;font-size:13px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+article pre{background:var(--card);border:1px solid var(--line);padding:14px;border-radius:8px;overflow-x:auto;margin:16px 0;font-size:13px}
+article pre code{border:0;padding:0;background:none}
+.tw{overflow-x:auto;margin:16px 0;-webkit-overflow-scrolling:touch}
+article table{border-collapse:collapse;width:100%;font-size:14px;min-width:420px}
+article th,article td{border:1px solid var(--line);padding:8px 11px;text-align:left;vertical-align:top}
+article th{background:var(--card);font-weight:600}
+article hr{border:0;border-top:1px solid var(--line);margin:28px 0}
+article img{max-width:100%;height:auto;border-radius:8px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin:36px 0 0;padding-top:20px;border-top:1px solid var(--line);font-size:14px}
+.pager a{color:var(--accent);text-decoration:none;max-width:48%}
+.pager .r{text-align:right;margin-left:auto}
+.card{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:15px 17px;margin:11px 0;text-decoration:none;color:var(--fg);transition:.15s}
+.card:hover{border-color:var(--accent);transform:translateY(-1px)}
+.card .d{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.card .t{font-weight:600;margin:5px 0 3px;font-size:15px;line-height:1.5}
+.card .p{font-size:13px;color:var(--muted);line-height:1.6;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.hub h1{font-size:24px;margin-bottom:8px}
+.hubgrid{display:grid;gap:14px;margin:22px 0}
+.hubcard{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;text-decoration:none;color:var(--fg);display:block;transition:.15s}
+.hubcard:hover{border-color:var(--accent)}
+.hubcard .ic{font-size:24px}
+.hubcard .n{font-weight:700;margin:9px 0 5px;font-size:17px}
+.hubcard .s{color:var(--muted);font-size:13px;line-height:1.6}
+.hubcard .c{margin-top:11px;font-size:12px;color:var(--accent);font-weight:600}
+#q{width:100%;padding:11px 15px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--fg);font-size:15px;margin:16px 0;outline:none}
+#q:focus{border-color:var(--accent)}
+footer{color:var(--muted);font-size:12px;text-align:center;padding:34px 0 40px;border-top:1px solid var(--line);margin-top:40px}
+</style>
+</head><body class="">
+<div class="wrap">
+<header>
+<a href="../index.html">📚 Snape 的内容站</a>
+<nav class="sub"><a href="/index.html">全部</a><a class="" href="/dev/index.html">🧰 每日独立开发精选</a><a class="on" href="/topic/index.html">✍️ 选题日报</a></nav>
+</header>
+<article><div class="meta">2026-11-30</div><h1>1130 晚间选题推送（周一 22:00）</h1>
+<ul>
+<li>上游：<code>1130-选题方案.md</code>（10:00 采集，HN 首页 30 条 + 3 篇一手实读）</li>
+<li>出稿对账（22:00 核对）：草稿目录最新文件仍是 <code>Market一期需开发方补充的材料清单.pages</code>（11/26 11:46，非本链路产出）；<code>publish_one.py</code> / <code>auto_publish.py</code> 自 11/25 11:46 写入后<strong>连续第 5 天零执行</strong>；<code>公众号/待发布/</code> 最新仍是 <code>0925-AI入侵澳医保.md</code>（第 68 天）；<code>02-创作中选题</code> 空；小红书草稿最新 10/29</li>
+<li>结论不变：工具、模板、封面脚本全在，缺最后一下</li>
+</ul>
+<hr />
+<h2>⭐ 今晚就写这一篇（95 分）</h2>
+<h3>《同一个 agent，同一句话，账单翻了 4 倍》</h3>
+<p><strong>为什么是今晚的</strong>：周一晚发"账单 + 一张表"的技术长文，周二早上正好进职场讨论窗口。素材全在一份公开 issue 里，数字都是作者自己列好的，<strong>不需要再查，两小时能落地</strong>。而且它接得住昨晚那篇"数加班"的势——昨晚数时间，今晚数钱。</p>
+<p><strong>一句话骨架</strong>：</p>
+<blockquote>
+<p>加一个 <code>--agent</code> 参数，同样的模型、同样一句话，每个 token 吃掉的配额变成 4.00 倍。默认 agent 一点没变。release notes 一个字没提。</p>
+</blockquote>
+<p><strong>四段骨架</strong><br />
+1. <strong>现象</strong>：Antigravity CLI 1.5.17 相比 1.5.16，<code>agy acp --agent &lt;custom-agent&gt;</code> 每 token 吃 <strong>恰好 4.00×</strong> 的 Gemini weekly + 5 小时配额；不加 <code>--agent</code> 的默认路径两版完全一致 1.00×。<br />
+2. <strong>为什么可信</strong>：报告者是 Google Swift 团队的工程师（GitHub: mascarenhas）；自定义 agent 是 <code>tools: []</code> 一行 prompt 的空壳，每轮只发 2 次 streamGenerateContent，0 工具调用、0 safety monitor、0 次 429、0 会话续接——<strong>把三个已知 bug（#1886 / #1872 / #1884）全排掉了</strong>，只剩计费这一条。<br />
+3. <strong>那张表</strong>：custom 1.5.16 <code>$6.0022/pp</code>（1.00×）→ custom 1.5.17 <code>$1.5001/pp</code>（<strong>4.001×</strong>）；default 1.5.16 两次 <code>$6.0004</code> <code>$6.0001</code>，default 1.5.17 两次 <code>$5.9999</code> <code>$6.0001</code>——四个默认跑全部压在 $6.00 线上，对比干净得不像话。<br />
+4. <strong>收口</strong>：<strong>token 是可以数的，价格是不能数的</strong>。同一条 CLI 上至少三条"不报错、只扣钱"的路（#1886 安全复查静默抽干约 2.6×、#1884 启动续接→fork 炸弹、#1890 本 case）。按 token 卖的时代结束了，按"壳"卖的时代没人给你账单明细。</p>
+<p><strong>国内落点</strong>：做"包月 / 点数 / 免费额度"的产品都该读这篇。用户抱怨的从来不是价格高低，是<strong>"为什么这次扣得这么多，而且没人提前说"</strong>。计价规则就是产品功能，改它等于改定价，不写文档就是改合同。</p>
+<p><strong>边界四条</strong><br />
+- ❌ 不写"Google 故意多收钱"——issue 仍 open，Google 未回应，作者自己的最后一问就是"回归还是有意但没写文档"<br />
+- ⚠️ <code>$6/pp</code> 是作者用 API 单价（$3/M 输入、$15/M 输出）换算的口径，不是 Google 官方定价<br />
+- ⚠️ 只测了 Fedora 45 / Linux x86_64 / 消费级 OAuth 套餐<br />
+- ⚠️ 别写成"token 计价崩了"，准确说法是<strong>"同一个 token 在不同调用壳里价格不同"</strong></p>
+<p><strong>链接（正文必带）</strong><br />
+- <a href="https://github.com/google-antigravity/antigravity-cli/issues/1890">issue #1890 原文</a><br />
+- <a href="https://news.ycombinator.com/item?id=50686688">HN 讨论 603 分 / 296 评</a></p>
+<hr />
+<h2>备选排位</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>排位</th>
+<th>选题</th>
+<th>平台/字数</th>
+<th>今晚成本</th>
+<th>备注</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2</td>
+<td><strong>9.74 亿美元，装在一个房产中介的空壳里</strong>（90 分）</td>
+<td>公众号信息图 1500 字</td>
+<td>中高</td>
+<td>四案一张对照表 + 2025-11→2026-10 时间线。最狠对比：全年出口管制执法支出 <strong>1.22 亿</strong> vs Supermicro 单案 <strong>25 亿</strong>。必须标注"依检方指控与法庭记录"，只有 Hsu / Sun 认罪可写定</td>
+</tr>
+<tr>
+<td>3</td>
+<td><strong>500 亿条轨道，命中一条，躺了 12 年的公开照片</strong>（88 分）</td>
+<td>小红书 3 屏 / 成本最低</td>
+<td>低</td>
+<td>功劳不在"AI 算出来"，在"AI 说你的代码有 bug"。<strong>候选就是候选</strong>，不写"发现矮行星"</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Anthropic 密码学突破（— 分）</td>
+<td>不单独成篇</td>
+<td>—</td>
+<td>只有 Twitter 转述，无官方公告，只入素材库，等一手</td>
+</tr>
+<tr>
+<td>5</td>
+<td>TrojanMaxxing VLM 后门（备选）</td>
+<td>技术向备选</td>
+<td>高（论文未读）</td>
+<td>arXiv 2611.27425，HN 194/68，先读再说</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2>今晚执行清单（按顺序）</h2>
+<ol>
+<li>写主推四段（素材现成，别再查；只核一次 HN item id）</li>
+<li>画表 + 封面（<code>cover_from_article.py</code> 改标题，"4.00×"做大字）</li>
+<li>进草稿目录 → <strong>跑一次 <code>publish_one.py</code></strong>。第 5 天了，这条链路再不跑就真成摆设</li>
+<li>明早 10:00 采集前记一笔"写了 / 没写"</li>
+</ol>
+<hr />
+<p><strong>一句话</strong>：昨天大家还在吵"agent 是不是在偷懒"，今天有人把账单摊开——<strong>它没偷懒，是加班费按四倍算，而账单上不写这一行。</strong></p><div class="pager"><a class="l" href="2026-11-29-选题方案.html">← 2026-11-29 选题方案</a><a class="r" href="2026-11-30-选题方案.html">2026-11-30 选题方案 →</a></div></article>
+<footer>自动生成 · 2026-12-01</footer>
+</div>
+</body></html>
