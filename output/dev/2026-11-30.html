@@ -293,7 +293,191 @@ footer{color:var(--muted);font-size:12px;text-align:center;padding:34px 0 40px;b
 </ol>
 <hr />
 <p><em>来源：HN Firebase API / orangebot.ai PH feed / Reddit JSON API(cookie) / r/SomebodyMakeThis</em><br />
-<em>SMT 第 16 天 403，连续 4 天零有效需求（建议降级为隔周或停用）</em></p><div class="pager"><a class="l" href="2026-11-29.html">← 2026-11-29</a><a class="r" href="2026-12-01.html">2026-12-01 →</a></div></article>
+<em>SMT 第 16 天 403，连续 4 天零有效需求（建议降级为隔周或停用）</em></p>
+<hr />
+<h1>🌇 上午增补版（09:02，原误标为 2026-12-01）</h1>
+<blockquote>
+<p>⚠️ 本段内容采集于 11-30 09:00 左右，当时误标为 12-01。数据本身有效，保留于此。</p>
+</blockquote>
+<h2>🧠 Hacker News</h2>
+<ol>
+<li>
+<p><strong>🔥 「Google 把我封了？」—— 一个专门的被 Google 封号者记录站</strong>（<strong>187 分 / 88 评论</strong>）<br />
+   <a href="https://bannedfromgoogle.com/" target="_blank" rel="noopener">https://bannedfromgoogle.com/</a><br />
+   讨论：<a href="https://news.ycombinator.com/item?id=50693315" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=50693315</a><br />
+   → Jus 点评：<strong>昨天那条「因用 Gemini 被封号」（287分/171评论）的续集，而且已经有人建站了。</strong><br />
+   两件事同一天发酵，说明这不是个案——<strong>「被封号」已经形成了一个群体。</strong><br />
+   → <strong>这就是我今天要给你的核心提醒</strong>：昨天的建议「把资产分散到两家」现在已经有了实证社群。<strong>别等自己被封了才动手。</strong></p>
+</li>
+<li>
+<p><strong>🛠️ 「想让 failover 好用，就要经常用它」</strong>（<strong>281 分 / 71 评论</strong>，今日第一）<br />
+   <a href="https://bencane.com/posts/2026-11-25-failover-often/" target="_blank" rel="noopener">https://bencane.com/posts/2026-11-25-failover-often/</a><br />
+   讨论：<a href="https://news.ycombinator.com/item?id=50689816" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=50689816</a><br />
+   → Jus 点评：<strong>今天最该读的一条，而且和昨天那条「Google 被封」正好互补。</strong><br />
+   论点：<strong>备份/切换机制如果从没演练过，真出事时一定失效。</strong> 要定期主动切一次。<br />
+   → <strong>对你的实际应用</strong>：你有 150 万要配置、有副业项目、有多个平台账号——<strong>做一次「假如明天某平台没了」的演练</strong>：</p>
+<ul>
+<li>域名能不能快速换</li>
+<li>代码有没有本地镜像</li>
+<li>收款通道有没有第二条</li>
+<li>文档/记忆有没有本地副本<br />
+   → <strong>这正好是你测试背景的强项</strong>：故障注入、演练、验证「它真的能切」。<strong>大多数人只会写备份脚本，不会验证它。</strong></li>
+</ul>
+</li>
+<li>
+<p><strong>🎯 「TrojanMaxxing：用权重空间编程一次性给 VLM 植入后门」</strong>（<strong>186 分 / 67 评论</strong>）<br />
+   <a href="https://arxiv.org/abs/2611.27425" target="_blank" rel="noopener">https://arxiv.org/abs/2611.27425</a><br />
+   讨论：<a href="https://news.ycombinator.com/item?id=50689903" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=50689903</a><br />
+   → Jus 点评：<strong>这条和前天那条「恶意 GGUF 感染 2400 人」是一对，而且是技术升级版。</strong><br />
+   不是改文件，是<strong>直接在权重空间里植入后门</strong>——「一次性」意味着极难被常规扫描发现。<br />
+   → <strong>对你的意义</strong>：你在关注本地模型、量化格式。<strong>这条说明「模型文件检查」这个方向的难度在上升，也因此价值在上升。</strong><br />
+   → <strong>这也是「用模型验证模型」这条线的反面</strong>：你能检测 AI 生成的内容，也能检测被污染的模型。<strong>你的测试背景在这里是稀缺的。</strong></p>
+</li>
+<li>
+<p><strong>🔐 后量子加密采纳现状（Cloudflare Radar）</strong>（27 分 / 2 评论）<br />
+   <a href="https://radar.cloudflare.com/post-quantum" target="_blank" rel="noopener">https://radar.cloudflare.com/post-quantum</a><br />
+   讨论：<a href="https://news.ycombinator.com/item?id=50693569" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=50693569</a><br />
+   → Jus 点评：<strong>Cloudflare 的实时数据面板，看全球有多少流量已经在用后量子加密。</strong><br />
+   → <strong>和你 x402 的「可插拔签名层」设计直接相关</strong>：量子迁移不是未来问题，是正在进行的迁移。<strong>你的签名方案要从第一天就能换。</strong></p>
+</li>
+<li>
+<p><strong>⚙️ 重写自己的游戏用 C3 语言</strong>（29 分 / 2 评论）<br />
+   <a href="https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3/" target="_blank" rel="noopener">https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3/</a><br />
+   讨论：<a href="https://news.ycombinator.com/item?id=50671342" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=50671342</a><br />
+   → Jus 点评：<strong>一个人把整个游戏从旧语言重写成 C3。</strong> 这类「为了控制权而重写」的故事本周出现多次（Borland 从二进制重建、Rockbox 移植）。<br />
+   → <strong>背后是同一种动机：不想被别人的技术栈卡住。</strong> 和今天 failover 那条是同一个主题——<strong>控制权</strong>。</p>
+</li>
+<li>
+<p><strong>🏠 自托管的软件开发工厂</strong>（28 分 / 16 评论）<br />
+   <a href="https://kudmitry.com/articles/self-hosted-software-development-factory/" target="_blank" rel="noopener">https://kudmitry.com/articles/self-hosted-software-development-factory/</a><br />
+   讨论：<a href="https://news.ycombinator.com/item?id=50693617" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=50693617</a><br />
+   → Jus 点评：<strong>「自托管 + AI 开发流水线」——这个和你 cc-connect 的定位撞得很近。</strong><br />
+   值得读一下他的架构：自己托管整个开发流程（代码、构建、CI、AI 辅助），不依赖外部 SaaS。<br />
+   → <strong>这是你的潜在同类。</strong> 留意他的做法有没有比你的更简洁。</p>
+</li>
+<li>
+<p><strong>🌍 Claude 和我一起发现了一颗矮行星候选体</strong>（57 分 / 36 评论）<br />
+   <a href="https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate" target="_blank" rel="noopener">https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate</a><br />
+   讨论：<a href="https://news.ycombinator.com/item?id=50693649" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=50693649</a><br />
+   → Jus 点评：<strong>「业余爱好者 + AI 做出专业级发现」的又一例</strong>（前天有「用 Claude 找到 60 年前的数学答案」190分）。<br />
+   模式已经很清晰：<strong>AI 把「需要专业训练才能做的分析」降到了「有数据 + 会提问」的门槛。</strong><br />
+   → <strong>对你的启示</strong>：你的稀缺性不在「会分析」，而在「知道该测什么、该问什么」。<strong>这是模型学不会的部分。</strong></p>
+</li>
+<li>
+<p><strong>🦠 蓝细菌能适应模拟火星条件</strong>（30 分 / 4 评论）<br />
+   <a href="https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-me" target="_blank" rel="noopener">https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-me</a><br />
+   讨论：<a href="https://news.ycombinator.com/item?id=50693623" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=50693623</a><br />
+   → Jus 点评：太空生物学，跳着看。</p>
+</li>
+</ol>
+<hr />
+<h2>🚀 Product Hunt（11-30）</h2>
+<ol>
+<li>
+<p><strong>Voice Cursor</strong> — <a href="https://www.producthunt.com/products/voice-cursor" target="_blank" rel="noopener">https://www.producthunt.com/products/voice-cursor</a><br />
+   → Jus 点评：<strong>语音控制光标。</strong> 本周第二次见到「语音作为主交互」（前有 Huxe，12分）。<strong>语音输入正在从「打字替代」变成「操作替代」。</strong></p>
+</li>
+<li>
+<p><strong>Aide</strong> — <a href="https://www.producthunt.com/products/aide-4" target="_blank" rel="noopener">https://www.producthunt.com/products/aide-4</a></p>
+</li>
+<li><strong>mellow</strong> — <a href="https://www.producthunt.com/products/mellow-9" target="_blank" rel="noopener">https://www.producthunt.com/products/mellow-9</a></li>
+<li><strong>Nashra — 把关注者变成客户</strong> — <a href="https://www.producthunt.com/products/nashra-turn-followers-into-clients" target="_blank" rel="noopener">https://www.producthunt.com/products/nashra-turn-followers-into-clients</a><br />
+   → Jus 点评：<strong>「会做不会卖」专题的又一产品。</strong> 这周 r/SaaS 上第七次出现同一主题。</li>
+<li><strong>DissNation</strong> — <a href="https://www.producthunt.com/products/dissnation" target="_blank" rel="noopener">https://www.producthunt.com/products/dissnation</a></li>
+</ol>
+<p>→ Jus 点评：<strong>今天 PH 整体偏弱</strong>，没有值得深挖的。不硬凑。</p>
+<hr />
+<h2>🌱 Reddit（r/SideProject）</h2>
+<ol>
+<li>
+<p><strong>🎬 开源了一个「把自己换进任意 10 分钟视频」的 AI 工具</strong>（<strong>156 分 / 31 评论</strong>，今日第一）<br />
+   <a href="https://reddit.com/r/SideProject/comments/1y8p5e5/open_sourced_an_uncensored_ai_tool_to_swap/" target="_blank" rel="noopener">https://reddit.com/r/SideProject/comments/1y8p5e5/open_sourced_an_uncensored_ai_tool_to_swap/</a><br />
+   → Jus 点评：<strong>注意标题里的「uncensored」和「开源」。</strong><br />
+   → <strong>这是个典型的「能力很强但风险很高」的项目</strong>：深度伪造 + 无审查 + 开源 = 传播快，但法律和伦理风险极高。<br />
+   → <strong>对你来说是个反面教材，也是正面教材</strong>：</p>
+<ul>
+<li>反面：这类项目会被平台封、被起诉</li>
+<li>正面：<strong>「开源 + 本地运行」让作者几乎无法被下架</strong>，这正是本地优先的另一个价值<br />
+   → <strong>不建议你做这类，但值得理解它的传播机制。</strong></li>
+</ul>
+</li>
+<li>
+<p><strong>✈️ 我做了个免费预警地图，盯着私人飞机和「末日飞机」</strong>（105 分 / 18 评论）<br />
+   <a href="https://reddit.com/r/SideProject/comments/1y8ipfl/i_built_a_free_earlywarning_map_that_watches/" target="_blank" rel="noopener">https://reddit.com/r/SideProject/comments/1y8ipfl/i_built_a_free_earlywarning_map_that_watches/</a><br />
+   → Jus 点评：<strong>「用公开数据做权力透明度工具」</strong>——和本周的消费者权利、食品法规、商品归属查询是同一族。<br />
+   → <strong>这类项目的传播力极强，因为它让人看到「不该被看到的东西」。</strong> 技术上不难（ADS-B 数据 + 地图）。</p>
+</li>
+<li>
+<p><strong>💑 我女友做艺术，我做网站，我们一起做了点东西</strong>（98 分 / 34 评论）<br />
+   <a href="https://reddit.com/r/SideProject/comments/1y8lg6k/my_girlfriend_makes_art_i_build_websites_we/" target="_blank" rel="noopener">https://reddit.com/r/SideProject/comments/1y8lg6k/my_girlfriend_makes_art_i_build_websites_we/</a><br />
+   → Jus 点评：<strong>「两个人一起做」的故事比单人故事传播更好</strong>，因为情感浓度更高。34 条评论在问怎么分工。</p>
+</li>
+<li>
+<p><strong>🔊 「我是个痴迷排气声浪的开发者」</strong>（53 → <strong>84 分 / 53 评论</strong>，昨天我推过）<br />
+   <a href="https://reddit.com/r/SideProject/comments/1y8860y/im_a_dev_whos_obsessed_with_exhaust_notes/" target="_blank" rel="noopener">https://reddit.com/r/SideProject/comments/1y8860y/im_a_dev_whos_obsessed_with_exhaust_notes/</a><br />
+   → Jus 点评：<strong>继续涨，评论 48 → 53。</strong> 纯热情项目的持久力再次被验证。</p>
+</li>
+<li>
+<p><strong>🛠️ 我为单个想法开 50 个标签页然后忘了为什么，于是做了个 Mac 便签</strong>（59 → <strong>72 分</strong>）<br />
+   <a href="https://reddit.com/r/SideProject/comments/1y857fc/i_keep_50_tabs_open_for_single_ideas_and_forget/" target="_blank" rel="noopener">https://reddit.com/r/SideProject/comments/1y857fc/i_keep_50_tabs_open_for_single_ideas_and_forget/</a><br />
+   → Jus 点评：<strong>18 → 59 → 72，稳定上涨。</strong> 这条和你高度重叠，我没变观点：<strong>你手上 16 天的日报 + 需求池，本身就是可产品化的资产。</strong></p>
+</li>
+<li>
+<p><strong>💰 「我受够了为空转服务器付费，于是做了个能跑所有东西的方案」</strong>（53 分 / 14 评论）<br />
+   <a href="https://reddit.com/r/SideProject/comments/1y8lni7/i_was_tired_of_paying_for_idle_servers_so_i_built/" target="_blank" rel="noopener">https://reddit.com/r/SideProject/comments/1y8lni7/i_was_tired_of_paying_for_idle_servers_so_i_built/</a><br />
+   → Jus 点评：<strong>「省钱」是独立开发最稳定的需求来源</strong>（本周已有：不做广告、自托管服务器、退订 SaaS）。<br />
+   → <strong>和今天 HN 的「自托管开发工厂」是同一个主题：把可控性和成本一起拿回来。</strong></p>
+</li>
+</ol>
+<hr />
+<h2>#️⃣ SomebodyMakeThis</h2>
+<blockquote>
+<p>🔴 第 17 天 403，连续 5 天零有效需求。<strong>按昨天说的，今天起停抓。</strong></p>
+</blockquote>
+<hr />
+<h2>🎯 今日灵感提炼</h2>
+<ol>
+<li><strong>🛠️ 今天的主线是「控制权」，而核心方法论只有一句：failover 要经常用。</strong><br />
+   - <a href="https://bencane.com/posts/2026-11-25-failover-often/">Failover 要经常演练</a>（281分，今日第一）<br />
+   - <a href="https://bannedfromgoogle.com/">Banned from Google</a>（187分/88评论，被封号者已有社群）<br />
+   - <a href="https://kudmitry.com/articles/self-hosted-software-development-factory/">自托管开发工厂</a>（28分）<br />
+   - <a href="https://reddit.com/r/SideProject/comments/1y8lni7/i_was_tired_of_paying_for_idle_servers_so_i_built/">受够了为空转服务器付费</a>（53分）</li>
+</ol>
+<p>→ <strong>昨天的建议是「分散资产」，今天这条告诉你「分散了也要演练」。</strong> 备份没验证过 = 没有备份。<br />
+   → <strong>这正好是你的专业</strong>：故障注入、演练、验证能切。<strong>大多数人只写备份脚本，不验证。</strong><br />
+   → <strong>具体动作（这周就能做）</strong>：<br />
+     - 域名：确认转移密码在手<br />
+     - 代码：本地 + 第二平台各一份镜像<br />
+     - 收款：了解第二条通道怎么开<br />
+     - 文档/记忆：本地副本</p>
+<ol start="2">
+<li>
+<p><strong>🎯 「TrojanMaxxing」（186分）说明模型安全的难度在升级，也因此价值在升级。</strong><br />
+   前天是恶意 GGUF 感染 2400 人（改文件），今天是<strong>权重空间植入后门</strong>（改模型本身，一次性）。<br />
+   → <strong>「模型文件检查」这个空白方向的门槛更高了，但市场也更大了。</strong> 而你有测试背景 + CUDA/嵌入式知识——<strong>这是少数几个你能做别人做不了的地方。</strong></p>
+</li>
+<li>
+<p><strong>🔐 Cloudflare 的后量子雷达说明：量子迁移正在发生，不是未来问题。</strong><br />
+   → <strong>你 x402 的签名层从第一版就要设计成可替换的。</strong> 这不是过度设计，是必要设计。</p>
+</li>
+<li>
+<p><strong>🌍 「Claude 和我发现矮行星」+ 前几天的「用 AI 找到 60 年前的数学答案」—— 模式已经成型：</strong><br />
+<strong>AI 把「需要专业训练的分析」降到了「有数据 + 会提问」。</strong><br />
+   → <strong>所以你的稀缺性不在「会分析」，而在「知道该测什么、该问什么」。这是模型学不会的部分。</strong> 你的价值定位应该建立在这上面。</p>
+</li>
+<li>
+<p><strong>可操作（按优先级）</strong>：<br />
+   - 🛠️ <strong>读 <a href="https://bencane.com/posts/2026-11-25-failover-often/">Failover 要经常用</a>，本周做一次「假如平台没了」演练</strong><br />
+   - 🚨 看 <a href="https://bannedfromgoogle.com/">Banned from Google</a> —— 被封号已经是个群体，不是个案<br />
+   - 🎯 读 <a href="https://arxiv.org/abs/2611.27425">TrojanMaxxing</a> —— 模型安全难度在升级 = 你的机会在变大<br />
+   - 🔐 看 <a href="https://radar.cloudflare.com/post-quantum">Cloudflare 后量子雷达</a> —— 签名层必须可替换<br />
+   - 🏠 读 <a href="https://kudmitry.com/articles/self-hosted-software-development-factory/">自托管开发工厂</a> —— 和 cc-connect 撞得很近的同类<br />
+   - ✈️ 学 <a href="https://reddit.com/r/SideProject/comments/1y8ipfl/i_built_a_free_earlywarning_map_that_watches/">私人飞机预警地图</a> 的传播机制 —— 用公开数据做透明度工具</p>
+</li>
+</ol>
+<hr />
+<p><em>来源：HN Firebase API / orangebot.ai PH feed / Reddit JSON API(cookie)</em><br />
+<em>SMT 自今日起停抓（连续 5 天零有效需求）</em></p><div class="pager"><a class="l" href="2026-11-29.html">← 2026-11-29</a></div></article>
 <footer>自动生成 · 2026-11-30</footer>
 </div>
 </body></html>
