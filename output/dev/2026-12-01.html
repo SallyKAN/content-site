@@ -2,7 +2,7 @@
 <html lang="zh-CN"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>每日独立开发精选 — 2026-12-01（周二）</title>
+<title>2026-12-01</title>
 <meta name="color-scheme" content="light dark">
 <style>
 :root{--bg:#fafaf9;--fg:#1c1917;--muted:#78716c;--line:#e7e5e4;--card:#fff;--accent:#2563eb;--accent-soft:#eff6ff}
@@ -61,7 +61,209 @@ footer{color:var(--muted);font-size:12px;text-align:center;padding:34px 0 40px;b
 <a href="../index.html">📚 Snape 的内容站</a>
 <nav class="sub"><a href="/index.html">全部</a><a class="on" href="/dev/index.html">🧰 每日独立开发精选</a><a class="" href="/topic/index.html">✍️ 选题日报</a></nav>
 </header>
-<article><div class="meta">2026-12-01</div><h1>每日独立开发精选 — 2026-12-01（周二）</h1>
+<article><div class="meta">2026-12-01</div><blockquote>
+<p>⚠️ 数据源切换到 <strong>HN Algolia API</strong>（Firebase API 今天全线连接失败）。<br />
+Reddit JSON/RSS 全部 403/429，本版 <strong>无 Reddit 数据</strong>。</p>
+</blockquote>
+<h2>🔧 先说故障（重要）</h2>
+<ul>
+<li><code>hacker-news.firebaseio.com</code> —— 连续 6+ 次连接失败，返回码 000，45ms 就断</li>
+<li>Reddit <code>top.json</code> —— 403（无 cookie）/ 000（带 cookie）</li>
+<li>Reddit <code>top.rss</code> —— 429（限流）</li>
+<li>Product Hunt feed —— <strong>正常</strong></li>
+<li>备用源 <strong>HN Algolia API 正常</strong>（<code>hn.algolia.com/api/v1/search?tags=front_page</code>），已切</li>
+</ul>
+<p>→ Jus 点评：<strong>我踩了个坑值得说</strong>：有一次 <code>/tmp/hn.json</code> 里明明有 35KB 数据，但解析出来是<strong>Algolia 搜索响应</strong>，不是 topstories。<strong>如果我不验证内容只看文件大小，今天就会推一版用旧数据拼出来的日报。</strong><br />
+→ <strong>教训（已记进状态文件）</strong>：抓数据必须验证 schema，不能看字节数。</p>
+<hr />
+<h2>🧠 Hacker News（Algolia front_page，按分数排序）</h2>
+<ol>
+<li>
+<p><strong>🎯 nvdriver —— clean-room 开源 Rust Linux 内核驱动，支持 NVIDIA GPU</strong>（<strong>801 分 / 400 评论</strong>，今日第一）<br />
+   <a href="https://github.com/QuixiAI/nvdriver" target="_blank" rel="noopener">https://github.com/QuixiAI/nvdriver</a><br />
+   讨论：<a href="https://news.ycombinator.com/item?id=50698903" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=50698903</a><br />
+   → Jus 点评：<strong>从早上 287 分涨到 801 分，翻了近 3 倍。这是今天你最该关注的一条，没有之一。</strong><br />
+   → 记住三点：</p>
+<ol>
+<li><strong>clean-room = 没看闭源代码，靠观察和文档重建</strong>。这是法律安全线，也是技术难点</li>
+<li><strong>400 条评论里，大量人在问「这合法吗」「会不会被 NVIDIA 告」——这是你比 99% 读者更懂的地方</strong></li>
+<li><strong>影响力机会</strong>：写一篇「NVIDIA 驱动栈为什么难、clean-room 到底意味着什么、法律边界在哪」，这是你的内情 × 公共兴趣的完美交集，而且现在热度巅峰<br />
+   → 这条和你上周看到的 <a href="http://telecom.csail.mit.edu/judy-sammel.html">「搞个调制解调器就进监狱」</a> 是一对：<strong>技术能力和法律边界的经典冲突。</strong></li>
+</ol>
+</li>
+<li>
+<p><strong>🔐 Anthropic 的密码学成果：论文标题泄露</strong>（<strong>515 分 / 710 评论</strong>）<br />
+   <a href="https://twitter.com/justalexoki/status/2127397764250456277" target="_blank" rel="noopener">https://twitter.com/justalexoki/status/2127397764250456277</a><br />
+   讨论：<a href="https://news.ycombinator.com/item?id=50701252" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=50701252</a><br />
+   → Jus 点评：<strong>710 条评论——今天讨论最炸的一条。</strong> 一个还没正式发布的密码学成果，标题先漏出来了。<br />
+   → <strong>和你上周那条「IACR 离散对数进展」是同一波</strong>：<strong>密码学地基正在被重新审视，而且是连续事件。</strong><br />
+   → <strong>对你 x402 的直接结论（第三次强调）</strong>：<strong>签名方案必须做成可插拔的一层。</strong> 这不是过度设计——是这一周内第 4 条密码学地基动摇的证据。</p>
+</li>
+<li>
+<p><strong>📄 Anthropic 格密码发现的首份独立评估（CIRG）</strong>（307 分 / 201 评论）<br />
+   <a href="https://cirg.org/statements/1/?dedupe" target="_blank" rel="noopener">https://cirg.org/statements/1/?dedupe</a><br />
+   讨论：<a href="https://news.ycombinator.com/item?id=50707834" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=50707834</a><br />
+   → Jus 点评：<strong>上一条的后续，而且是"第三方独立评估"。</strong> 说明这件事已经进入学术验证阶段，不是传闻。<br />
+   → <strong>格密码（lattice）是后量子密码的主力方向</strong>——和昨天那条 Cloudflare 后量子雷达连起来看，<strong>整个密码学栈都在换地基。</strong></p>
+</li>
+<li>
+<p><strong>⚡ 「Galactic 准多项式量子算法」</strong>（162 分 / 64 评论，Anthropic 的形式化数学仓库）<br />
+   <a href="https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial.pdf" target="_blank" rel="noopener">https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial.pdf</a><br />
+   讨论：<a href="https://news.ycombinator.com/item?id=50707904" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=50707904</a><br />
+   → Jus 点评：<strong>注意仓库名：<code>anthropics/formal-math</code>。</strong> Anthropic 在系统性做形式化数学。<br />
+   → <strong>这印证了我上周的判断</strong>：「用 Lean/形式化验证」这条路，大厂已经在下注了。<strong>你的测试背景在这里有迁移空间。</strong></p>
+</li>
+<li>
+<p><strong>🕯️ Heretic 的开发者 Philip Emanuel Weidmann 去世</strong>（<strong>405 分 / 145 评论</strong>）<br />
+   <a href="https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/" target="_blank" rel="noopener">https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/</a><br />
+   讨论：<a href="https://news.ycombinator.com/item?id=50704546" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=50704546</a><br />
+   → Jus 点评：<strong>这是上周那条 615 分「Farewell」的结局——不是商业失败，是人的离世。</strong><br />
+   → 上周我让你读那封告别信，说「知道别人怎么结束比知道怎么开始更有价值」。<strong>现在我必须更正这个说法：那个"结束"背后是一个人的生命。</strong><br />
+   → <strong>这件事给开源社区的震动很大</strong>（405 分）。<strong>如果你是认真的，去读一下他做的事，而不只是他的结尾。</strong></p>
+</li>
+<li>
+<p><strong>🤖 「我做了个 LLM，Gemini 4 把初始权重当代码写出来（97% 字节）」</strong>（483 分 / 159 评论）<br />
+   <a href="https://weights-as-code.pages.dev/" target="_blank" rel="noopener">https://weights-as-code.pages.dev/</a><br />
+   讨论：<a href="https://news.ycombinator.com/item?id=50699217" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=50699217</a><br />
+   → Jus 点评：<strong>凌晨 279 分，现在 483 分。</strong> 模型权重不是训练出来的，是"写"出来的。<br />
+   → <strong>HN 高分公式再次验证：用反常规手段做同一件事 + 完整展示过程。你的 CRIU 70s→7s 就该这么写。</strong></p>
+</li>
+<li>
+<p><strong>⚙️ Roc 语言 v0.1.0，八年磨一剑</strong>（440 分 / 115 评论）<br />
+   <a href="https://rtfeldman.com/roc-0.1.0" target="_blank" rel="noopener">https://rtfeldman.com/roc-0.1.0</a><br />
+   讨论：<a href="https://news.ycombinator.com/item?id=50698834" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=50698834</a><br />
+   → Jus 点评：凌晨 250，现在 440。<strong>八年才到 0.1.0</strong> —— 又一个「年为单位」的数据点。</p>
+</li>
+<li>
+<p><strong>📜 Dario Amodei：「我们必须为前沿技术设定节奏」Part 2</strong>（367 分 / <strong>745 评论</strong>）<br />
+   <a href="https://darioamodei.com/post/we-must-pace-the-frontier-part-2" target="_blank" rel="noopener">https://darioamodei.com/post/we-must-pace-the-frontier-part-2</a><br />
+   讨论：<a href="https://news.ycombinator.com/item?id=50699609" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=50699609</a><br />
+   → Jus 点评：<strong>745 条评论，今天评论数第一。</strong> Anthropic CEO 的政策长文。<br />
+   → 和上一条 145 分的 <a href="https://openai.com/index/people-must-remain-in-control-of-the-future/">OpenAI「人必须保持对未来的控制」</a>（226评论）是同一天发的——<strong>两家头部公司同一天发"控制"主题的文章。</strong><br />
+   → <strong>这对你的副业是个强信号</strong>：<strong>「谁在控制 AI」已经从技术话题变成政策和产品话题。</strong> 你的 agent 权限/审计方向，正好在这个叙事里。</p>
+</li>
+<li>
+<p><strong>💻 一颗 5090 的晶体管比 1972 年全世界的还多</strong>（322 分 / 145 评论）<br />
+   <a href="https://piyh.github.io/transistor-history-vs-flagship-devices/" target="_blank" rel="noopener">https://piyh.github.io/transistor-history-vs-flagship-devices/</a><br />
+   讨论：<a href="https://news.ycombinator.com/item?id=50703799" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=50703799</a><br />
+   → Jus 点评：<strong>你每天都在和这些芯片打交道，这条你会看得比别人有味道。</strong><br />
+   → <strong>也是个好内容题材</strong>：用一张图讲清硬件史，传播效率极高。</p>
+</li>
+<li>
+<p><strong>🔍 Linux 内核隐藏的 TCP 节流</strong>（316 分 / 36 评论）<br />
+    <a href="https://www.cdn77.com/blog/debugging-nginx-linux-contribution" target="_blank" rel="noopener">https://www.cdn77.com/blog/debugging-nginx-linux-contribution</a><br />
+    → Jus 点评：凌晨 105，现在 316。<strong>排障实录的长尾曲线。</strong> CRIU 那篇该这么写。</p>
+</li>
+<li>
+<p><strong>🎛️ Behringer 关闭运营 37 年的德国研发中心</strong>（220 分 / 134 评论）<br />
+    <a href="https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-cen" target="_blank" rel="noopener">https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-cen</a><br />
+    讨论：<a href="https://news.ycombinator.com/item?id=50705876" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=50705876</a><br />
+    → Jus 点评：<strong>37 年的研发中心关门。</strong> 结合这周「平台拿走一切」的主线——<strong>连硬件公司都留不住自己的研发。</strong></p>
+</li>
+<li>
+<p><strong>📊 「Agent Harness 的可视化指南」</strong>（176 分 / 24 评论）<br />
+    <a href="https://news.ycombinator.com/item?id=50702171" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=50702171</a> → <a href="https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses" target="_blank" rel="noopener">https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses</a><br />
+    → Jus 点评：<strong>这条你必须读——「Agent Harness」就是你在 openJiuwen 做的那个东西。</strong><br />
+    → 现在有人把它做成了可视化解释。<strong>① 你能验证自己理解对不对 ② 你能看到别人怎么讲这件事 ③ 你做 cc-connect 的文档可以直接参考这个讲法。</strong></p>
+</li>
+<li>
+<p><strong>🎵 CrowdGPT —— 众筹训练的 AI</strong>（304 分 / 118 评论）<br />
+    <a href="https://www.crowdgpt.net/" target="_blank" rel="noopener">https://www.crowdgpt.net/</a><br />
+    → Jus 点评：<strong>分布式/众筹训练</strong>。和你的「开源影响力」思路有共通点：<strong>把参与感本身做成产品。</strong></p>
+</li>
+<li>
+<p><strong>💾 Best Buy 将在门店重新卖实体媒介</strong>（149 分 / 86 评论）<br />
+    <a href="https://media4k.pages.dev/best-buy-will-officially-sell-physical-media-in-stores" target="_blank" rel="noopener">https://media4k.pages.dev/best-buy-will-officially-sell-physical-media-in-stores</a><br />
+    → Jus 点评：<strong>「实体回归」</strong>——和这周 Audible 下架、升级抵抗者同族。<strong>「拥有」正在重新变成需求。</strong></p>
+</li>
+<li>
+<p><strong>🐧 iOS 跑在 iPod Nano 上</strong>（157 分 / 57 评论）<br />
+    <a href="https://github.com/nfzerox/iOSOniPodNano" target="_blank" rel="noopener">https://github.com/nfzerox/iOSOniPodNano</a><br />
+    → Jus 点评：<strong>极限移植项目</strong>（和 Rockbox 移植、Borland 重建同族）。<strong>「把不可能的东西跑起来」永远是 HN 的通行证。</strong></p>
+</li>
+<li>
+<p><strong>🛡️ USB2Shell：插个 U 盘就拿到 Linux root</strong>（126 分 / 46 评论）<br />
+    <a href="https://usb2shell.com/" target="_blank" rel="noopener">https://usb2shell.com/</a><br />
+    → Jus 点评：<strong>嵌入式安全问题。</strong> 你做 Tegra/Orin 测试，这类攻击面你会遇到。<strong>注意别在真项目上复现。</strong></p>
+</li>
+<li>
+<p><strong>🎹 FujiKit —— 开源富士 X 系列协议规范 + Swift SDK + CLI</strong>（89 分 / 20 评论）<br />
+    <a href="https://github.com/maam00/fujikit" target="_blank" rel="noopener">https://github.com/maam00/fujikit</a><br />
+    → Jus 点评：<strong>「逆向一个封闭协议并开源成 SDK」</strong>——本周第四次。这是<strong>个人做硬核开源最容易起量的模式</strong>。</p>
+</li>
+<li>
+<p><strong>🎛️ Device —— 免费开源 DAW（Mac/Win/Linux）</strong>（97 分 / 40 评论）<br />
+    <a href="https://devicedaw.github.io/" target="_blank" rel="noopener">https://devicedaw.github.io/</a><br />
+    → Jus 点评：<strong>五年磨一个 DAW 的那种项目。</strong> 开源 + 跨平台。</p>
+</li>
+</ol>
+<hr />
+<h2>🚀 Product Hunt</h2>
+<p>（feed 正常但内容仍是 11-30 那批，无新增）</p>
+<ol>
+<li>Stackpulse — <a href="https://www.producthunt.com/products/stackpulse-2" target="_blank" rel="noopener">https://www.producthunt.com/products/stackpulse-2</a></li>
+<li>Episode — <a href="https://www.producthunt.com/products/episode-2" target="_blank" rel="noopener">https://www.producthunt.com/products/episode-2</a></li>
+<li>Parallel AI for Google Ads — <a href="https://www.producthunt.com/products/parallel-4" target="_blank" rel="noopener">https://www.producthunt.com/products/parallel-4</a></li>
+<li>Voice Cursor — <a href="https://www.producthunt.com/products/voice-cursor" target="_blank" rel="noopener">https://www.producthunt.com/products/voice-cursor</a></li>
+<li>Nashra — <a href="https://www.producthunt.com/products/nashra-turn-followers-into-clients" target="_blank" rel="noopener">https://www.producthunt.com/products/nashra-turn-followers-into-clients</a></li>
+</ol>
+<p>→ Jus 点评：<strong>PH 连续第四天没有值得深挖的。</strong> 不硬凑。</p>
+<hr />
+<h2>🌱 Reddit —— ❌ 本版无数据</h2>
+<ul>
+<li><code>top.json</code> → 403（无 cookie）/ 000（带 cookie）</li>
+<li><code>top.rss</code> → 429（限流）</li>
+<li>判断：<strong>cookie 会话失效 + 触发限流</strong>。需要重新从浏览器导 cookie，或者等限流解除（通常 15-30 分钟）</li>
+</ul>
+<p><strong>上一版（今天凌晨）的 Reddit 数据仍可参考</strong>：女友艺术项目 542 分领跑、换脸工具跌出前五。</p>
+<hr />
+<h2>🎯 今日灵感提炼</h2>
+<ol>
+<li>
+<p><strong>🎯 nvdriver（801分/400评论）—— 这是你的"影响力窗口"，但今天就会关。</strong><br />
+   一天内从 287 → 801。<strong>400 条评论里大量人在问法律边界，而那正是你能答的。</strong><br />
+   → <strong>具体动作</strong>：如果你要写那篇「NVIDIA 驱动栈 + clean-room 法律边界」的解释文，<strong>今天写，明天发。</strong> 这种热度窗口通常只有 48 小时。<br />
+   → 这比任何"如何做开源"的建议都实际：<strong>内情 × 公共事件 = 影响力。</strong></p>
+</li>
+<li>
+<p><strong>🔐 密码学地基这一周动了 5 次：</strong><br />
+   - Anthropic 密码学成果泄露（515分/710评论）<br />
+   - CIRG 独立评估格密码（307分/201评论）<br />
+   - Anthropic 量子算法形式化（162分）<br />
+   - 上周：IACR 离散对数、Google 整数分解、黎曼假设形式化<br />
+   → <strong>结论：x402 的签名层必须可插拔（现在不是建议，是必需）。</strong> 你如果按单一算法写死，一年后可能要重写。</p>
+</li>
+<li>
+<p><strong>📊 「Agent Harness 可视化指南」（176分）—— 这条和你直接相关。</strong><br />
+<strong>Agent Harness 就是你在 openJiuwen 做的东西。</strong> 现在有人把它的架构做成了可视化解释。<br />
+   → <strong>三重用途</strong>：① 验证你的理解 ② 学别人怎么讲这件事 ③ cc-connect 的文档可以直接参考这个讲法<br />
+   → <strong>顺带回答一个问题</strong>：如果你觉得 openJiuwen"过度抽象"，<strong>对比这份指南，你能更具体地说出它哪里错了。这也是你面试/写作的好素材。</strong></p>
+</li>
+<li>
+<p><strong>📜 两家头部公司同一天发「控制」主题长文（Dario 367分/745评论 + OpenAI 145分/226评论）。</strong><br />
+   → <strong>「谁在控制 AI」已经从技术话题变成政策和产品话题。</strong> 你的 agent 权限/审计方向正好在这个叙事里，<strong>而且现在有了 Anthropic CEO 和 OpenAI 官方背书的叙事框架。</strong></p>
+</li>
+<li>
+<p><strong>🕯️ 我上周对你说的那句话，需要更正。</strong><br />
+   我说 Heretic 的告别信（615分）是「一个人做开源最后做不下去」的案例，让你读「别人怎么结束」。<br />
+<strong>今天知道：那不是商业失败，是开发者 Philip Emanuel Weidmann 去世了（405分/145评论）。</strong><br />
+   → <strong>读那封信的意义变了。</strong> 不是学怎么失败，是看一个人在什么处境下还在做东西。<strong>去读一下他做的事，而不只是他的结尾。</strong></p>
+</li>
+<li>
+<p><strong>可操作（按优先级）</strong>：<br />
+   - 🎯 <strong>如果写 nvdriver 那篇解释文，今天写、明天发</strong>（热度窗口 48 小时）<br />
+   - 📊 <strong>读 <a href="https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses">Agent Harness 可视化指南</a></strong> —— 就是 openJiuwen 那套东西，能帮你把"它哪里不行"说具体<br />
+   - 🔐 <strong>x402 签名层做成可插拔</strong> —— 一周内第 5 条密码学地基动摇的证据<br />
+   - 📜 看 <a href="https://darioamodei.com/post/we-must-pace-the-frontier-part-2">Dario 的长文</a> + <a href="https://openai.com/index/people-must-remain-in-control-of-the-future/">OpenAI 的控制宣言</a> —— 你的方向已经在主线叙事里<br />
+   - 🕯️ 读 <a href="https://news.ycombinator.com/item?id=50704546">Heretic 开发者的消息</a> —— 更正我上周的说法<br />
+   - 🎹 看 <a href="https://github.com/maam00/fujikit">FujiKit</a> —— 逆向封闭协议开源成 SDK，个人做硬核开源最容易起量的模式</p>
+</li>
+</ol>
+<hr />
+<p><em>来源：HN Algolia API（Firebase 故障）/ orangebot.ai PH feed / Reddit 不可用</em><br />
+<em>SMT 停抓中</em></p>
+<hr />
+<h2>📎 更新版补充</h2>
 <h2>🧠 Hacker News</h2>
 <ol>
 <li>
