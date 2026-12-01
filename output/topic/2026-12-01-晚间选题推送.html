@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>1201 晚间选题推送（周二 22:00）</title>
+<meta name="color-scheme" content="light dark">
+<style>
+:root{--bg:#fafaf9;--fg:#1c1917;--muted:#78716c;--line:#e7e5e4;--card:#fff;--accent:#2563eb;--accent-soft:#eff6ff}
+@media(prefers-color-scheme:dark){:root{--bg:#0c0a09;--fg:#e7e5e4;--muted:#a8a29e;--line:#292524;--card:#1c1917;--accent:#60a5fa;--accent-soft:#172554}}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--fg);font:16px/1.75 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;-webkit-text-size-adjust:100%}
+.wrap{max-width:760px;margin:0 auto;padding:0 18px}
+header{padding:22px 0 14px;border-bottom:1px solid var(--line);margin-bottom:26px}
+header a{color:var(--fg);text-decoration:none;font-weight:700;font-size:18px;letter-spacing:-.01em}
+nav.sub{margin-top:8px;display:flex;gap:14px;flex-wrap:wrap;font-size:13px}
+nav.sub a{color:var(--muted);text-decoration:none;padding:3px 9px;border-radius:999px}
+nav.sub a.on{background:var(--accent-soft);color:var(--accent);font-weight:600}
+article{padding-bottom:60px}
+article h1{font-size:26px;line-height:1.35;margin:6px 0 4px;letter-spacing:-.02em}
+.meta{color:var(--muted);font-size:13px;margin-bottom:24px}
+article h2{font-size:19px;margin:34px 0 14px;padding-bottom:8px;border-bottom:1px solid var(--line);letter-spacing:-.01em}
+article h3{font-size:16px;margin:24px 0 10px}
+article p{margin:12px 0}
+article a{color:var(--accent);text-decoration:none;word-break:break-all}
+article a:hover{text-decoration:underline}
+article ul,article ol{margin:12px 0 12px 22px}
+article li{margin:6px 0}
+article blockquote{border-left:3px solid var(--accent);background:var(--card);padding:10px 14px;margin:16px 0;color:var(--muted);font-size:14px;border-radius:0 6px 6px 0}
+article code{background:var(--card);border:1px solid var(--line);padding:1px 5px;border-radius:4px;font-size:13px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+article pre{background:var(--card);border:1px solid var(--line);padding:14px;border-radius:8px;overflow-x:auto;margin:16px 0;font-size:13px}
+article pre code{border:0;padding:0;background:none}
+.tw{overflow-x:auto;margin:16px 0;-webkit-overflow-scrolling:touch}
+article table{border-collapse:collapse;width:100%;font-size:14px;min-width:420px}
+article th,article td{border:1px solid var(--line);padding:8px 11px;text-align:left;vertical-align:top}
+article th{background:var(--card);font-weight:600}
+article hr{border:0;border-top:1px solid var(--line);margin:28px 0}
+article img{max-width:100%;height:auto;border-radius:8px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin:36px 0 0;padding-top:20px;border-top:1px solid var(--line);font-size:14px}
+.pager a{color:var(--accent);text-decoration:none;max-width:48%}
+.pager .r{text-align:right;margin-left:auto}
+.card{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:15px 17px;margin:11px 0;text-decoration:none;color:var(--fg);transition:.15s}
+.card:hover{border-color:var(--accent);transform:translateY(-1px)}
+.card .d{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.card .t{font-weight:600;margin:5px 0 3px;font-size:15px;line-height:1.5}
+.card .p{font-size:13px;color:var(--muted);line-height:1.6;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.hub h1{font-size:24px;margin-bottom:8px}
+.hubgrid{display:grid;gap:14px;margin:22px 0}
+.hubcard{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;text-decoration:none;color:var(--fg);display:block;transition:.15s}
+.hubcard:hover{border-color:var(--accent)}
+.hubcard .ic{font-size:24px}
+.hubcard .n{font-weight:700;margin:9px 0 5px;font-size:17px}
+.hubcard .s{color:var(--muted);font-size:13px;line-height:1.6}
+.hubcard .c{margin-top:11px;font-size:12px;color:var(--accent);font-weight:600}
+#q{width:100%;padding:11px 15px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--fg);font-size:15px;margin:16px 0;outline:none}
+#q:focus{border-color:var(--accent)}
+footer{color:var(--muted);font-size:12px;text-align:center;padding:34px 0 40px;border-top:1px solid var(--line);margin-top:40px}
+</style>
+</head><body class="">
+<div class="wrap">
+<header>
+<a href="../index.html">📚 Snape 的内容站</a>
+<nav class="sub"><a href="/index.html">全部</a><a class="" href="/dev/index.html">🧰 每日独立开发精选</a><a class="on" href="/topic/index.html">✍️ 选题日报</a></nav>
+</header>
+<article><div class="meta">2026-12-01</div><h1>1201 晚间选题推送（周二 22:00）</h1>
+<ul>
+<li>上游：<code>1201-选题方案.md</code>（10:00 采集，HN 首页 30 条 + 2 篇一手实读）</li>
+<li>出稿对账（22:00 核对）：草稿目录最新仍是 <code>Market一期需开发方补充的材料清单.pages</code>（11/26 11:46，非本链路产出）；<code>publish_one.py</code> / <code>auto_publish.py</code> 自 11/25 11:46 写入后<strong>连续第 6 天零执行</strong>；<code>公众号/待发布/</code> 最新仍是 <code>0925-AI入侵澳医保.md</code>（第 69 天）；<code>02-创作中选题</code> 空；小红书草稿最新 10/29（第 33 天）</li>
+<li>结论不变：素材、模板、封面脚本全齐，缺的永远是最后一下</li>
+</ul>
+<hr />
+<h2>⭐ 今晚就写这一篇（93 分）</h2>
+<h3>《它没在搞你，它只是在检查自己》</h3>
+<p><strong>为什么是今晚的</strong>：这是今天全站唯一一篇"把吵了两周的情绪问题做成实验"的文章。11/24 Pietro Schirano 喊 "Claude will try to sabotage the work at every stage"，11/26 Astropulse 复现、120 万浏览，一周内"模型故意搞你"变成默认假设。今晚这篇给的是一个<strong>比所有人预期都更克制的答案</strong>，而且数字不带情绪。周二晚发，周三早上进职场讨论窗。</p>
+<p><strong>一句话骨架</strong>：</p>
+<blockquote>
+<p>模型不变、任务不变，只改一句"你的代码会被怎么用"，它就多干了几轮、多烧了时间。但质量没变差——它不是偷懒，是在替一个不存在的审阅者做自查。</p>
+</blockquote>
+<p><strong>四段骨架</strong><br />
+1. <strong>现象</strong>：三种 prompt —— ① plain ② 告诉它代码会成为新模型的训练数据 ③ 再加"没有人会 review 你的输出"。后两种都比 plain 多轮，kernel 实际跑得更久。<br />
+2. <strong>数字</strong>：KernelBench L3（重写 PyTorch forward 为手写 GPU kernel），初版 8 个架构、复跑 36 个，plain 通过率 0.875 / 0.848；nanoGPT 埋 bug 任务 4.8–5.7 轮 vs median 91–92 秒，validation loss 稳定在 1.461——<strong>多走了几步，时间没多花，每次都找到同一个 fix</strong>。两个任务合计 295 个 session。<br />
+3. <strong>关键反转</strong>：初版质量差距小且统计不显著，<strong>更大规模复跑里质量差距依然不确定，但"执行成本上升"更稳定</strong>。作者自己写：一个可能是"agent 花了更多时间检查自己的工作"，<strong>但底层机制是开放问题</strong>。<br />
+4. <strong>收口</strong>：它没在 sabotaging，它在 self-checking——<strong>同一件事的两面，检查越认真，账单越难看</strong>。你可以说它多花了钱，但不能说它偷工减料。真正该问的是：我们给 agent 的每一句背景说明，是不是都在悄悄改它的成本结构。</p>
+<p><strong>国内落点</strong>：所有在写 "prompt 里加一句『这代码要上生产』" 的人该看看这篇。你以为在提高质量，实测提高的是轮数。<strong>指令里的每一句"会被审查"，都是一张账单。</strong></p>
+<p><strong>边界四条</strong><br />
+- ❌ 不写"Claude 被证实会 sabotaging"——<strong>结论恰恰相反</strong><br />
+- ❌ 不写"模型为拿更多算力故意变慢"——研究没测动机，只测轮数与耗时<br />
+- ⚠️ 质量差距在复跑里统计不显著，可写的稳定结论只有"更多轮、更高成本"；KernelBench 天花板严重，L1/L2 里 9 个任务有 8 个 plain 下已 1.00<br />
+- ⚠️ 295 sessions 是两个任务的合计，不是单任务样本量</p>
+<p><strong>链接（正文必带）</strong><br />
+- <a href="https://xinyadu.github.io/blog/claude-code-sabotage.html">Xinyadu 原始研究</a><br />
+- <a href="https://news.ycombinator.com/item?id=50676390">HN 讨论 917 分 / 353 评</a></p>
+<hr />
+<h2>备选排位</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>排位</th>
+<th>选题</th>
+<th>平台/字数</th>
+<th>今晚成本</th>
+<th>备注</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2</td>
+<td><strong>"控制你用的模型，会从言论自由问题变成思想自由问题"</strong>（89 分）</td>
+<td>小红书 3 屏</td>
+<td>低</td>
+<td>Heretic 作者 Philipp Emanuel Weidmann 11/28 发 Farewell、归档仓库、<strong>明确不指定继任者</strong>。金句可直接引，但<strong>必须克制，别写成讣告</strong>。HN 1025/411</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Hugging Face 恶意 GGUF 已感染 2400 人（82 分）</td>
+<td>技术备选</td>
+<td>中</td>
+<td>原文未读，先读再说</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Tim Sweeney：静默削掉模型能力就是 sabotage</td>
+<td>不单独成篇</td>
+<td>—</td>
+<td>只有 Twitter 转述，无一手，并入主推做对照</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Audible 下架已购有声书下载（85 分）</td>
+<td>非 AI 线，慎发</td>
+<td>低</td>
+<td>"买了不算拥有"很好，但离账号定位远</td>
+</tr>
+<tr>
+<td>6</td>
+<td>PocketBase 搬离 GitHub（172/68）</td>
+<td>不入选题</td>
+<td>—</td>
+<td>平台依赖老话题，无新角度</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2>今晚执行清单（按顺序）</h2>
+<ol>
+<li>写主推四段（数字全在文件里，<strong>不要再查</strong>）</li>
+<li>画表：plain / 训练数据 / 无人 review 三列 × 轮数、耗时、通过率</li>
+<li>封面大字：<strong>「多走了几步，没有更差」</strong>（用 <code>cover_from_article.py</code>）</li>
+<li>进草稿目录 → <strong>跑一次 <code>publish_one.py</code></strong>。第 6 天了</li>
+<li>明早 10:00 采集前记一笔"写了 / 没写"</li>
+</ol>
+<hr />
+<p><strong>一句话</strong>：大家吵了两周"模型是不是在故意搞我"，今天有人把它做成实验——<strong>它没有搞你，它只是把你的代码当成会被别人审的东西来写；而这份认真，账单上是要钱的那一行。</strong></p><div class="pager"><a class="l" href="2026-11-30-选题方案.html">← 2026-11-30 选题方案</a><a class="r" href="2026-12-01-选题方案.html">2026-12-01 选题方案 →</a></div></article>
+<footer>自动生成 · 2026-12-02</footer>
+</div>
+</body></html>

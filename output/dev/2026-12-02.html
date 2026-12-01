@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>每日独立开发精选 — 2026-12-02（周三）</title>
+<meta name="color-scheme" content="light dark">
+<style>
+:root{--bg:#fafaf9;--fg:#1c1917;--muted:#78716c;--line:#e7e5e4;--card:#fff;--accent:#2563eb;--accent-soft:#eff6ff}
+@media(prefers-color-scheme:dark){:root{--bg:#0c0a09;--fg:#e7e5e4;--muted:#a8a29e;--line:#292524;--card:#1c1917;--accent:#60a5fa;--accent-soft:#172554}}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--fg);font:16px/1.75 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;-webkit-text-size-adjust:100%}
+.wrap{max-width:760px;margin:0 auto;padding:0 18px}
+header{padding:22px 0 14px;border-bottom:1px solid var(--line);margin-bottom:26px}
+header a{color:var(--fg);text-decoration:none;font-weight:700;font-size:18px;letter-spacing:-.01em}
+nav.sub{margin-top:8px;display:flex;gap:14px;flex-wrap:wrap;font-size:13px}
+nav.sub a{color:var(--muted);text-decoration:none;padding:3px 9px;border-radius:999px}
+nav.sub a.on{background:var(--accent-soft);color:var(--accent);font-weight:600}
+article{padding-bottom:60px}
+article h1{font-size:26px;line-height:1.35;margin:6px 0 4px;letter-spacing:-.02em}
+.meta{color:var(--muted);font-size:13px;margin-bottom:24px}
+article h2{font-size:19px;margin:34px 0 14px;padding-bottom:8px;border-bottom:1px solid var(--line);letter-spacing:-.01em}
+article h3{font-size:16px;margin:24px 0 10px}
+article p{margin:12px 0}
+article a{color:var(--accent);text-decoration:none;word-break:break-all}
+article a:hover{text-decoration:underline}
+article ul,article ol{margin:12px 0 12px 22px}
+article li{margin:6px 0}
+article blockquote{border-left:3px solid var(--accent);background:var(--card);padding:10px 14px;margin:16px 0;color:var(--muted);font-size:14px;border-radius:0 6px 6px 0}
+article code{background:var(--card);border:1px solid var(--line);padding:1px 5px;border-radius:4px;font-size:13px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+article pre{background:var(--card);border:1px solid var(--line);padding:14px;border-radius:8px;overflow-x:auto;margin:16px 0;font-size:13px}
+article pre code{border:0;padding:0;background:none}
+.tw{overflow-x:auto;margin:16px 0;-webkit-overflow-scrolling:touch}
+article table{border-collapse:collapse;width:100%;font-size:14px;min-width:420px}
+article th,article td{border:1px solid var(--line);padding:8px 11px;text-align:left;vertical-align:top}
+article th{background:var(--card);font-weight:600}
+article hr{border:0;border-top:1px solid var(--line);margin:28px 0}
+article img{max-width:100%;height:auto;border-radius:8px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin:36px 0 0;padding-top:20px;border-top:1px solid var(--line);font-size:14px}
+.pager a{color:var(--accent);text-decoration:none;max-width:48%}
+.pager .r{text-align:right;margin-left:auto}
+.card{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:15px 17px;margin:11px 0;text-decoration:none;color:var(--fg);transition:.15s}
+.card:hover{border-color:var(--accent);transform:translateY(-1px)}
+.card .d{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.card .t{font-weight:600;margin:5px 0 3px;font-size:15px;line-height:1.5}
+.card .p{font-size:13px;color:var(--muted);line-height:1.6;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.hub h1{font-size:24px;margin-bottom:8px}
+.hubgrid{display:grid;gap:14px;margin:22px 0}
+.hubcard{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;text-decoration:none;color:var(--fg);display:block;transition:.15s}
+.hubcard:hover{border-color:var(--accent)}
+.hubcard .ic{font-size:24px}
+.hubcard .n{font-weight:700;margin:9px 0 5px;font-size:17px}
+.hubcard .s{color:var(--muted);font-size:13px;line-height:1.6}
+.hubcard .c{margin-top:11px;font-size:12px;color:var(--accent);font-weight:600}
+#q{width:100%;padding:11px 15px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--fg);font-size:15px;margin:16px 0;outline:none}
+#q:focus{border-color:var(--accent)}
+footer{color:var(--muted);font-size:12px;text-align:center;padding:34px 0 40px;border-top:1px solid var(--line);margin-top:40px}
+</style>
+</head><body class="">
+<div class="wrap">
+<header>
+<a href="../index.html">📚 Snape 的内容站</a>
+<nav class="sub"><a href="/index.html">全部</a><a class="on" href="/dev/index.html">🧰 每日独立开发精选</a><a class="" href="/topic/index.html">✍️ 选题日报</a></nav>
+</header>
+<article><div class="meta">2026-12-02</div><h1>每日独立开发精选 — 2026-12-02（周三）</h1>
+<h2>🧠 Hacker News</h2>
+<ol>
+<li>
+<p><strong>🔐 Anthropic 格密码发现的首份独立评估（CIRG）</strong>（<strong>748 分 / 393 评论</strong>，今日第一）<br />
+   <a href="https://cirg.org/statements/1/" target="_blank" rel="noopener">https://cirg.org/statements/1/</a><br />
+   讨论：<a href="https://news.ycombinator.com/item?id=50707834" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=50707834</a><br />
+   → Jus 点评：<strong>昨天 472 → 698 → 748，今天登顶。</strong> 这已经是本周密码学第 6 次震动，而且这次是<strong>第三方学术评估</strong>，不是爆料。<br />
+   → <strong>对你的 x402 结论，我要从「建议」升级成「硬要求」</strong>：<br />
+     &gt; <strong>签名方案做成可插拔的一层，不是架构优雅，是生存必需。</strong><br />
+   → <strong>具体做法</strong>（给你个落地建议）：把签名/验签定义成一个 trait（Rust）或 interface，<strong>第一版就先实现两套</strong>（比如 Ed25519 + 一套后量子候选如 ML-DSA）。<strong>两套并存的成本远低于未来重写。</strong></p>
+</li>
+<li>
+<p><strong>💾 Best Buy 把 4K UHD 光盘重新摆回货架</strong>（<strong>587 分 / 432 评论</strong>）<br />
+   <a href="https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/" target="_blank" rel="noopener">https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/</a><br />
+   讨论：<a href="https://news.ycombinator.com/item?id=50707866" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=50707866</a><br />
+   → Jus 点评：<strong>326 → 408 → 482 → 587，一路涨到第二。</strong><br />
+   → 这不是怀旧，是<strong>需求反转</strong>：流媒体下架、涨价、改协议之后，<strong>「买断 + 实体 + 能离线」重新变成刚需。</strong><br />
+   → <strong>这是本周「你买了但不属于你」主线的第七个证据</strong>（Audible 下架、NYT 劝别升级、PocketBase 迁离、Google 封号、Apple 封号、Convex 偷数据、现在 Best Buy 反转）。<br />
+   → <strong>对你的产品定位</strong>：<strong>「可导出、可离线、不会被远程关闭」在 2026 年已经从功能变成卖点。</strong></p>
+</li>
+<li>
+<p><strong>🎮 Advent of Code 2026 开始</strong>（<strong>364 分 / 166 评论</strong>，新）<br />
+   <a href="https://adventofcode.com/2026" target="_blank" rel="noopener">https://adventofcode.com/2026</a><br />
+   讨论：<a href="https://news.ycombinator.com/item?id=50714945" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=50714945</a><br />
+   → Jus 点评：<strong>一年一度的编程日历。</strong><br />
+   → <strong>但这条对你的价值不是"去刷题"</strong>，是：<strong>这是个人做内容/涨粉最好的时机窗口之一。</strong> 每年 AoC 期间，写解题思路的博客能吃到大量搜索流量，而且持续一个月。<br />
+   → <strong>如果你想练手写技术博客，现在开始写 AoC 解题笔记是成本最低的启动方式</strong>（有确定的题目、有现成的读者、有明确的截止时间）。</p>
+</li>
+<li>
+<p><strong>🚨 假的 Meta Ads Manager App 通过了 App Store 审核，其中两个还是苹果的头部广告主投的</strong>（<strong>182 分 / 77 评论</strong>，新）<br />
+   <a href="https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-re" target="_blank" rel="noopener">https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-re</a><br />
+   讨论：<a href="https://news.ycombinator.com/item?id=50714812" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=50714812</a><br />
+   → Jus 点评：<strong>这条直接击穿「App Store 审核 = 安全」的假设。</strong><br />
+   → <strong>和昨天那条「Apple 封开发者账号 69 天无人回应」（322分）是一对</strong>：<strong>审核能被绕过，申诉却无人回应。</strong> 平台既不可靠也不可申诉。<br />
+   → <strong>对你的启示</strong>：如果你真要做 Mac/iOS 应用，<strong>别指望审核保护你的用户，也别指望申诉保护你。</strong></p>
+</li>
+<li>
+<p><strong>🐧 Squashfs：修复大量 AI 问题与 AI 风格问题</strong>（<strong>179 分 / 130 评论</strong>，Linux 内核邮件列表）<br />
+   <a href="https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html" target="_blank" rel="noopener">https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html</a><br />
+   讨论：<a href="https://news.ycombinator.com/item?id=50713966" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=50713966</a><br />
+   → Jus 点评：<strong>这条我很喜欢，因为它很具体地展示了 AI 写代码的后果。</strong><br />
+   → 内核提交里出现「修复 AI 引入的问题和 AI 风格问题」这种 commit message——<strong>意味着 AI 生成的代码已经进入 Linux 内核，并且正在被返工。</strong><br />
+   → <strong>对你的副业方向是极强的实证</strong>：<strong>「AI 代码质检」不是假想需求，是内核维护者正在手工做的事。</strong> 而且这条 130 条评论说明社区很在意。<br />
+   → <strong>顺带</strong>：你如果以后写「AI 代码质量问题」的文章，这是一个绝佳的引用案例——<strong>不是理论，是内核 LKML 上的真实 commit。</strong></p>
+</li>
+<li>
+<p><strong>📄 「写论文不再是信号」</strong>（<strong>342 分 / 269 评论</strong>）<br />
+   <a href="https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/" target="_blank" rel="noopener">https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/</a><br />
+   讨论：<a href="https://news.ycombinator.com/item?id=50706635" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=50706635</a><br />
+   → Jus 点评：<strong>167 → 225 → 342，评论 168 → 207 → 269。今天涨得最均衡的一条。</strong><br />
+   → <strong>论点正在被广泛接受</strong>：AI 让文字变廉价，真正值钱的是<strong>能跑的东西、有数据的实录、别人拿不到的内情</strong>。<br />
+   → <strong>这是你「开源影响力 &gt; 商业回报」定位的外部背书。</strong></p>
+</li>
+<li>
+<p><strong>⚡ Hetzner 推理 API</strong>（<strong>405 分 / 138 评论</strong>）<br />
+   <a href="https://news.ycombinator.com/item?id=50712416" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=50712416</a><br />
+   → Jus 点评：<strong>247 → 405，一天翻倍。</strong> 欧洲性价比云开始做推理。<br />
+   → <strong>算成本时用 Hetzner 当基准</strong>。做国内产品延迟不够，做海外开源项目正好。</p>
+</li>
+<li>
+<p><strong>🏢 Bob's Company</strong>（<strong>359 分 / 205 评论</strong>）<br />
+   <a href="https://news.ycombinator.com/item?id=50712373" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=50712373</a><br />
+   → Jus 点评：标题太隐晦，但 205 条评论说明有故事。<strong>等有空再挖。</strong></p>
+</li>
+<li>
+<p><strong>🎯 CrowdGPT —— 众筹训练的 AI</strong>（<strong>549 分 / 208 评论</strong>）<br />
+   <a href="https://www.crowdgpt.net/" target="_blank" rel="noopener">https://www.crowdgpt.net/</a><br />
+   → Jus 点评：<strong>304 → 388 → 448 → 549。这条涨得很稳。</strong><br />
+   → <strong>「把参与感本身做成产品」</strong> —— 对你的开源影响力思路有直接可借鉴的地方：<strong>让用户成为共同作者，而不只是使用者。</strong></p>
+</li>
+<li>
+<p><strong>🧠 「目标不管用，靠价值观」</strong>（187 分 / 73 评论，新）<br />
+    <a href="https://adam.ci/train/goals-do-not-work/" target="_blank" rel="noopener">https://adam.ci/train/goals-do-not-work/</a><br />
+    讨论：<a href="https://news.ycombinator.com/item?id=50713342" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=50713342</a><br />
+    → Jus 点评：<strong>这条我想多说两句，因为它和你现在的处境有关。</strong><br />
+    → 你有一个很硬的目标：<strong>6 个月第一笔付费，1 年副业年入 10 万。</strong> 但这一周的日报里，真实数据一直在告诉你：<strong>两年、四年、八年。</strong><br />
+    → <strong>目标和现实的落差，会成为焦虑的来源。</strong> 而这条的建议是：<strong>换成价值观/系统——「我每天做两小时开源」比「我一年赚 10 万」更可控，而且不会因为没达成而自我否定。</strong><br />
+    → <strong>我的建议</strong>：把「年入 10 万」换成「每周固定推进 cc-connect 的 N 个具体任务」。<strong>目标给你方向，系统给你进展。</strong></p>
+</li>
+<li>
+<p><strong>✍️ Show HN: 给 coding agent 写的文字做润色的 GUI</strong>（123 分 / 26 评论，新）<br />
+    <a href="https://draftmux.raine.dev/" target="_blank" rel="noopener">https://draftmux.raine.dev/</a><br />
+    → Jus 点评：<strong>「AI 生成之后的第二道工序」正在成为产品品类</strong>（前面有 AI 代码检测、AI 视频检测、现在 AI 文字润色）。<br />
+    → <strong>这个方向和你的测试背景同源</strong>：不是产出，是质检。</p>
+</li>
+<li>
+<p><strong>⌨️ 为什么键盘和电话数字顺序不一样？（2020）</strong>（135 分 / 9 评论）<br />
+    <a href="https://retrocomputing.stackexchange.com/questions/15611" target="_blank" rel="noopener">https://retrocomputing.stackexchange.com/questions/15611</a><br />
+    → Jus 点评：经典冷知识。轻松读。</p>
+</li>
+</ol>
+<hr />
+<h2>🚀 Product Hunt（12-01）</h2>
+<ol>
+<li><strong>Trophy 2.0</strong> — <a href="https://www.producthunt.com/products/trophy-1-0" target="_blank" rel="noopener">https://www.producthunt.com/products/trophy-1-0</a></li>
+<li><strong>AEOsome</strong> — <a href="https://www.producthunt.com/products/aeosome" target="_blank" rel="noopener">https://www.producthunt.com/products/aeosome</a><br />
+   → Jus 点评：<strong>AEO = Answer Engine Optimization</strong>，即「让 AI 搜索推荐你」。<strong>和上周那个「怎么检查 ChatGPT 是否推荐你的 SaaS」是同一条线。GEO/AEO 正在成为一个正式品类。</strong></li>
+<li><strong>MAI Cyber 2 Flash</strong> — <a href="https://www.producthunt.com/products/mai-image-2-3" target="_blank" rel="noopener">https://www.producthunt.com/products/mai-image-2-3</a></li>
+<li><strong>Mistral Clipstral</strong> — <a href="https://www.producthunt.com/products/mistral-7b" target="_blank" rel="noopener">https://www.producthunt.com/products/mistral-7b</a><br />
+   → Jus 点评：<strong>Mistral 上 PH 了。</strong> 欧洲模型在认真做产品分发。</li>
+<li><strong>slsh.it</strong> — <a href="https://www.producthunt.com/products/slsh-it" target="_blank" rel="noopener">https://www.producthunt.com/products/slsh-it</a></li>
+<li><strong>HeyArlo</strong> — <a href="https://www.producthunt.com/products/heyarlo" target="_blank" rel="noopener">https://www.producthunt.com/products/heyarlo</a></li>
+<li><strong>Obvious</strong> — <a href="https://www.producthunt.com/products/obvious" target="_blank" rel="noopener">https://www.producthunt.com/products/obvious</a></li>
+<li><strong>Episode</strong> — <a href="https://www.producthunt.com/products/episode-2" target="_blank" rel="noopener">https://www.producthunt.com/products/episode-2</a></li>
+</ol>
+<p>→ Jus 点评：<strong>PH 第五天偏弱，但今天至少有了 AEOsome 和 Mistral 两个有点意思的。</strong></p>
+<hr />
+<h2>🌱 Reddit（r/SideProject）</h2>
+<ol>
+<li>
+<p><strong>📱 「我的笔记本现在会抓我刷手机」—— 174 分，今日第一</strong><br />
+   <a href="https://reddit.com/r/SideProject/comments/1y9ih6z/my_laptop_now_catches_me_doomscrolling/" target="_blank" rel="noopener">https://reddit.com/r/SideProject/comments/1y9ih6z/my_laptop_now_catches_me_doomscrolling/</a><br />
+   → Jus 点评：<strong>95 → 174，一天又翻倍。</strong><br />
+   → <strong>「因为我自己的坏习惯」型产品，两周内第 5 次领跑。</strong> 这个规律现在已经不是趋势，是规律了。</p>
+</li>
+<li>
+<p><strong>🧠 Neural Canvas —— CNN 可视化</strong>（126 分 / 16 评论，新）<br />
+   <a href="https://reddit.com/r/SideProject/comments/1y9wy30/neural_canvas_cnn_visualization/" target="_blank" rel="noopener">https://reddit.com/r/SideProject/comments/1y9wy30/neural_canvas_cnn_visualization/</a><br />
+   → Jus 点评：<strong>CNN 特征图可视化。</strong> 技术上不难，但<strong>「让黑盒可见」永远是受欢迎的题材</strong>。<br />
+   → <strong>对你的启发</strong>：你做 AI 测试系统，<strong>如果能把「测试覆盖了什么、漏了什么」可视化出来，那本身就是个产品。</strong> 这是你每天都在做但没产品化的事。</p>
+</li>
+<li>
+<p><strong>🎮 「$100 放在 3.205mm 缝里」—— 106 分 / 138 评论</strong><br />
+   <a href="https://reddit.com/r/SideProject/comments/1y9d8z1/i_built_a_free_browser_game_with_100_inside_a/" target="_blank" rel="noopener">https://reddit.com/r/SideProject/comments/1y9d8z1/i_built_a_free_browser_game_with_100_inside_a/</a><br />
+   → Jus 点评：<strong>评论 138 &gt; 分数 106，昨天是 107 评论。</strong> 讨论热度超过投票热度，说明这是「想让人说话」的项目。</p>
+</li>
+<li>
+<p><strong>💾 「受够了把客户文件传到随机在线压缩工具，我做了个免费的（本地）」</strong>（30 分 / 6 评论，新）<br />
+   <a href="https://reddit.com/r/SideProject/comments/1ya37tk/tired_of_uploading_client_files_to_random_online/" target="_blank" rel="noopener">https://reddit.com/r/SideProject/comments/1ya37tk/tired_of_uploading_client_files_to_random_online/</a><br />
+   → Jus 点评：<strong>本周「本地优先」第 N 次出现</strong>（本地文件搜索、本地抠图、PDF 编辑器、这个压缩工具）。<br />
+   → <strong>这个配方已经确定有效</strong>：找一个"必须上传到别人的服务器"的日常操作，做成浏览器本地版。<strong>成本低、需求真、故事好讲。</strong><br />
+   → <strong>你的版本可以是</strong>：<strong>「受够了把固件日志/芯片配置上传到别人服务器」</strong> —— 这是个真实痛点，而且没人做。</p>
+</li>
+<li>
+<p><strong>📲 PingDrop —— Android ↔ Mac 桥接</strong>（30 分 / 5 评论，新）<br />
+   <a href="https://reddit.com/r/SideProject/comments/1y9u4ta/my_side_project_pingdrop_an_android_mac_bridge/" target="_blank" rel="noopener">https://reddit.com/r/SideProject/comments/1y9u4ta/my_side_project_pingdrop_an_android_mac_bridge/</a><br />
+   → Jus 点评：<strong>Android 和 macOS 之间的通知/通话/剪贴板同步。</strong> 这是 AirDrop 生态的缺口，受众明确。</p>
+</li>
+<li>
+<p><strong>🌞 「我认识的人都在抑郁，所以我做了个只有好消息的网站」</strong>（27 分 / 20 评论，新）<br />
+   <a href="https://reddit.com/r/SideProject/comments/1y9zygh/everyone_i_know_is_depressed_so_i_created_a/" target="_blank" rel="noopener">https://reddit.com/r/SideProject/comments/1y9zygh/everyone_i_know_is_depressed_so_i_created_a/</a><br />
+   → Jus 点评：<strong>情绪价值型产品。</strong> 和「Complain to me」「无意义的蜗牛」「永不抵达的火车」同族。<br />
+   → <strong>2026 年的一个明显趋势：负面情绪驱动的产品在变多</strong>（逃逸、治愈、无意义、抱怨）。<strong>这是时代的情绪指标。</strong></p>
+</li>
+<li>
+<p><strong>其他</strong><br />
+   - 🐌 <a href="https://reddit.com/r/SideProject/comments/1y9hqoo/boop_a_pointless_snail_simulator/">BOOP 无意义蜗牛模拟器</a>（36分）—— 「Pointless」已成品类标签<br />
+   - 📋 <a href="https://reddit.com/r/SideProject/comments/1y9dedo/i_maintain_a_list_of_open_source_saas/">开源 SaaS boilerplate 清单</a>（19分/12评论）</p>
+</li>
+</ol>
+<hr />
+<h2>🎯 今日灵感提炼</h2>
+<ol>
+<li>
+<p><strong>🐧 「Squashfs：修复大量 AI 问题和 AI 风格问题」（179分/130评论）—— 今天最有力的实证。</strong><br />
+<strong>Linux 内核的 commit message 里出现了「修复 AI 引入的问题」。</strong><br />
+   → 这意味着：<strong>AI 生成的代码已经进了内核，并且正在被返工。</strong><br />
+   → <strong>你的「AI 代码质检」方向不再是假想需求，是内核维护者正在手工做的事。</strong> 而且这件事有 LKML 上的白纸黑字。<br />
+   → <strong>具体用处</strong>：如果你以后写这方面文章，这是最好的引用——<strong>不是理论推演，是 Linux 内核邮件列表里的真实提交。</strong></p>
+</li>
+<li>
+<p><strong>🔐 密码学第 6 次震动，我把建议升级成硬要求。</strong><br />
+   CIRG 独立评估 748 分登顶。<br />
+   → <strong>x402 签名层可插拔，第一版就实现两套</strong>（比如 Ed25519 + ML-DSA）。<strong>两套并存的成本，远低于未来重写。</strong></p>
+</li>
+<li>
+<p><strong>💾 Best Buy 587 分第二 —— 「你买了但不属于你」的第 7 个证据，而且这次是需求反转。</strong><br />
+   流媒体下架、涨价、改协议之后，<strong>「买断 + 实体 + 能离线」重新变成刚需。</strong><br />
+   → <strong>你的产品如果承诺「可导出、可离线、不会被远程关闭」，在 2026 年是卖点不是功能。</strong></p>
+</li>
+<li>
+<p><strong>🧠 「目标不管用，靠价值观」（187分）—— 这条是给你个人的。</strong><br />
+   你有硬目标（6 个月付费、1 年 10 万），但这周的真实数据一直在说：<strong>两年、四年、八年。</strong><br />
+   → <strong>落差会变成焦虑。建议把目标换成系统</strong>：「每周推进 N 个 cc-connect 具体任务」比「年入 10 万」更可控，也不会因为没达成而自我否定。<br />
+   → <strong>目标给方向，系统给进展。</strong></p>
+</li>
+<li>
+<p><strong>🎮 Advent of Code 开始了（364分）—— 这是你练手写技术博客最好的时机窗口。</strong><br />
+   不是让你刷题，是：<strong>AoC 期间写解题笔记能吃一个月的搜索流量，而且有确定题目、现成读者、明确截止时间。</strong><br />
+   → <strong>成本最低的技术写作启动方式。</strong></p>
+</li>
+<li>
+<p><strong>🚨 假 Meta Ads 应用通过 App Store 审核（182分）+ 昨天 Apple 封号 69 天无人回应（322分）</strong><br />
+   → <strong>审核能被绕过，申诉却无人回应。平台既不可靠也不可申诉。</strong> 做应用别指望这两件事。</p>
+</li>
+<li>
+<p><strong>可操作（按优先级）</strong>：<br />
+   - 🐧 <strong>读 <a href="https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html">Squashfs AI 返工</a></strong> —— 你的「AI 代码质检」方向最硬的实证<br />
+   - 🔐 <strong>x402 第一版就实现两套签名</strong>（Ed25519 + ML-DSA），成本远低于重写<br />
+   - 🧠 <strong>把「年入 10 万」换成「每周 N 个具体任务」</strong> —— 目标给方向，系统给进展<br />
+   - 🎮 <strong>开始写 AoC 解题笔记</strong> —— 一个月流量窗口，成本最低的技术写作启动<br />
+   - 💾 想一个「必须上传到别人服务器」的日常操作做成本地版 —— 本周第 N 次验证有效（你的版本：固件日志/芯片配置）<br />
+   - 🧠 看 <a href="https://reddit.com/r/SideProject/comments/1y9wy30/neural_canvas_cnn_visualization/">Neural Canvas</a> —— 把「黑盒」可视化就是产品，你的测试覆盖率可视化同理</p>
+</li>
+</ol>
+<hr />
+<p><em>来源：HN Algolia API（Firebase 仍故障）/ orangebot.ai PH feed / Reddit JSON API(cookie)</em><br />
+<em>SMT 停抓中</em></p><div class="pager"><a class="l" href="2026-12-01.html">← 2026-12-01</a></div></article>
+<footer>自动生成 · 2026-12-02</footer>
+</div>
+</body></html>
