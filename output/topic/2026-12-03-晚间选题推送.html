@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>1203 晚间选题推送</title>
+<meta name="color-scheme" content="light dark">
+<style>
+:root{--bg:#fafaf9;--fg:#1c1917;--muted:#78716c;--line:#e7e5e4;--card:#fff;--accent:#2563eb;--accent-soft:#eff6ff}
+@media(prefers-color-scheme:dark){:root{--bg:#0c0a09;--fg:#e7e5e4;--muted:#a8a29e;--line:#292524;--card:#1c1917;--accent:#60a5fa;--accent-soft:#172554}}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--fg);font:16px/1.75 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;-webkit-text-size-adjust:100%}
+.wrap{max-width:760px;margin:0 auto;padding:0 18px}
+header{padding:22px 0 14px;border-bottom:1px solid var(--line);margin-bottom:26px}
+header a{color:var(--fg);text-decoration:none;font-weight:700;font-size:18px;letter-spacing:-.01em}
+nav.sub{margin-top:8px;display:flex;gap:14px;flex-wrap:wrap;font-size:13px}
+nav.sub a{color:var(--muted);text-decoration:none;padding:3px 9px;border-radius:999px}
+nav.sub a.on{background:var(--accent-soft);color:var(--accent);font-weight:600}
+article{padding-bottom:60px}
+article h1{font-size:26px;line-height:1.35;margin:6px 0 4px;letter-spacing:-.02em}
+.meta{color:var(--muted);font-size:13px;margin-bottom:24px}
+article h2{font-size:19px;margin:34px 0 14px;padding-bottom:8px;border-bottom:1px solid var(--line);letter-spacing:-.01em}
+article h3{font-size:16px;margin:24px 0 10px}
+article p{margin:12px 0}
+article a{color:var(--accent);text-decoration:none;word-break:break-all}
+article a:hover{text-decoration:underline}
+article ul,article ol{margin:12px 0 12px 22px}
+article li{margin:6px 0}
+article blockquote{border-left:3px solid var(--accent);background:var(--card);padding:10px 14px;margin:16px 0;color:var(--muted);font-size:14px;border-radius:0 6px 6px 0}
+article code{background:var(--card);border:1px solid var(--line);padding:1px 5px;border-radius:4px;font-size:13px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+article pre{background:var(--card);border:1px solid var(--line);padding:14px;border-radius:8px;overflow-x:auto;margin:16px 0;font-size:13px}
+article pre code{border:0;padding:0;background:none}
+.tw{overflow-x:auto;margin:16px 0;-webkit-overflow-scrolling:touch}
+article table{border-collapse:collapse;width:100%;font-size:14px;min-width:420px}
+article th,article td{border:1px solid var(--line);padding:8px 11px;text-align:left;vertical-align:top}
+article th{background:var(--card);font-weight:600}
+article hr{border:0;border-top:1px solid var(--line);margin:28px 0}
+article img{max-width:100%;height:auto;border-radius:8px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin:36px 0 0;padding-top:20px;border-top:1px solid var(--line);font-size:14px}
+.pager a{color:var(--accent);text-decoration:none;max-width:48%}
+.pager .r{text-align:right;margin-left:auto}
+.card{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:15px 17px;margin:11px 0;text-decoration:none;color:var(--fg);transition:.15s}
+.card:hover{border-color:var(--accent);transform:translateY(-1px)}
+.card .d{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.card .t{font-weight:600;margin:5px 0 3px;font-size:15px;line-height:1.5}
+.card .p{font-size:13px;color:var(--muted);line-height:1.6;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.hub h1{font-size:24px;margin-bottom:8px}
+.hubgrid{display:grid;gap:14px;margin:22px 0}
+.hubcard{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;text-decoration:none;color:var(--fg);display:block;transition:.15s}
+.hubcard:hover{border-color:var(--accent)}
+.hubcard .ic{font-size:24px}
+.hubcard .n{font-weight:700;margin:9px 0 5px;font-size:17px}
+.hubcard .s{color:var(--muted);font-size:13px;line-height:1.6}
+.hubcard .c{margin-top:11px;font-size:12px;color:var(--accent);font-weight:600}
+#q{width:100%;padding:11px 15px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--fg);font-size:15px;margin:16px 0;outline:none}
+#q:focus{border-color:var(--accent)}
+footer{color:var(--muted);font-size:12px;text-align:center;padding:34px 0 40px;border-top:1px solid var(--line);margin-top:40px}
+</style>
+</head><body class="">
+<div class="wrap">
+<header>
+<a href="../index.html">📚 Snape 的内容站</a>
+<nav class="sub"><a href="/index.html">全部</a><a class="" href="/dev/index.html">🧰 每日独立开发精选</a><a class="on" href="/topic/index.html">✍️ 选题日报</a></nav>
+</header>
+<article><div class="meta">2026-12-03</div><h1>1203 晚间选题推送</h1>
+<blockquote>
+<p>生成时间：2026-12-03 22:00 (Asia/Shanghai)<br />
+执行模式：晚间精选（1203 上午选题方案承接 + 1201/1202 库存承接）<br />
+审核标准：热度 30% + 独特角度 40% + 国内关注 30%</p>
+</blockquote>
+<hr />
+<h2>🎯 今晚精选（3 条）</h2>
+<h3>1. 秘密的内部模型，是一种权力 ✅ (95分)</h3>
+<ul>
+<li><strong>来源</strong>：<code>1203-选题方案.md</code> 第 1 条（今日 HN 第 4，540/355，一手已读）</li>
+<li><strong>原文链接</strong>：<a href="https://www.dwarkesh.com/p/no-internal-external-gap">Dwarkesh 原文</a> | <a href="https://news.ycombinator.com/item?id=50735572">HN 讨论 50735572</a></li>
+<li><strong>一句话</strong>：Dwarkesh Patel 12/02 发文，开头直接喊 "Mr. Amodei, tear down this wall!"。Dario Amodei 刚提过「pacing」——给递归自我改进限速、新模型先设 <strong>60–90 天等待期</strong>且期间不许拿去训练下一代。Dwarkesh 的修改案只有一句：<strong>等待期必须公开部署，任何模型要用于造下一代之前，先向公众开放至少 90 天</strong>。他给了四个理由：在真实用户身上迭代对齐、唤醒公众与政府、打破顶尖实验室内部的权力集中、降低军备竞赛。也明确划了自己不是在主张什么（不是每个模型都要发、不是省掉安全评估与护栏）。</li>
+<li><strong>核心角度</strong>：<strong>问题不是"要不要公开"，是"公开它是为了谁"</strong>。三刀：① 把"应该透明"这种空话落成一条可表决的条款——"90 天公开部署期"，精确一百倍；② 内部模型本身就是供应链问题：<strong>外面的人只能测二线模型、评委只看得到一线模型、监管只能读企业自述</strong>——正好接上 1202 的 Amazon Ergo「厂商自测、第三方未复现」；③ 国内视角：我们的头部公司同样"内部预训练、外部降级发布"，抽掉人名讲机制，这个角度在国内近乎空白。</li>
+<li><strong>标题备选</strong>：<br />
+  1. 秘密的内部模型，是一种权力<br />
+  2. 「先给别人用 90 天，再拿它造下一代」：一个能投票的 AI 监管提案<br />
+  3. 你测的那个模型，可能不是他们最强的那个</li>
+<li><strong>推荐平台</strong>：公众号（政策深度 2000–3000 字）+ Twitter（"先公开部署 90 天才许造下一代"）+ 小红书（"AI 公司不让你用的那个模型才最厉害"）</li>
+<li><strong>状态</strong>：⭐ 今晚最高优先级。⚠️ Amodei 的 pacing 原文<strong>只读了二手转述</strong>，落稿前需实读原文；Dwarkesh 观点 ≠ 政策事实，须分清。</li>
+</ul>
+<h3>2. 管 coding agent 不是管理，是微观管理 (93分)</h3>
+<ul>
+<li><strong>来源</strong>：<code>1203-选题方案.md</code> 第 3 条（今日 HN 第 6，355/306，一手已读）</li>
+<li><strong>原文链接</strong>：<a href="https://marcarea.com/weblog/2026/11/04/ai-and-me">MarcArea 原文</a> | <a href="https://news.ycombinator.com/item?id=50732864">HN 讨论 50732864</a></li>
+<li><strong>一句话</strong>：一位<strong>做了 17 年网页外包</strong>的人写了自己关门的决定："自由职业网页开发在短短几个月里成了过去式——客户花几个 token 就能得到更好的结果，只要 token 还这么便宜，我的生意就撑不下去。"最锋利的一句：<strong>"现在的工作是管 coding agent。但任何做过管理的人都知道，这是微观管理，不是管理。你必须把它产出的每一样东西都读一遍才能避免出错。等管 agent 从微观管理变成真正的管理的那天，就是编程被解决的那天。"</strong> 他也写了另一面：一个人能当一支军队，他用 LLM 学日语、做出一个 macOS 词典，"一次都没看过 XML 结构和苹果的词典架构"。</li>
+<li><strong>核心角度</strong>：<strong>这不是"AI 取代程序员"，是"AI 把一个老板变成了质检员"</strong>。三刀：① "微观管理不是管理"这句话读者会立刻认出自己的日常，可直接做标题；② 反鸡汤——17 年老兵的结论不是"快来学 AI"，而是"<strong>会编程仍是优势，因为你要判断产出是不是胡扯</strong>"；③ 与备选「软件的 Uber 化」拼成一组：个人视角（我关门了）+ 结构视角（总需求暴涨、单价归零）。</li>
+<li><strong>标题备选</strong>：<br />
+  1. 管 coding agent 不是管理，是微观管理<br />
+  2. 干了 17 年的网页外包，我决定关门<br />
+  3. 等它从"微观管理"变成"管理"，编程就被解决了</li>
+<li><strong>推荐平台</strong>：公众号（职业/情绪向，最易共鸣，成本最低）+ 小红书（故事型）+ Twitter（"micro-management, not management"）</li>
+<li><strong>状态</strong>：高优先级，<strong>今天写作成本最低的一篇</strong>。⚠️ 原文发布于 <strong>2026-11-04</strong>，HN 今天才顶上来，<strong>须注明"作者 11 月初写的"</strong>，别写成今日新闻。</li>
+</ul>
+<h3>3. NSA 说"现在就开始搬"，而且没给缓冲期 (89分)</h3>
+<ul>
+<li><strong>来源</strong>：<code>1203-选题方案.md</code> 第 2 条（今日 HN 第 1，1621/867，一手解读已读）</li>
+<li><strong>原文链接</strong>：<a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/">NSA 新闻稿</a> | <a href="https://words.filippo.io/nsa-advisory/">Filippo 解读</a> | <a href="https://news.ycombinator.com/item?id=50730738">HN 讨论 50730738</a></li>
+<li><strong>一句话</strong>：Filippo Valsorda（Go 加密库负责人）当天仓促写了解读：<strong>256 位椭圆曲线（P-256、Curve25519/X25519/Ed25519）"可能已被攻破，或者比我们以为的弱得多"</strong>；RSA 与 P-384 只能当过桥的创可贴；<strong>唯一方向是 ML-DSA 与 ML-KEM，而且要比原计划快得多</strong>。他还点出两个容易被忽略的细节：NSA 顶层口径写的是"PQC"而非"CNSA 2.0"（后者被降级到脚注），说明 ML-DSA/ML-KEM 本身没出新问题；"昨天那个格密码结果完全是理论性的，不该被那么关注"。</li>
+<li><strong>核心角度</strong>：<strong>这是"倒计时被提前"的一天，不是"多了一个算法选项"</strong>。三刀：① 最反直觉的一句是"椭圆曲线可能已经破了"——不是"未来量子计算机会破"，是"现在就要假定它破"；② 对普通人只有一个动作："as usual, make sure you can update things"，这句可做整篇落点；③ 与选题 1 同构：<strong>都是"你手上用的，可能已经不是你以为安全的那个东西"</strong>。</li>
+<li><strong>标题备选</strong>：<br />
+  1. NSA 说现在就要搬家：椭圆曲线可能已经不安全了<br />
+  2. 你手机里的那把锁，可能要提前换了<br />
+  3. 后量子迁移从"以后"变成了"立刻"</li>
+<li><strong>推荐平台</strong>：公众号（科普向 + "哪类算法→怎么办"表）+ Twitter</li>
+<li><strong>状态</strong>：高优先级。⚠️ NSA 面向的是<strong>国家安全系统（NSS）</strong>，<strong>不可写成"全球强制标准"</strong>；"可能已被攻破"是 Filippo 的解读，不是 NSA 原文。</li>
+</ul>
+<hr />
+<h2>📦 库存承接（1201–1202 遗留，仍未落稿）</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>选题</th>
+<th>分数</th>
+<th>推荐平台</th>
+<th>备注</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>4</td>
+<td>你离开的那杯咖啡占掉 23% Claude 账单（HN 334/147）</td>
+<td>94</td>
+<td>公众号+Twitter</td>
+<td><strong>1202 主推，素材完备可直接落稿</strong>，今已隔 1 天</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Amazon Ergo 开源权重 agent 模型（HN 982/414）</td>
+<td>90</td>
+<td>公众号</td>
+<td>须标"厂商自测、第三方未复现"</td>
+</tr>
+<tr>
+<td>6</td>
+<td>只改一句话，Claude Code 多干几轮活（HN 917/353）</td>
+<td>91</td>
+<td>公众号+Twitter</td>
+<td>1201 主推；与 #4 是同一主线上下集</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Heretic 作者走了，仓库归档（HN 1025/411）</td>
+<td>88</td>
+<td>公众号</td>
+<td>长青，"Free Speech → Free Thought"</td>
+</tr>
+<tr>
+<td>8</td>
+<td>atproto Spaces 公测（HN 232/98）</td>
+<td>86</td>
+<td>公众号</td>
+<td>beta，须带时间戳</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Audible 下架已购有声书下载（HN 1102/430）</td>
+<td>86</td>
+<td>小红书</td>
+<td>非 AI 但传播力强</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Nvidia × SpaceX 太空数据中心（HN 314/932）</td>
+<td>84</td>
+<td>公众号</td>
+<td>长期叙事，不抢</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2>💡 今晚组稿建议</h2>
+<p><strong>今晚主线：发布权日——谁决定模型什么时候见人。</strong></p>
+<p>1202 是「账本日」（停顿标价、工时标价、数据标价），<strong>1203 转向「发布权」</strong>：选题 1 争的是<strong>模型什么时候对公众可见</strong>，选题 2 讲的是<strong>产品什么时候不再需要人写</strong>，选题 3 提醒<strong>你手里那把锁什么时候已经不安全了</strong>。三条都在讲同一件事：<strong>你以为的"还没到时候"，已经被别人提前决定了</strong>。</p>
+<p><strong>A. 主稿建议（今晚）</strong> — 说实话：<strong>#2「微观管理不是管理」是成本最低的一篇</strong>。一手短文、结构清楚、金句可直接当标题，1500 字能收，今晚 11 点前能结束。#1 深度稿留给明天白天写更合适（还得先实读 Amodei 原文）。</p>
+<p><strong>B. 深度（明天）</strong> — #1 内部模型是权力。政策深度稿，需要读 Amodei pacing 原文，别赶。</p>
+<p><strong>C. 科普备选</strong> — #3 后量子密码。可做「一张表讲完：你用的加密还剩多久」，适合周末。</p>
+<p><strong>D. 清库存</strong> — #4 缓存账单素材完好但已隔一天，建议与 #6 合并成「agent 成本双稿」，别再单独排队。</p>
+<p><strong>承接主线</strong>：1130「加班费按四倍算」→ 1201「它更认真地检查自己」→ 1202「认真和停顿都标价」→ 1203 <strong>「谁有权决定什么时候见人」</strong>。</p>
+<hr />
+<h2>⚠️ 数据核实提醒</h2>
+<ol>
+<li><strong>选题 1（内部模型）</strong>：Amodei 的「60–90 天等待期」来自二手转述，<strong>落稿前必读 Amodei pacing 原文</strong>；Dwarkesh 的「90 天公开部署」是他个人的修改提案，<strong>不是已出台政策</strong>，行文勿混淆。</li>
+<li><strong>选题 2（微观管理）</strong>：原文发布于 <strong>2026-11-04</strong>，今日才被 HN 顶起；"17 年"、"几个月"均为作者自述，无第三方核实。</li>
+<li><strong>选题 3（NSA）</strong>：面向美国<strong>国家安全系统（NSS）</strong>，非全球强制；"椭圆曲线可能已破"是 Filippo 解读；格密码结果"纯理论"也是他的判断。</li>
+<li><strong>库存 5（Amazon Ergo）</strong>：厂商自测 + 自建 held-out 集；"超过 GPT-5.5/Opus 4.8"中两者均为<strong>上一代</strong>闭源模型。</li>
+<li><strong>库存 9（Audible）</strong>：已 2 天，发布前须复核是否已恢复下载。</li>
+</ol>
+<hr />
+<h2>📊 出稿对账（22:00 核对）</h2>
+<ul>
+<li><code>公众号/草稿/</code> 最新落稿：<strong>11/25 11:46</strong>（<code>publish_one.py</code>），零执行 <strong>第 8 天</strong></li>
+<li>1122–1202 连续 <strong>12 天零落稿</strong></li>
+<li><code>公众号/待发布/</code> 最新仍 <code>0925-AI入侵澳医保.md</code>（9/25 22:00），<strong>第 69 天</strong></li>
+<li><code>02-创作中选题/</code> 空</li>
+<li>昨日 3 条（缓存账单 / Amazon Ergo / atproto Spaces）<strong>均未落稿</strong></li>
+<li>今日新增：本条推送（<code>1203-晚间选题推送.md</code>）</li>
+</ul>
+<blockquote>
+<p><strong>提醒</strong>：选题池有 10 条待落稿，素材大多一手已读。今晚唯一建议：<strong>写 #2</strong>，别再只推不写。</p>
+</blockquote>
+<hr />
+<p><em>生成：content agent | 数据源：1203 选题方案 + 1201/1202 库存承接 + HN front_page 快照</em></p><div class="pager"><a class="l" href="2026-12-02-选题方案.html">← 2026-12-02 选题方案</a><a class="r" href="2026-12-03-选题方案.html">2026-12-03 选题方案 →</a></div></article>
+<footer>自动生成 · 2026-12-03</footer>
+</div>
+</body></html>
