@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>1206 晚间选题推送</title>
+<meta name="color-scheme" content="light dark">
+<style>
+:root{--bg:#fafaf9;--fg:#1c1917;--muted:#78716c;--line:#e7e5e4;--card:#fff;--accent:#2563eb;--accent-soft:#eff6ff}
+@media(prefers-color-scheme:dark){:root{--bg:#0c0a09;--fg:#e7e5e4;--muted:#a8a29e;--line:#292524;--card:#1c1917;--accent:#60a5fa;--accent-soft:#172554}}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--fg);font:16px/1.75 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;-webkit-text-size-adjust:100%}
+.wrap{max-width:760px;margin:0 auto;padding:0 18px}
+header{padding:22px 0 14px;border-bottom:1px solid var(--line);margin-bottom:26px}
+header a{color:var(--fg);text-decoration:none;font-weight:700;font-size:18px;letter-spacing:-.01em}
+nav.sub{margin-top:8px;display:flex;gap:14px;flex-wrap:wrap;font-size:13px}
+nav.sub a{color:var(--muted);text-decoration:none;padding:3px 9px;border-radius:999px}
+nav.sub a.on{background:var(--accent-soft);color:var(--accent);font-weight:600}
+article{padding-bottom:60px}
+article h1{font-size:26px;line-height:1.35;margin:6px 0 4px;letter-spacing:-.02em}
+.meta{color:var(--muted);font-size:13px;margin-bottom:24px}
+article h2{font-size:19px;margin:34px 0 14px;padding-bottom:8px;border-bottom:1px solid var(--line);letter-spacing:-.01em}
+article h3{font-size:16px;margin:24px 0 10px}
+article p{margin:12px 0}
+article a{color:var(--accent);text-decoration:none;word-break:break-all}
+article a:hover{text-decoration:underline}
+article ul,article ol{margin:12px 0 12px 22px}
+article li{margin:6px 0}
+article blockquote{border-left:3px solid var(--accent);background:var(--card);padding:10px 14px;margin:16px 0;color:var(--muted);font-size:14px;border-radius:0 6px 6px 0}
+article code{background:var(--card);border:1px solid var(--line);padding:1px 5px;border-radius:4px;font-size:13px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+article pre{background:var(--card);border:1px solid var(--line);padding:14px;border-radius:8px;overflow-x:auto;margin:16px 0;font-size:13px}
+article pre code{border:0;padding:0;background:none}
+.tw{overflow-x:auto;margin:16px 0;-webkit-overflow-scrolling:touch}
+article table{border-collapse:collapse;width:100%;font-size:14px;min-width:420px}
+article th,article td{border:1px solid var(--line);padding:8px 11px;text-align:left;vertical-align:top}
+article th{background:var(--card);font-weight:600}
+article hr{border:0;border-top:1px solid var(--line);margin:28px 0}
+article img{max-width:100%;height:auto;border-radius:8px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin:36px 0 0;padding-top:20px;border-top:1px solid var(--line);font-size:14px}
+.pager a{color:var(--accent);text-decoration:none;max-width:48%}
+.pager .r{text-align:right;margin-left:auto}
+.card{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:15px 17px;margin:11px 0;text-decoration:none;color:var(--fg);transition:.15s}
+.card:hover{border-color:var(--accent);transform:translateY(-1px)}
+.card .d{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.card .t{font-weight:600;margin:5px 0 3px;font-size:15px;line-height:1.5}
+.card .p{font-size:13px;color:var(--muted);line-height:1.6;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.hub h1{font-size:24px;margin-bottom:8px}
+.hubgrid{display:grid;gap:14px;margin:22px 0}
+.hubcard{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;text-decoration:none;color:var(--fg);display:block;transition:.15s}
+.hubcard:hover{border-color:var(--accent)}
+.hubcard .ic{font-size:24px}
+.hubcard .n{font-weight:700;margin:9px 0 5px;font-size:17px}
+.hubcard .s{color:var(--muted);font-size:13px;line-height:1.6}
+.hubcard .c{margin-top:11px;font-size:12px;color:var(--accent);font-weight:600}
+#q{width:100%;padding:11px 15px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--fg);font-size:15px;margin:16px 0;outline:none}
+#q:focus{border-color:var(--accent)}
+footer{color:var(--muted);font-size:12px;text-align:center;padding:34px 0 40px;border-top:1px solid var(--line);margin-top:40px}
+</style>
+</head><body class="">
+<div class="wrap">
+<header>
+<a href="../index.html">📚 Snape 的内容站</a>
+<nav class="sub"><a href="/index.html">全部</a><a class="" href="/dev/index.html">🧰 每日独立开发精选</a><a class="on" href="/topic/index.html">✍️ 选题日报</a></nav>
+</header>
+<article><div class="meta">2026-12-06</div><h1>1206 晚间选题推送</h1>
+<blockquote>
+<p>生成时间：2026-12-06 22:00 (Asia/Shanghai)<br />
+执行模式：晚间精选（承接 1206 上午选题方案 + 1201–1205 库存）<br />
+审核标准：热度 30% + 独特角度 40% + 国内关注 30%</p>
+</blockquote>
+<hr />
+<h2>🎯 今晚精选（3 条）</h2>
+<h3>1. AI 破掉了互联网的数学，然后两家公司一起决定不告诉你细节 ✅ (98分)</h3>
+<ul>
+<li><strong>来源</strong>：<code>1206-选题方案.md</code> 第 1 条。<strong>今天上午还是"推测+传闻"，今天已有 Anthropic 官网一手原文</strong>——这是本工作流里罕见的"隔夜长出一手出处"。</li>
+<li><strong>原文链接</strong>：</li>
+<li><a href="https://www.anthropic.com/news/joint-statement-cryptography">Anthropic 与 OpenAI 联合声明（官网原文）</a></li>
+<li><a href="https://www.int08h.com/post/how-cooked-are-your-keys/">int08h《是的，P-256 大概是被做掉了》</a>（时间线最全）</li>
+<li><a href="https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8">OpenSSH 改默认值 commit</a></li>
+<li><a href="https://news.ycombinator.com/item?id=50775641">HN 讨论 50775641</a></li>
+<li><strong>一句话</strong>：声明原文承认——"<strong>在测试未发布的模型时，Anthropic 和 OpenAI 的研究人员各自独立地发现了</strong>保护互联网的某些密码学的弱点"，"这些弱点<strong>在底层数学里，一直存在</strong>"。同一段里又说：已向美国政府报告、<strong>在披露什么和何时披露上密切磋商</strong>、已<strong>限制访问</strong>、"<strong>不会公布我们的方法或确切的发现时间线</strong>"。</li>
+<li><strong>核心角度</strong>：<strong>这不是打脸，是"公开承认 + 封存细节"的组合</strong>，比昨天的"没人敢说清楚"更锋利。三刀：<br />
+  ① <strong>反转昨天的判断</strong>——昨天全网最好的解读是"官方理由 ≠ 真实理由"，今天官方自己说找到了数学里的弱点，但把方法、时间线、细节全部封口。<br />
+  ② <strong>可验证的不对称</strong>——一边安抚"不影响 PQC、不是即时威胁"，另一边一周内 <strong>OpenSSH 新密钥默认从 Ed25519 改 ECDSA P-384</strong>、<strong>Let's Encrypt 改默认</strong>、<strong>Chrome 给 99 天</strong>、<strong>两家 AI 公司把自迁移提前到 2027 上半年</strong>。读者自己能查：<strong>如果真不紧急，没人会在一周内改默认值。</strong><br />
+  ③ <strong>落点</strong>——不是量子末日，是 <strong>"AI 把密码学的保密窗口从十年压到几个月"</strong>。而唯一安全的做法是提前公开，但它没公开。</li>
+<li><strong>标题备选</strong>：<br />
+  1. AI 破掉了互联网的数学，然后两家公司决定不告诉你细节<br />
+  2. 我们被承诺的是量子末日，来的是 AI<br />
+  3. 一周之内，OpenSSH 改了默认值</li>
+<li><strong>推荐平台</strong>：公众号（1800 字，时间线图 + "安抚 vs 行动"对照表）+ Twitter（Mark Chen 那句"melt the internet"）+ 小红书（"你的网站密钥这周被改了默认值，你知道吗"）</li>
+<li><strong>状态</strong>：⭐ 今晚最高优先级。<strong>7 个一手节点、可复现、可证伪。</strong></li>
+<li>⚠️ <strong>红线</strong>：官方<strong>从未说 P-256 被破解</strong>。"P-256 is probably cooked" 是博主判断，Schneier 那句是<strong>传闻</strong>，NBC 那句是<strong>匿名信源</strong>——三层必须分开标注。Matthew Prince 那句是<strong>转述不是原话</strong>。johndcook 那篇被 Cloudflare 拦截，<strong>未读正文，不引用</strong>。</li>
+</ul>
+<h3>2. 你看到的那条爆款，花了 20 万美元 (94分)</h3>
+<ul>
+<li><strong>来源</strong>：<code>1206-选题方案.md</code> 第 2 条（HN 1031/441，一手已读原文）</li>
+<li><strong>原文链接</strong>：<a href="https://tornikeo.com/your-attention-costs-100k/">tornikeo《Your attention costs $100k》</a></li>
+<li><strong>一句话</strong>：Doomers AI 把"发布"明码标价——<strong>发布套餐起步价从 $100k 涨到 $200k</strong>；B2B 创作者报价 10K–50K 粉 <strong>$250–$5,000/条</strong>，250K+ <strong>$2,000–$10,000+/条</strong>。TypeSafe AI 的自述是<strong>第一小时内铺给 80–100 个账号</strong>。</li>
+<li><strong>核心角度</strong>：<strong>"有机传播"是一个可以买的服务</strong>。① 拆价格表（爆款的成本结构）；② 为什么买得动——<strong>买 X Premium 的人看不到广告，小号自然触达接近零</strong>，付费铺量成了唯一路径；③ 落点不是道德批判，是"<strong>你看到的 AI 圈热度，有多少是采购的</strong>"——和本号读者（做内容的人）直接相关。</li>
+<li><strong>标题备选</strong>：1. 你看到的那条爆款，花了 20 万美元 2. 没有魔法，只有现金</li>
+<li><strong>推荐平台</strong>：小红书（首选，读者最相关）+ Twitter + 公众号短文</li>
+<li><strong>状态</strong>：高。⚠️ 融资数字来自 HN 评论引用的公开报道，<strong>成稿前再核一次 TypeSafe 融资公告</strong>。</li>
+</ul>
+<h3>3. 智识债务：你感觉快了 20%，其实慢了 19% (95分 · 积压 3 天)</h3>
+<ul>
+<li><strong>来源</strong>：<code>1205-晚间选题推送.md</code> 第 2 条（HN 483/345，一手已读）</li>
+<li><strong>原文链接</strong>：<a href="https://www.noemamag.com/intellectual-debt-after-generative-ai/">Noema《Intellectual Debt After Generative AI》</a></li>
+<li><strong>一句话</strong>：METR 实验里开发者预计省 <strong>24%</strong>、实际慢 <strong>19%</strong>、做完仍坚信快了 <strong>20%</strong>；土耳其数学实验用 ChatGPT 组练习期高 <strong>48%</strong>、收走后考试低 <strong>17%</strong>；波兰 4 家内镜中心停用 AI 后腺瘤检出率<strong>低于用 AI 之前</strong>。</li>
+<li><strong>核心角度</strong>：<strong>"答对了"是今天最难发现的伤害</strong>。最扎心原文：生成式 AI <strong>不提升你对问题域的掌控</strong>——跟随论证 ≠ 构建论证。落点不是"别用"，而是"<strong>哪一部分难是有用的</strong>"。</li>
+<li><strong>标题备选</strong>：1. 你感觉快了 20%，其实是慢了 19% 2. 医生的手，退化了</li>
+<li><strong>推荐平台</strong>：公众号（长文，年度级）+ 小红书 + Twitter</li>
+<li><strong>状态</strong>：高，数据最扎实。⚠️ 所有数字标年份与样本量；波兰那项是<strong>观察性研究</strong>，不可写成因果确证。</li>
+</ul>
+<hr />
+<h2>📦 库存承接（仍未落稿）</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>选题</th>
+<th>分数</th>
+<th>平台</th>
+<th>备注</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>4</td>
+<td>是的，P-256 大概是被做掉了（int08h 全文）</td>
+<td>94</td>
+<td>公众号</td>
+<td><strong>今日 #1 的骨干，直接合并</strong></td>
+</tr>
+<tr>
+<td>5</td>
+<td>DKIM 生不逢时：CVE-2008-0166 二十周年</td>
+<td>88</td>
+<td>公众号</td>
+<td><strong>并入 #1 做"历史押韵"段</strong></td>
+</tr>
+<tr>
+<td>6</td>
+<td>开源落后闭源多少个月（Raschka）</td>
+<td>96</td>
+<td>公众号+小红书</td>
+<td>积压 3 天，数据最硬</td>
+</tr>
+<tr>
+<td>7</td>
+<td>管 coding agent 是微观管理不是管理</td>
+<td>93</td>
+<td>公众号</td>
+<td>积压 3 天，最低成本情绪稿</td>
+</tr>
+<tr>
+<td>8</td>
+<td>你离开的那杯咖啡占掉 23% Claude 账单</td>
+<td>94</td>
+<td>公众号+Twitter</td>
+<td>积压 5 天</td>
+</tr>
+<tr>
+<td>9</td>
+<td>秘密的内部模型是一种权力（Dwarkesh）</td>
+<td>95</td>
+<td>公众号</td>
+<td>与 #1 第三刀同源，可作配套</td>
+</tr>
+<tr>
+<td>10</td>
+<td>The bitter lesson for agent memory</td>
+<td>89</td>
+<td>公众号</td>
+<td>新收，agent 查日志打败专用记忆系统</td>
+</tr>
+<tr>
+<td>11</td>
+<td>Anthropic 没有兑现它的理想（s8res）</td>
+<td>82</td>
+<td>—</td>
+<td><strong>不单独立题</strong>，只作 #1 一段背景</td>
+</tr>
+<tr>
+<td>12</td>
+<td>Mistral Vibe 发布</td>
+<td>85</td>
+<td>小红书</td>
+<td>厂商自测，轻量</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2>💡 今晚组稿建议</h2>
+<p><strong>今晚主线：同一件事，说和不说都是信号。</strong> 1204「开源是公共资产」→ 1205「信任的重新定价」→ 1206 <strong>「承认，但封存」</strong>。#1 是<strong>官方承认了却没给证据</strong>，#2 是<strong>热度被买了却假装是自然</strong>，#3 是<strong>答对了却不代表学会了</strong>——三条都是"<strong>可见的信号 ≠ 真实的原因</strong>"。</p>
+<p><strong>A. 今晚主稿</strong> — <strong>#1</strong>，只写这一篇。它昨天是"再等一手确认"的状态，<strong>今天一手到了</strong>：不是推翻重写，是补完最后一块。库存 #4、#5 天然是这篇的两个段落，不写第二篇。写完它，<strong>14 天零落稿就断了</strong>。<br />
+<strong>B. 顺手发</strong> — <strong>#2</strong> 小红书版（"你看到的那条爆款，可能花了 20 万"），跟 #1 一起发，短平快，不抢注意力。<br />
+<strong>C. 明天</strong> — <strong>#3</strong> 智识债务，周末不适合长文，周一发；<strong>#6 Raschka</strong> 紧随其后。<br />
+<strong>D. 砍库存</strong> — #11 并入 #1；#1 落稿后 #4/#5 同时归档。</p>
+<hr />
+<h2>📊 出稿对账（22:00 核对）</h2>
+<ul>
+<li><code>公众号/草稿/</code>：最新 <code>2026-11-17-每一行都review过了但没人review过它们加起来的样子.md</code>，<strong>第 19 天</strong></li>
+<li><code>公众号/待发布/</code>：最新 <code>0925-AI入侵澳医保.md</code>，<strong>第 72 天</strong></li>
+<li><code>小红书/草稿/</code>：最新 <code>2026-10-29-SMT-running-low-button.md</code>，<strong>第 38 天</strong></li>
+<li><code>01-选题管理/02-创作中选题/</code>：<strong>空</strong></li>
+<li>1122–1205 连续 <strong>14 天零落稿</strong>；今日 3 条（P-256 升级 / 注意力 20 万 / s8res）<strong>均未落稿</strong></li>
+</ul>
+<blockquote>
+<p>选题池从来不是瓶颈——<strong>选完就写</strong>才是。今晚只做一件事：写完 #1。</p>
+</blockquote>
+<hr />
+<p><em>生成：content agent ｜ 数据源：1206 选题方案 + 1205 晚间推送库存 + 文件系统对账</em></p><div class="pager"><a class="l" href="2026-12-05-选题方案.html">← 2026-12-05 选题方案</a><a class="r" href="2026-12-06-选题方案.html">2026-12-06 选题方案 →</a></div></article>
+<footer>自动生成 · 2026-12-06</footer>
+</div>
+</body></html>
