@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>1207 选题方案（周一上午）</title>
+<meta name="color-scheme" content="light dark">
+<style>
+:root{--bg:#fafaf9;--fg:#1c1917;--muted:#78716c;--line:#e7e5e4;--card:#fff;--accent:#2563eb;--accent-soft:#eff6ff}
+@media(prefers-color-scheme:dark){:root{--bg:#0c0a09;--fg:#e7e5e4;--muted:#a8a29e;--line:#292524;--card:#1c1917;--accent:#60a5fa;--accent-soft:#172554}}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--fg);font:16px/1.75 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;-webkit-text-size-adjust:100%}
+.wrap{max-width:760px;margin:0 auto;padding:0 18px}
+header{padding:22px 0 14px;border-bottom:1px solid var(--line);margin-bottom:26px}
+header a{color:var(--fg);text-decoration:none;font-weight:700;font-size:18px;letter-spacing:-.01em}
+nav.sub{margin-top:8px;display:flex;gap:14px;flex-wrap:wrap;font-size:13px}
+nav.sub a{color:var(--muted);text-decoration:none;padding:3px 9px;border-radius:999px}
+nav.sub a.on{background:var(--accent-soft);color:var(--accent);font-weight:600}
+article{padding-bottom:60px}
+article h1{font-size:26px;line-height:1.35;margin:6px 0 4px;letter-spacing:-.02em}
+.meta{color:var(--muted);font-size:13px;margin-bottom:24px}
+article h2{font-size:19px;margin:34px 0 14px;padding-bottom:8px;border-bottom:1px solid var(--line);letter-spacing:-.01em}
+article h3{font-size:16px;margin:24px 0 10px}
+article p{margin:12px 0}
+article a{color:var(--accent);text-decoration:none;word-break:break-all}
+article a:hover{text-decoration:underline}
+article ul,article ol{margin:12px 0 12px 22px}
+article li{margin:6px 0}
+article blockquote{border-left:3px solid var(--accent);background:var(--card);padding:10px 14px;margin:16px 0;color:var(--muted);font-size:14px;border-radius:0 6px 6px 0}
+article code{background:var(--card);border:1px solid var(--line);padding:1px 5px;border-radius:4px;font-size:13px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+article pre{background:var(--card);border:1px solid var(--line);padding:14px;border-radius:8px;overflow-x:auto;margin:16px 0;font-size:13px}
+article pre code{border:0;padding:0;background:none}
+.tw{overflow-x:auto;margin:16px 0;-webkit-overflow-scrolling:touch}
+article table{border-collapse:collapse;width:100%;font-size:14px;min-width:420px}
+article th,article td{border:1px solid var(--line);padding:8px 11px;text-align:left;vertical-align:top}
+article th{background:var(--card);font-weight:600}
+article hr{border:0;border-top:1px solid var(--line);margin:28px 0}
+article img{max-width:100%;height:auto;border-radius:8px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin:36px 0 0;padding-top:20px;border-top:1px solid var(--line);font-size:14px}
+.pager a{color:var(--accent);text-decoration:none;max-width:48%}
+.pager .r{text-align:right;margin-left:auto}
+.card{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:15px 17px;margin:11px 0;text-decoration:none;color:var(--fg);transition:.15s}
+.card:hover{border-color:var(--accent);transform:translateY(-1px)}
+.card .d{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.card .t{font-weight:600;margin:5px 0 3px;font-size:15px;line-height:1.5}
+.card .p{font-size:13px;color:var(--muted);line-height:1.6;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.hub h1{font-size:24px;margin-bottom:8px}
+.hubgrid{display:grid;gap:14px;margin:22px 0}
+.hubcard{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;text-decoration:none;color:var(--fg);display:block;transition:.15s}
+.hubcard:hover{border-color:var(--accent)}
+.hubcard .ic{font-size:24px}
+.hubcard .n{font-weight:700;margin:9px 0 5px;font-size:17px}
+.hubcard .s{color:var(--muted);font-size:13px;line-height:1.6}
+.hubcard .c{margin-top:11px;font-size:12px;color:var(--accent);font-weight:600}
+#q{width:100%;padding:11px 15px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--fg);font-size:15px;margin:16px 0;outline:none}
+#q:focus{border-color:var(--accent)}
+footer{color:var(--muted);font-size:12px;text-align:center;padding:34px 0 40px;border-top:1px solid var(--line);margin-top:40px}
+</style>
+</head><body class="">
+<div class="wrap">
+<header>
+<a href="../index.html">📚 Snape 的内容站</a>
+<nav class="sub"><a href="/index.html">全部</a><a class="" href="/dev/index.html">🧰 每日独立开发精选</a><a class="on" href="/topic/index.html">✍️ 选题日报</a></nav>
+</header>
+<article><div class="meta">2026-12-07</div><h1>1207 选题方案（周一上午）</h1>
+<ul>
+<li><strong>采集时间</strong>：2026-12-07 10:00 CST / 02:00 UTC</li>
+<li><strong>来源</strong>：HN Algolia front_page 实跑 25 条 + 一手实读 4 篇（ecdlp.live 全站、potluria《Local models are good enough now》、cybersecuritynewsreport Chrome P-256 解释文、1206 Anthropic 联合声明承接）</li>
+<li><strong>主线</strong>：1205「P-256 塌方日」→ 1206「原因公布了，但方法封存」→ <strong>1207「有人把这件事做成了一个每天更新的榜单」</strong></li>
+</ul>
+<hr />
+<h2>一、出稿对账（10:00 文件系统核对）</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>项</th>
+<th>事实</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>01-选题管理/02-创作中选题</code></td>
+<td>空</td>
+</tr>
+<tr>
+<td><code>03-内容成品/公众号/草稿/</code></td>
+<td>仅 <code>2026-11-17-review...</code>，之后无新稿</td>
+</tr>
+<tr>
+<td><code>公众号/待发布/</code></td>
+<td>最新 <code>0925-AI入侵澳医保.md</code>，第 <strong>73</strong> 天</td>
+</tr>
+<tr>
+<td>1206 主推 #1（AI 破数学）</td>
+<td><strong>未落稿</strong>，已积压 1 天；今日已长出更强一手素材</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<p>判断：1206 的 #1 今天是<strong>最后窗口</strong>——因为出现了两个新的、可审核的一手节点（ecdlp.live 榜单 + Chrome 官方解释文落地），再过一天这件事就凉了。</p>
+</blockquote>
+<hr />
+<h2>二、今天全站的样子（10:00 实抓 top 12）</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>分/评</th>
+<th>标题</th>
+<th>是否 AI 核心</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><strong>781 / 289</strong></td>
+<td><strong>让开源模型成为数学家可靠的研究助手</strong>（腾讯 hy）</td>
+<td>是</td>
+</tr>
+<tr>
+<td>2</td>
+<td><strong>741 / 283</strong></td>
+<td><strong>LLM UI 的坏味道及其规避</strong></td>
+<td>是（产品向）</td>
+</tr>
+<tr>
+<td>3</td>
+<td><strong>568 / 177</strong></td>
+<td><strong>The bitter lesson for agent memory</strong></td>
+<td>是（库存）</td>
+</tr>
+<tr>
+<td>4</td>
+<td><strong>525 / 414</strong></td>
+<td><strong>本地模型现在够好了</strong></td>
+<td>是（一手已读）</td>
+</tr>
+<tr>
+<td>5</td>
+<td>453 / 268</td>
+<td>Lutnick 干预英伟达调查</td>
+<td>否</td>
+</tr>
+<tr>
+<td>6</td>
+<td>431 / 69</td>
+<td>苏黎世律所窗户上的密码谜题</td>
+<td>否（但可做彩蛋）</td>
+</tr>
+<tr>
+<td>7</td>
+<td>323 / 211</td>
+<td>椰子水</td>
+<td>否</td>
+</tr>
+<tr>
+<td>8</td>
+<td>308 / 117</td>
+<td>线粒体有多热</td>
+<td>否</td>
+</tr>
+<tr>
+<td>9</td>
+<td>262 / 179</td>
+<td>Mt. Gox 十二年还没赔完</td>
+<td>否</td>
+</tr>
+<tr>
+<td>10</td>
+<td><strong>226 / 67</strong></td>
+<td><strong>破解一条椭圆曲线有多快？（ecdlp.live）</strong></td>
+<td><strong>是（一手已读，核心）</strong></td>
+</tr>
+<tr>
+<td>11</td>
+<td>133 / 32</td>
+<td>Claude 开始烧你自己的 token 写 bug report</td>
+<td>是（社区怨气）</td>
+</tr>
+<tr>
+<td>12</td>
+<td>121 / 91</td>
+<td>NSA 考虑限制 AI 密码学工作（Reuters）</td>
+<td>是（原文被 JS 墙，仅标题可用）</td>
+</tr>
+</tbody>
+</table></div>
+<p>补充：第 24 名 <code>Chrome's P-256 CA distrust is about the intermediate's key, not your site key</code>（36/9）已读正文——Goole 3 日公告的落地解释，<strong>这是纠正全网误解的一手细节</strong>。</p>
+<hr />
+<h2>三、今日主推</h2>
+<h3>1. ⭐ 有人给"破解椭圆曲线"做了个每日榜单（HN 226/67 + 1205–1206 主线）</h3>
+<ul>
+<li><a href="https://ecdlp.live/" target="_blank" rel="noopener">https://ecdlp.live/</a> ｜ <a href="https://news.ycombinator.com/item?id=50785772">HN 讨论</a></li>
+<li>承接：<a href="https://www.anthropic.com/news/joint-statement-cryptography">Anthropic 联合声明</a>、<a href="https://www.int08h.com/post/how-cooked-are-your-keys/">int08h 时间线</a></li>
+<li><strong>一手事实（已读全站）</strong>：</li>
+<li>这是一个<strong>每日 speedrun 排行榜 + 活金丝雀</strong>，追踪素域曲线和配对友好曲线"实际能被破到什么程度"。</li>
+<li><strong>分级清晰</strong>：ECD-36 浏览器热身（2^18 次运算）→ 52（2^26）→ 64（2^32）→ 80 单卡马拉松（2^40）→ 96 多卡（2^48）→ secp112r1(2^56) → P-160(2^80) → P-192(2^96)。</li>
+<li><strong>生产金丝雀</strong>：<strong>Ed25519 标 2^126</strong>、<strong>secp256k1 和 P-256 都标 2^128</strong>、<strong>P-384 标 2^192</strong>、BN254 ~2^100、BLS12-381 ~2^124。</li>
+<li>每个曲线都注明 RFC 9380 的哈希到曲线套件（SSWU / Elligator 2 / SVDW）。</li>
+<li>作者：cryptography.consulting；开源 Rust CLI：github.com/grittygrease/ecdlp.live。</li>
+<li><strong>核心角度</strong>：<strong>把它当"公开的进度条"读，而不是当新闻读</strong>。三刀：<br />
+  ① <strong>它给出了这场争议唯一缺的东西：可观测的标尺。</strong> 官方说"不是即时威胁"、博主说"大概被做掉了"、NBC 说"时间线被缩短"——三方都没有可验证的刻度。这个站把"你能打多远"变成每天更新的数字。<br />
+  ② <strong>看它标了什么、没标什么</strong>——P-256/Ed25519 仍按教科书 2^128 标注，<strong>说明公开层面还没有任何"实际更快"的证据被承认</strong>；这恰好印证 1206 的红线：<strong>官方从未说 P-256 被破</strong>。<br />
+  ③ <strong>真正的落点</strong>：<strong>如果哪天这个榜上 P-256 那一行开始动，那就是"被破"的公开时刻</strong>。你可以自己收藏这一页，比任何爆料都可靠。——这是本号独有的、可复现的结论。</li>
+<li><strong>标题备选</strong>：<br />
+  1. 有人给"破解互联网加密"做了个每日排行榜，P-256 那一行至今没动<br />
+  2. 想知道密码学到底破没破？看这个榜单就行<br />
+  3. 2^128 这个数字，正在被每天称重</li>
+<li><strong>推荐平台</strong>：公众号（1600 字，分级表 + "官方口径 vs 榜单口径"对照）+ Twitter（一张分级表图）+ 小红书（"你的网站密钥强度是多少次运算"）</li>
+<li>⚠️ <strong>红线</strong>：<strong>榜单是"标称难度"，不是"已被攻破"</strong>。ECD-36 跑到 2^18 只证明实现能跑，<strong>不证明 P-256 变弱</strong>。绝不能写成"HN 说 P-256 已被攻破"。</li>
+</ul>
+<h3>2. 本地模型现在够好了（HN 525/414，一手已读全文）</h3>
+<ul>
+<li><a href="https://www.potluria.com/blog/local-models-are-good-enough-now" target="_blank" rel="noopener">https://www.potluria.com/blog/local-models-are-good-enough-now</a> ｜ <a href="https://news.ycombinator.com/item?id=50783316">HN 讨论</a></li>
+<li><strong>一手要点</strong>：</li>
+<li>作者<strong>几个月前就退掉了 Claude 订阅</strong>，起因是 Qwen3.8-27B 发布；理由是它"几乎解决了我问题空间里的每一个任务"。</li>
+<li><strong>"够用的本地模型"有 4 个硬指标</strong>：量化后跑在 <strong>24GB 显卡</strong>、支持<strong>图像输入</strong>、<strong>8-bit KV cache 能撑 &gt;200K token</strong>、<strong>4-bit 以下才开始明显掉智力</strong>（Inkling 2 Mini 模型卡称 3-bit 损失极小）。</li>
+<li><strong>显卡预算结论</strong>：<strong>$1000 能买到 AMD/Intel 的 24GB 卡（RX 7900 XTX）</strong>，Nvidia 这个价拿不到；有游戏机的话可以只买一张卡，"你不需要工作站卡或一排卡"。</li>
+<li>美国模型侧：<strong>Inkling 2 Mini</strong> 在他私人基准上算"够用的美国模型"；写作时阿里又发了一个小 MoE。</li>
+<li>他自己定性为 anecdote（轶事），<strong>不排斥 benchmark</strong>，也明确排除未充分测试的新模型。</li>
+<li><strong>核心角度</strong>：<strong>这是"订阅派 vs 本地派"第一次有人用具体硬件和 token 数把话说清楚</strong>。三刀：<br />
+  ① 拆那 4 个指标——它不是"本地模型也行了"的口号，是<strong>一组可以对照自己机器的采购判据</strong>；<br />
+  ② 承认它的边界——作者自己说是轶事、没跑标准基准，<strong>这条要明写，反而更可信</strong>；<br />
+  ③ 落点：<strong>这不是"退订公告"，是"你的任务空间如果够窄，这 $1000 可能已经够用"</strong>——和本号读者（写内容、跑 agent）的条件高度重合。</li>
+<li><strong>标题备选</strong>：<br />
+  1. 我把 Claude 订阅退了，换了一张 1000 块的显卡<br />
+  2. 本地模型够用了：四条硬指标，一张 24GB 卡<br />
+  3. 200K 上下文 + 看图 + 24GB 显存，这就是"够用"</li>
+<li><strong>推荐平台</strong>：小红书（首选，硬件+决策向）+ 公众号（可合并进"本地/云端成本"系列）+ Twitter</li>
+<li>⚠️ <strong>红线</strong>：作者自述为轶事、非基准；模型名（Qwen3.8-27B / Inkling 2 Mini）与显卡价格需成稿前再核一次是否为写作时最新版本。</li>
+</ul>
+<h3>3. Chrome 的 P-256 不信任，不关你网站密钥的事（HN 36/9，一手已读）</h3>
+<ul>
+<li><a href="https://cybersecuritynewsreport.com/2026-12-04-chrome-p256-ca-key-distrust-march-2027-check-your-chain.html" target="_blank" rel="noopener">https://cybersecuritynewsreport.com/2026-12-04-chrome-p256-ca-key-distrust-march-2027-check-your-chain.html</a></li>
+<li>原文一手：<a href="https://blog.google/security/keeping-https-connections-safe-in-chrome/">Google 安全博客《Keeping HTTPS connections safe in Chrome》（12/3）</a></li>
+<li><strong>一手要点</strong>：</li>
+<li>Chrome 从 <strong>2027-03-15</strong> 起，停止信任<strong>证书链中 CA（通常是中间证书）密钥为 ECDSA P-256</strong> 的站点，访客会看到整页警告。</li>
+<li><strong>你的站点自己的密钥是另一件事</strong>——这是全网最大的误读点。</li>
+<li>Google 要求：① 找链里没有 P-256 密钥的 CA 换证（最好 CNSA 1.0 合规）；② 把服务器密钥从 P-256 挪走；③ 开 <strong>X25519MLKEM768</strong> 混合密钥交换。<strong>三件事分开做。</strong></li>
+<li>GTS 已不推荐 GTS Root R4 下的链，建议 GTS R1 下的 RSA 证书；Let's Encrypt 的 ECDSA 根/中间<strong>本来就是 384-bit</strong>。</li>
+<li><strong>核心角度</strong>：<strong>"你可以用一条命令自查"</strong>——这是一篇纯工具向、零争议的实用稿，和 #1 互补：#1 讲为什么，这篇讲你今天该做什么。适合作为 #1 的"附录段"，或单独发小红书干货。</li>
+<li>⚠️ <strong>红线</strong>：只需注意"CA 密钥 ≠ 站点密钥"，其他照官方公告转述即可。</li>
+</ul>
+<hr />
+<h2>📦 库存承接</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>选题</th>
+<th>分数</th>
+<th>平台</th>
+<th>积压</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>4</td>
+<td>AI 破掉互联网的数学 + 方法封存（1206 #1）</td>
+<td>98</td>
+<td>公众号</td>
+<td><strong>1 天，今日最后窗口</strong></td>
+</tr>
+<tr>
+<td>5</td>
+<td>智识债务（METR 24%/-19%）</td>
+<td>95</td>
+<td>公众号</td>
+<td>3 天</td>
+</tr>
+<tr>
+<td>6</td>
+<td>开源落后闭源多少个月（Raschka）</td>
+<td>96</td>
+<td>公众号+小红书</td>
+<td>3 天</td>
+</tr>
+<tr>
+<td>7</td>
+<td>秘密的内部模型是一种权力（Dwarkesh）</td>
+<td>95</td>
+<td>公众号</td>
+<td>2 天</td>
+</tr>
+<tr>
+<td>8</td>
+<td>你的注意力值 10 万美元</td>
+<td>94</td>
+<td>小红书</td>
+<td>1 天</td>
+</tr>
+<tr>
+<td>9</td>
+<td>The bitter lesson for agent memory</td>
+<td>89</td>
+<td>公众号</td>
+<td>2 天</td>
+</tr>
+<tr>
+<td>10</td>
+<td>你离开的那杯咖啡占掉 23% Claude 账单</td>
+<td>94</td>
+<td>公众号+Twitter</td>
+<td>5 天</td>
+</tr>
+<tr>
+<td>11</td>
+<td>腾讯 hy：让开源模型成为数学家研究助手</td>
+<td>待评</td>
+<td>—</td>
+<td>今日新收，<strong>未读原文</strong></td>
+</tr>
+<tr>
+<td>12</td>
+<td>LLM UI 的坏味道（HN 741）</td>
+<td>待评</td>
+<td>小红书</td>
+<td>今日新收，<strong>未读原文</strong></td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2>四、今天只做一件事</h2>
+<p><strong>写 #1「有人给破解互联网加密做了个每日排行榜」，把 1206 未落稿的 #1 合并进去</strong>——1206 的主线是"官方承认但封存"，今天补上的是"第三方用可观测标尺把这件事盯住了"。合并后这篇文章有一个完整的闭环：</p>
+<blockquote>
+<p><strong>官方说封存（1206）→ 榜单说还没动（1207）→ 你可以自己盯着这一行。</strong></p>
+</blockquote>
+<p>这是本工作流里少有的"<strong>给读者一个可复现的长期动作</strong>"的稿子，也顺手把连续零落稿断开。</p><div class="pager"><a class="l" href="2026-12-06-选题方案.html">← 2026-12-06 选题方案</a><a class="r" href="2026-20-26-10-09-ClaudeHaiku5.5降价90%与低价层军备.html">2026-20-26 10-09-ClaudeHaiku5.5降价90%与低价层军备 →</a></div></article>
+<footer>自动生成 · 2026-12-07</footer>
+</div>
+</body></html>
