@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>每日独立开发精选 · 2026-12-07</title>
+<meta name="color-scheme" content="light dark">
+<style>
+:root{--bg:#fafaf9;--fg:#1c1917;--muted:#78716c;--line:#e7e5e4;--card:#fff;--accent:#2563eb;--accent-soft:#eff6ff}
+@media(prefers-color-scheme:dark){:root{--bg:#0c0a09;--fg:#e7e5e4;--muted:#a8a29e;--line:#292524;--card:#1c1917;--accent:#60a5fa;--accent-soft:#172554}}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--fg);font:16px/1.75 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;-webkit-text-size-adjust:100%}
+.wrap{max-width:760px;margin:0 auto;padding:0 18px}
+header{padding:22px 0 14px;border-bottom:1px solid var(--line);margin-bottom:26px}
+header a{color:var(--fg);text-decoration:none;font-weight:700;font-size:18px;letter-spacing:-.01em}
+nav.sub{margin-top:8px;display:flex;gap:14px;flex-wrap:wrap;font-size:13px}
+nav.sub a{color:var(--muted);text-decoration:none;padding:3px 9px;border-radius:999px}
+nav.sub a.on{background:var(--accent-soft);color:var(--accent);font-weight:600}
+article{padding-bottom:60px}
+article h1{font-size:26px;line-height:1.35;margin:6px 0 4px;letter-spacing:-.02em}
+.meta{color:var(--muted);font-size:13px;margin-bottom:24px}
+article h2{font-size:19px;margin:34px 0 14px;padding-bottom:8px;border-bottom:1px solid var(--line);letter-spacing:-.01em}
+article h3{font-size:16px;margin:24px 0 10px}
+article p{margin:12px 0}
+article a{color:var(--accent);text-decoration:none;word-break:break-all}
+article a:hover{text-decoration:underline}
+article ul,article ol{margin:12px 0 12px 22px}
+article li{margin:6px 0}
+article blockquote{border-left:3px solid var(--accent);background:var(--card);padding:10px 14px;margin:16px 0;color:var(--muted);font-size:14px;border-radius:0 6px 6px 0}
+article code{background:var(--card);border:1px solid var(--line);padding:1px 5px;border-radius:4px;font-size:13px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+article pre{background:var(--card);border:1px solid var(--line);padding:14px;border-radius:8px;overflow-x:auto;margin:16px 0;font-size:13px}
+article pre code{border:0;padding:0;background:none}
+.tw{overflow-x:auto;margin:16px 0;-webkit-overflow-scrolling:touch}
+article table{border-collapse:collapse;width:100%;font-size:14px;min-width:420px}
+article th,article td{border:1px solid var(--line);padding:8px 11px;text-align:left;vertical-align:top}
+article th{background:var(--card);font-weight:600}
+article hr{border:0;border-top:1px solid var(--line);margin:28px 0}
+article img{max-width:100%;height:auto;border-radius:8px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin:36px 0 0;padding-top:20px;border-top:1px solid var(--line);font-size:14px}
+.pager a{color:var(--accent);text-decoration:none;max-width:48%}
+.pager .r{text-align:right;margin-left:auto}
+.card{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:15px 17px;margin:11px 0;text-decoration:none;color:var(--fg);transition:.15s}
+.card:hover{border-color:var(--accent);transform:translateY(-1px)}
+.card .d{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.card .t{font-weight:600;margin:5px 0 3px;font-size:15px;line-height:1.5}
+.card .p{font-size:13px;color:var(--muted);line-height:1.6;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.hub h1{font-size:24px;margin-bottom:8px}
+.hubgrid{display:grid;gap:14px;margin:22px 0}
+.hubcard{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;text-decoration:none;color:var(--fg);display:block;transition:.15s}
+.hubcard:hover{border-color:var(--accent)}
+.hubcard .ic{font-size:24px}
+.hubcard .n{font-weight:700;margin:9px 0 5px;font-size:17px}
+.hubcard .s{color:var(--muted);font-size:13px;line-height:1.6}
+.hubcard .c{margin-top:11px;font-size:12px;color:var(--accent);font-weight:600}
+#q{width:100%;padding:11px 15px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--fg);font-size:15px;margin:16px 0;outline:none}
+#q:focus{border-color:var(--accent)}
+footer{color:var(--muted);font-size:12px;text-align:center;padding:34px 0 40px;border-top:1px solid var(--line);margin-top:40px}
+</style>
+</head><body class="">
+<div class="wrap">
+<header>
+<a href="../index.html">📚 Snape 的内容站</a>
+<nav class="sub"><a href="/index.html">全部</a><a class="on" href="/dev/index.html">🧰 每日独立开发精选</a><a class="" href="/topic/index.html">✍️ 选题日报</a></nav>
+</header>
+<article><div class="meta">2026-12-07</div><h1>每日独立开发精选 · 2026-12-07</h1>
+<blockquote>
+<p>Reddit / SomebodyMakeThis 仍不可用，本期 HN + PH 两源。</p>
+</blockquote>
+<h2>HN</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>标题</th>
+<th>分数/评论</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Making open-source models reliable research assistants for mathematicians (Tencent HyMath)</td>
+<td>761 / 283</td>
+<td><a href="https://news.ycombinator.com/item?id=50784883" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=50784883</a> · <a href="https://hy.tencent.ai/research/hymath?langVersion=en" target="_blank" rel="noopener">https://hy.tencent.ai/research/hymath?langVersion=en</a></td>
+</tr>
+<tr>
+<td>2</td>
+<td>LLM UI smells and how to avoid them</td>
+<td>696 / 278</td>
+<td><a href="https://news.ycombinator.com/item?id=50783703" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=50783703</a> · <a href="https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb" target="_blank" rel="noopener">https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb</a></td>
+</tr>
+<tr>
+<td>3</td>
+<td>Cracking the cryptogram in a Zürich law firm's window</td>
+<td>409 / 69</td>
+<td><a href="https://news.ycombinator.com/item?id=50785014" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=50785014</a></td>
+</tr>
+<tr>
+<td>4</td>
+<td>Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI</td>
+<td>408 / 245</td>
+<td><a href="https://news.ycombinator.com/item?id=50787332" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=50787332</a></td>
+</tr>
+<tr>
+<td>5</td>
+<td>I randomly started caring about coconut water</td>
+<td>301 / 199</td>
+<td><a href="https://news.ycombinator.com/item?id=50716851" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=50716851</a></td>
+</tr>
+<tr>
+<td>6</td>
+<td>Mt. Gox still hasn't finished paying creditors, 12 years on</td>
+<td>248 / 170</td>
+<td><a href="https://news.ycombinator.com/item?id=50784058" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=50784058</a></td>
+</tr>
+<tr>
+<td>7</td>
+<td>How fast can you break an elliptic curve? (ECDLP.live)</td>
+<td>216 / 64</td>
+<td><a href="https://news.ycombinator.com/item?id=50785772" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=50785772</a> · <a href="https://ecdlp.live/" target="_blank" rel="noopener">https://ecdlp.live/</a></td>
+</tr>
+<tr>
+<td>8</td>
+<td>NSA weighing restrictions on AI-powered cryptography work</td>
+<td>72 / 67</td>
+<td><a href="https://news.ycombinator.com/item?id=50787397" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=50787397</a></td>
+</tr>
+<tr>
+<td>9</td>
+<td>Open source firmware for MediaTek MT7601U USB WiFi</td>
+<td>75 / 15</td>
+<td><a href="https://news.ycombinator.com/item?id=50788025" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=50788025</a></td>
+</tr>
+<tr>
+<td>10</td>
+<td>Show HN: German Enigma Machine Walkthrough</td>
+<td>70 / 7</td>
+<td><a href="https://news.ycombinator.com/item?id=50788058" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=50788058</a> · <a href="https://raemond.com/enigma/" target="_blank" rel="noopener">https://raemond.com/enigma/</a></td>
+</tr>
+<tr>
+<td>11</td>
+<td>Quantization Everywhere with Rotated Fourier Surrogate</td>
+<td>55 / 3</td>
+<td><a href="https://news.ycombinator.com/item?id=50736518" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=50736518</a> · <a href="https://arxiv.org/abs/2612.00568" target="_blank" rel="noopener">https://arxiv.org/abs/2612.00568</a></td>
+</tr>
+<tr>
+<td>12</td>
+<td>Style in body is now valid HTML</td>
+<td>12</td>
+<td><a href="https://news.ycombinator.com/item?id=50766658" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=50766658</a></td>
+</tr>
+</tbody>
+</table></div>
+<h2>Product Hunt（5 条）</h2>
+<ol>
+<li>Qwen4-35B-A3B — <a href="https://www.producthunt.com/products/qwen3" target="_blank" rel="noopener">https://www.producthunt.com/products/qwen3</a></li>
+<li>Human Required — <a href="https://www.producthunt.com/products/human-required" target="_blank" rel="noopener">https://www.producthunt.com/products/human-required</a></li>
+<li>SixWings — <a href="https://www.producthunt.com/products/sixwings" target="_blank" rel="noopener">https://www.producthunt.com/products/sixwings</a></li>
+<li>DirectConnect — <a href="https://www.producthunt.com/products/directconnect" target="_blank" rel="noopener">https://www.producthunt.com/products/directconnect</a></li>
+<li>Ultramock — <a href="https://www.producthunt.com/products/ultramock" target="_blank" rel="noopener">https://www.producthunt.com/products/ultramock</a></li>
+</ol>
+<h2>点评</h2>
+<ul>
+<li>密码学主线第五天，方向变了：从"攻破传闻"转向"监管与实测算力"。ecdlp.live 是个可交互的"多快能破 EC"站点（216），NSA 在考虑限制 AI 密码学研究（Reuters，72）。前四天是技术事件，今天开始进入政治/合规层。</li>
+<li>"LLM UI smells"（696/278）是今天最实用的：AI 产品界面常见反模式清单，直接可用于信诺项目的验收质询——尤其是"聊天框万能论"这类设计陷阱。</li>
+<li>Tencent HyMath（761/283）：开源模型做数学研究助手的可靠性工程，中文团队作品，值得关注。</li>
+<li>Lutnick / Nvidia 调查（408/245）：Snape 在英伟达，这条跟公司有关。</li>
+<li>PH: Qwen4-35B-A3B（首个面向本地部署的 Qwen4）+ Human Required（Mac 专注力 app for AI coding）值得点开。</li>
+</ul><div class="pager"><a class="l" href="2026-12-06.html">← 2026-12-06</a></div></article>
+<footer>自动生成 · 2026-12-07</footer>
+</div>
+</body></html>
