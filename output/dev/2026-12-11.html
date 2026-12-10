@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>每日独立开发精选 · 2026-12-11</title>
+<meta name="color-scheme" content="light dark">
+<style>
+:root{--bg:#fafaf9;--fg:#1c1917;--muted:#78716c;--line:#e7e5e4;--card:#fff;--accent:#2563eb;--accent-soft:#eff6ff}
+@media(prefers-color-scheme:dark){:root{--bg:#0c0a09;--fg:#e7e5e4;--muted:#a8a29e;--line:#292524;--card:#1c1917;--accent:#60a5fa;--accent-soft:#172554}}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--fg);font:16px/1.75 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;-webkit-text-size-adjust:100%}
+.wrap{max-width:760px;margin:0 auto;padding:0 18px}
+header{padding:22px 0 14px;border-bottom:1px solid var(--line);margin-bottom:26px}
+header a{color:var(--fg);text-decoration:none;font-weight:700;font-size:18px;letter-spacing:-.01em}
+nav.sub{margin-top:8px;display:flex;gap:14px;flex-wrap:wrap;font-size:13px}
+nav.sub a{color:var(--muted);text-decoration:none;padding:3px 9px;border-radius:999px}
+nav.sub a.on{background:var(--accent-soft);color:var(--accent);font-weight:600}
+article{padding-bottom:60px}
+article h1{font-size:26px;line-height:1.35;margin:6px 0 4px;letter-spacing:-.02em}
+.meta{color:var(--muted);font-size:13px;margin-bottom:24px}
+article h2{font-size:19px;margin:34px 0 14px;padding-bottom:8px;border-bottom:1px solid var(--line);letter-spacing:-.01em}
+article h3{font-size:16px;margin:24px 0 10px}
+article p{margin:12px 0}
+article a{color:var(--accent);text-decoration:none;word-break:break-all}
+article a:hover{text-decoration:underline}
+article ul,article ol{margin:12px 0 12px 22px}
+article li{margin:6px 0}
+article blockquote{border-left:3px solid var(--accent);background:var(--card);padding:10px 14px;margin:16px 0;color:var(--muted);font-size:14px;border-radius:0 6px 6px 0}
+article code{background:var(--card);border:1px solid var(--line);padding:1px 5px;border-radius:4px;font-size:13px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+article pre{background:var(--card);border:1px solid var(--line);padding:14px;border-radius:8px;overflow-x:auto;margin:16px 0;font-size:13px}
+article pre code{border:0;padding:0;background:none}
+.tw{overflow-x:auto;margin:16px 0;-webkit-overflow-scrolling:touch}
+article table{border-collapse:collapse;width:100%;font-size:14px;min-width:420px}
+article th,article td{border:1px solid var(--line);padding:8px 11px;text-align:left;vertical-align:top}
+article th{background:var(--card);font-weight:600}
+article hr{border:0;border-top:1px solid var(--line);margin:28px 0}
+article img{max-width:100%;height:auto;border-radius:8px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin:36px 0 0;padding-top:20px;border-top:1px solid var(--line);font-size:14px}
+.pager a{color:var(--accent);text-decoration:none;max-width:48%}
+.pager .r{text-align:right;margin-left:auto}
+.card{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:15px 17px;margin:11px 0;text-decoration:none;color:var(--fg);transition:.15s}
+.card:hover{border-color:var(--accent);transform:translateY(-1px)}
+.card .d{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.card .t{font-weight:600;margin:5px 0 3px;font-size:15px;line-height:1.5}
+.card .p{font-size:13px;color:var(--muted);line-height:1.6;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.hub h1{font-size:24px;margin-bottom:8px}
+.hubgrid{display:grid;gap:14px;margin:22px 0}
+.hubcard{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;text-decoration:none;color:var(--fg);display:block;transition:.15s}
+.hubcard:hover{border-color:var(--accent)}
+.hubcard .ic{font-size:24px}
+.hubcard .n{font-weight:700;margin:9px 0 5px;font-size:17px}
+.hubcard .s{color:var(--muted);font-size:13px;line-height:1.6}
+.hubcard .c{margin-top:11px;font-size:12px;color:var(--accent);font-weight:600}
+#q{width:100%;padding:11px 15px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--fg);font-size:15px;margin:16px 0;outline:none}
+#q:focus{border-color:var(--accent)}
+footer{color:var(--muted);font-size:12px;text-align:center;padding:34px 0 40px;border-top:1px solid var(--line);margin-top:40px}
+</style>
+</head><body class="">
+<div class="wrap">
+<header>
+<a href="../index.html">📚 Snape 的内容站</a>
+<nav class="sub"><a href="/index.html">全部</a><a class="on" href="/dev/index.html">🧰 每日独立开发精选</a><a class="" href="/topic/index.html">✍️ 选题日报</a></nav>
+</header>
+<article><div class="meta">2026-12-11</div><h1>每日独立开发精选 · 2026-12-11</h1>
+<blockquote>
+<p>Reddit / SomebodyMakeThis 仍不可用，本期 HN + PH 两源（PH 10 条）。</p>
+</blockquote>
+<h2>HN</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>标题</th>
+<th>分数/评论</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Danish nonprofit Facebook alternative passed its two-year user goal in two days</td>
+<td>834 / 365</td>
+<td><a href="https://news.ycombinator.com/item?id=50836606" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=50836606</a> · <a href="https://maccus.fr/en/theta-danish-social-network/" target="_blank" rel="noopener">https://maccus.fr/en/theta-danish-social-network/</a></td>
+</tr>
+<tr>
+<td>2</td>
+<td>Qwen-SVG</td>
+<td>569 / 82</td>
+<td><a href="https://news.ycombinator.com/item?id=50837516" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=50837516</a> · <a href="https://github.com/QwenLM/Qwen-SVG" target="_blank" rel="noopener">https://github.com/QwenLM/Qwen-SVG</a></td>
+</tr>
+<tr>
+<td>3</td>
+<td>Worst. Car Rental. Ever.</td>
+<td>342 / 140</td>
+<td><a href="https://news.ycombinator.com/item?id=50843242" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=50843242</a></td>
+</tr>
+<tr>
+<td>4</td>
+<td>Gemini Transcribe 1</td>
+<td>314 / 187</td>
+<td><a href="https://news.ycombinator.com/item?id=50841026" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=50841026</a></td>
+</tr>
+<tr>
+<td>5</td>
+<td>DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO</td>
+<td>290 / 166</td>
+<td><a href="https://news.ycombinator.com/item?id=50842707" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=50842707</a></td>
+</tr>
+<tr>
+<td>6</td>
+<td>GitLab Pushes a Prompt Injection to Every Instance</td>
+<td>209 / 106</td>
+<td><a href="https://news.ycombinator.com/item?id=50843712" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=50843712</a> · <a href="https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/" target="_blank" rel="noopener">https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/</a></td>
+</tr>
+<tr>
+<td>7</td>
+<td>Attention (Really) Is All You Need</td>
+<td>125 / 60</td>
+<td><a href="https://news.ycombinator.com/item?id=50843521" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=50843521</a></td>
+</tr>
+<tr>
+<td>8</td>
+<td>Netanyahu Ousted, Gadi Eisenkot Becomes PM of Israel</td>
+<td>121 / 28</td>
+<td><a href="https://news.ycombinator.com/item?id=50844068" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=50844068</a></td>
+</tr>
+<tr>
+<td>9</td>
+<td>Grafana introduces open-weight models for Observability</td>
+<td>65 / 7</td>
+<td><a href="https://news.ycombinator.com/item?id=50843120" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=50843120</a></td>
+</tr>
+<tr>
+<td>10</td>
+<td>Visualizing Code Helps a Lot</td>
+<td>47 / 27</td>
+<td><a href="https://news.ycombinator.com/item?id=50843876" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=50843876</a></td>
+</tr>
+<tr>
+<td>11</td>
+<td>MyTcl Is a Tcl/Tk IDE</td>
+<td>44 / 8</td>
+<td><a href="https://news.ycombinator.com/item?id=50843623" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=50843623</a></td>
+</tr>
+<tr>
+<td>12</td>
+<td>Multifactor (YC F25) hiring agent infrastructure engineer, SF</td>
+<td>1 / 0</td>
+<td><a href="https://news.ycombinator.com/item?id=50844617" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=50844617</a></td>
+</tr>
+</tbody>
+</table></div>
+<h2>Product Hunt（10 条）</h2>
+<ol>
+<li>Dotmail by OpenAI — <a href="https://www.producthunt.com/products/openai" target="_blank" rel="noopener">https://www.producthunt.com/products/openai</a></li>
+<li>MiniMax Code — <a href="https://www.producthunt.com/products/minimax" target="_blank" rel="noopener">https://www.producthunt.com/products/minimax</a></li>
+<li>Laminary — <a href="https://www.producthunt.com/products/laminary" target="_blank" rel="noopener">https://www.producthunt.com/products/laminary</a></li>
+<li>Cora by Canva — <a href="https://www.producthunt.com/products/canva" target="_blank" rel="noopener">https://www.producthunt.com/products/canva</a></li>
+<li>Nano Banana 3 — <a href="https://www.producthunt.com/products/nano-banana-3-6" target="_blank" rel="noopener">https://www.producthunt.com/products/nano-banana-3-6</a></li>
+<li>Solid — <a href="https://www.producthunt.com/products/solid-3" target="_blank" rel="noopener">https://www.producthunt.com/products/solid-3</a></li>
+<li>Switch AI — <a href="https://www.producthunt.com/products/switch-11" target="_blank" rel="noopener">https://www.producthunt.com/products/switch-11</a></li>
+<li>Mina 2.0 — <a href="https://www.producthunt.com/products/mina-meeting-assistant" target="_blank" rel="noopener">https://www.producthunt.com/products/mina-meeting-assistant</a></li>
+<li>Sky by SKYLARK — <a href="https://www.producthunt.com/products/sky-by-skylark" target="_blank" rel="noopener">https://www.producthunt.com/products/sky-by-skylark</a></li>
+<li>TakTakBeam — <a href="https://www.producthunt.com/products/taktakbeam" target="_blank" rel="noopener">https://www.producthunt.com/products/taktakbeam</a></li>
+</ol>
+<h2>点评</h2>
+<ul>
+<li>GitLab 把 prompt injection 推到了每个实例（209/106）—— 供应链层面的 AI 安全问题第一次这么显眼，对做 agent 系统的人是真警示。</li>
+<li>DeepSeek 传闻寻求 2500 亿美元估值赴上海 IPO（290/166）—— 与 Snape 对 DSH 的接触直接相关。</li>
+<li>丹麦非营利 Facebook 替代品两天完成两年目标（834/365，第一），欧洲数字主权线的实证。</li>
+<li>Qwen-SVG（569/82）：Qwen 出 SVG 生成模型，小模型专用化路线。</li>
+<li>PH: Dotmail（ChatGPT agent 有自己的邮箱）、MiniMax Code（token 高效的 coding harness）对 agent 工程最有参考价值；Laminary（团队 AI 共享代码状态）值得看。</li>
+</ul><div class="pager"><a class="l" href="2026-12-10.html">← 2026-12-10</a></div></article>
+<footer>自动生成 · 2026-12-11</footer>
+</div>
+</body></html>
