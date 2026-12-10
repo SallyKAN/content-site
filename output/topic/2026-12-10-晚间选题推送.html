@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>1210 晚间选题推送</title>
+<meta name="color-scheme" content="light dark">
+<style>
+:root{--bg:#fafaf9;--fg:#1c1917;--muted:#78716c;--line:#e7e5e4;--card:#fff;--accent:#2563eb;--accent-soft:#eff6ff}
+@media(prefers-color-scheme:dark){:root{--bg:#0c0a09;--fg:#e7e5e4;--muted:#a8a29e;--line:#292524;--card:#1c1917;--accent:#60a5fa;--accent-soft:#172554}}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--fg);font:16px/1.75 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;-webkit-text-size-adjust:100%}
+.wrap{max-width:760px;margin:0 auto;padding:0 18px}
+header{padding:22px 0 14px;border-bottom:1px solid var(--line);margin-bottom:26px}
+header a{color:var(--fg);text-decoration:none;font-weight:700;font-size:18px;letter-spacing:-.01em}
+nav.sub{margin-top:8px;display:flex;gap:14px;flex-wrap:wrap;font-size:13px}
+nav.sub a{color:var(--muted);text-decoration:none;padding:3px 9px;border-radius:999px}
+nav.sub a.on{background:var(--accent-soft);color:var(--accent);font-weight:600}
+article{padding-bottom:60px}
+article h1{font-size:26px;line-height:1.35;margin:6px 0 4px;letter-spacing:-.02em}
+.meta{color:var(--muted);font-size:13px;margin-bottom:24px}
+article h2{font-size:19px;margin:34px 0 14px;padding-bottom:8px;border-bottom:1px solid var(--line);letter-spacing:-.01em}
+article h3{font-size:16px;margin:24px 0 10px}
+article p{margin:12px 0}
+article a{color:var(--accent);text-decoration:none;word-break:break-all}
+article a:hover{text-decoration:underline}
+article ul,article ol{margin:12px 0 12px 22px}
+article li{margin:6px 0}
+article blockquote{border-left:3px solid var(--accent);background:var(--card);padding:10px 14px;margin:16px 0;color:var(--muted);font-size:14px;border-radius:0 6px 6px 0}
+article code{background:var(--card);border:1px solid var(--line);padding:1px 5px;border-radius:4px;font-size:13px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+article pre{background:var(--card);border:1px solid var(--line);padding:14px;border-radius:8px;overflow-x:auto;margin:16px 0;font-size:13px}
+article pre code{border:0;padding:0;background:none}
+.tw{overflow-x:auto;margin:16px 0;-webkit-overflow-scrolling:touch}
+article table{border-collapse:collapse;width:100%;font-size:14px;min-width:420px}
+article th,article td{border:1px solid var(--line);padding:8px 11px;text-align:left;vertical-align:top}
+article th{background:var(--card);font-weight:600}
+article hr{border:0;border-top:1px solid var(--line);margin:28px 0}
+article img{max-width:100%;height:auto;border-radius:8px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin:36px 0 0;padding-top:20px;border-top:1px solid var(--line);font-size:14px}
+.pager a{color:var(--accent);text-decoration:none;max-width:48%}
+.pager .r{text-align:right;margin-left:auto}
+.card{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:15px 17px;margin:11px 0;text-decoration:none;color:var(--fg);transition:.15s}
+.card:hover{border-color:var(--accent);transform:translateY(-1px)}
+.card .d{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.card .t{font-weight:600;margin:5px 0 3px;font-size:15px;line-height:1.5}
+.card .p{font-size:13px;color:var(--muted);line-height:1.6;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.hub h1{font-size:24px;margin-bottom:8px}
+.hubgrid{display:grid;gap:14px;margin:22px 0}
+.hubcard{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;text-decoration:none;color:var(--fg);display:block;transition:.15s}
+.hubcard:hover{border-color:var(--accent)}
+.hubcard .ic{font-size:24px}
+.hubcard .n{font-weight:700;margin:9px 0 5px;font-size:17px}
+.hubcard .s{color:var(--muted);font-size:13px;line-height:1.6}
+.hubcard .c{margin-top:11px;font-size:12px;color:var(--accent);font-weight:600}
+#q{width:100%;padding:11px 15px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--fg);font-size:15px;margin:16px 0;outline:none}
+#q:focus{border-color:var(--accent)}
+footer{color:var(--muted);font-size:12px;text-align:center;padding:34px 0 40px;border-top:1px solid var(--line);margin-top:40px}
+</style>
+</head><body class="">
+<div class="wrap">
+<header>
+<a href="../index.html">📚 Snape 的内容站</a>
+<nav class="sub"><a href="/index.html">全部</a><a class="" href="/dev/index.html">🧰 每日独立开发精选</a><a class="on" href="/topic/index.html">✍️ 选题日报</a></nav>
+</header>
+<article><div class="meta">2026-12-10</div><h1>1210 晚间选题推送</h1>
+<blockquote>
+<p>生成时间：2026-12-10 22:00 (Asia/Shanghai)<br />
+执行模式：晚间精选（承接 1210 上午选题方案 + 1208/1209 库存）<br />
+审核标准：热度 30% + 独特角度 40% + 国内关注 30%<br />
+一手核对：沿用 1210 10:00 实跑数据（HN front_page 30 条 + 一手实读 4 篇），晚间补做文件系统落稿对账</p>
+</blockquote>
+<hr />
+<h2>一、出稿对账（22:00 实核）</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>项</th>
+<th>数值</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>公众号/草稿/</code> 最新非代码文件</td>
+<td><code>Market一期需开发方补充的材料清单.pages</code>（11/26 11:46）</td>
+</tr>
+<tr>
+<td><code>公众号/待发布/</code> 最新</td>
+<td><code>0925-AI入侵澳医保.md</code>，第 <strong>77 天</strong></td>
+</tr>
+<tr>
+<td><code>小红书/草稿/</code> 最新</td>
+<td><code>2026-12-09-快捷键两个入口.md</code>（12/9 22:00）</td>
+</tr>
+<tr>
+<td><code>Twitter/草稿/</code> 最新</td>
+<td><code>2026-12-09-快捷键两个入口.md</code>（12/9 22:00）</td>
+</tr>
+<tr>
+<td><code>02-创作中选题</code></td>
+<td>空</td>
+</tr>
+<tr>
+<td><code>publish_one.py</code> 零执行</td>
+<td>第 <strong>16 天</strong></td>
+</tr>
+<tr>
+<td>1210 主推 #1（Soghoian + AISI）</td>
+<td><strong>未落稿</strong></td>
+</tr>
+<tr>
+<td>1210 主推 #2（Theta）</td>
+<td><strong>未落稿</strong></td>
+</tr>
+<tr>
+<td>1209 主推 #1 / #2</td>
+<td><strong>均未落稿</strong></td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<p>判断不变：<strong>卡点 100% 在"写"。</strong> 今天 22:00 与 10:00 相比零新增，一整天没有新稿。</p>
+</blockquote>
+<hr />
+<h2>🎯 今晚精选（3 条）</h2>
+<h3>1. 你把问题封了，答案从中国模型里流出来了（98 分）</h3>
+<ul>
+<li><strong>原文链接</strong>：</li>
+<li><a href="https://soghoian.net/blog/internet-needs-new-locks/">Soghoian《The Internet Needs New Locks. Don't Let NSA Pick Them.》</a> ｜ <a href="https://news.ycombinator.com/item?id=50826306">HN 50826306</a>（750/265，今日第一）</li>
+<li><a href="https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges">UK AISI：Kimi K3.1 Pro 在三个新 cyber range 上与 Claude Mythos 5 相当</a> ｜ <a href="https://news.ycombinator.com/item?id=50826435">HN 50826435</a></li>
+<li><strong>一句话</strong>：1208 是"它死了"，1209 是"不许问怎么撬锁"，1210 是"不问的人还在问，只是换了张桌子"。</li>
+<li><strong>核心角度</strong>：Soghoian 不是喊"美国不自由"，他是在算账——封锁的收益归美国公司，成本落在别国研究者身上，而他们要的东西本来就买得到。<br />
+  ① NSA 只认 ≥384 位曲线 → 学界读为"256 位废了"：<strong>用标准公文的沉默说话</strong>；<br />
+  ② 安抚说不紧急，动作全是提前：Chrome 死线 2027-03-15，Anthropic 自迁移提前到 2027 上半年；<br />
+  ③ AISI 实测是这条线的实证：开放权重的 Kimi 一次都没拒答，闭源的 Claude 拒了。</li>
+<li><strong>标题备选</strong>：1. 你把问题封了，答案从中国模型里流出来了 2. 美国让实验室闭嘴的第 6 天，英国实验室发了实测报告 3. 封锁的第 3 天：专家没停手，只是换了个模型</li>
+<li><strong>平台</strong>：公众号（2000–2400 字，首选）｜ Twitter（396 vs 256 + Chrome 死线）｜ 小红书（太技术，慎用）</li>
+<li>⚠️ <strong>红线</strong>：① 官方<strong>从未</strong>说 P-256 被破，只能写"学界据此推测"；② Soghoian 是<strong>观点文章</strong>，结论须标"他认为"；③ "数亿至数十亿美元"是 NYT 转述 Anthropic 研究人员，二手；④ "Kimi 与 Mythos 5 相当"<strong>不等于</strong>"和最强模型一样强"（Mythos 5 是 2026-06 闭源前沿，AISI 明文说 10–12 次尝试不足以排除小差距），限制条件必须一起写；⑤ LibreOffice 那条原文 404，不进正文。</li>
+</ul>
+<h3>2. 第一个"吃神经网络"的模型：它不读文字，它直接读权重（94 分）</h3>
+<ul>
+<li><strong>原文链接</strong>：<a href="https://weightspacelabs.ai/theta/">Weight Space Labs《Introducing Theta》</a> ｜ <a href="https://news.ycombinator.com/item?id=50823377">HN 50823377</a>（486/164）</li>
+<li><strong>一句话</strong>：过去让 AI 改权重，是把权重写成文本让它读（35 万 token 修一个小模型）；Theta 是把权重当成一张可以移动的图。</li>
+<li><strong>硬数字</strong>：3B 参数；320 万+ 开源模型里选 5 万个训练，170B 权重 token；94% 同域最近邻；ResNet-50 2× 压缩重建 60.4% → 精修 10 步 67.4%（原模型 76.3%）；CIFAR-10 潜空间训练比 Adam 少 2.8× 步数到 66%。</li>
+<li><strong>类比</strong>：Stable Diffusion 不在像素上工作，在潜空间工作——Theta 给神经网络做的是同一件事。</li>
+<li><strong>真正值得写的落点</strong>：作者说"从潜空间采样出可运行网络，可能让神经网络训练这件事基本过时"——<strong>这是他们的愿望，不是结果</strong>。一个新范式的第一版，永远长得像 demo。</li>
+<li><strong>标题备选</strong>：1. 它不读你的话，它读你的模型 2. 3B 参数的模型，学会了压缩别的模型 3. "以后不用训练神经网络了"——这话是他们自己说的</li>
+<li><strong>平台</strong>：小红书（首选，SD 修图 ↔ 修模型）｜ 公众号（可配 1209 Knuth 组合）</li>
+<li>⚠️ <strong>红线</strong>：全部厂商自测<strong>未复现</strong>，必须写明；"第一个"是<strong>自封</strong>；67.4/60.4/76.3/2.8×/94/170B/5 万/320 万 已逐一核对，<strong>不要再扩写</strong>没出现的数字。</li>
+</ul>
+<h3>3. Knuth 第 89 年：2.56 美元的勘误赏金，被 AI 领停了（95 分，库存第 2 天）</h3>
+<ul>
+<li><strong>原文链接</strong>：<a href="https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end">hiblick《Donald Knuth, Near The End》</a> ｜ <a href="https://news.ycombinator.com/item?id=50809071">HN 50809071</a>（667/477）</li>
+<li><strong>一句话</strong>：他 60 年付 2.56 美元一条的勘误赏金，今年 5 月起被 AI 的勘误洪水逼停。</li>
+<li><strong>与今晚 #2 的历史押韵</strong>：Knuth 被 AI 找出 200 多个错，而 Theta 在说"也许以后不用训练了"——一个 89 岁的人在修昨天的错，一个 3B 的模型在赌明天不用修。</li>
+<li><strong>标题备选</strong>：1. Knuth 的 2.56 美元赏金，被 AI 领停了 2. 89 岁，他被自己毕生的错误埋了</li>
+<li><strong>平台</strong>：小红书（人物反差极强，30 分钟可出图）</li>
+<li>⚠️ <strong>红线</strong>：二手讲座转述帖，非 Knuth 本人发文；17/91/200+ 须写"据在场者转述"。</li>
+</ul>
+<hr />
+<h2>📦 库存承接（未落稿）</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>选题</th>
+<th>分数</th>
+<th>平台</th>
+<th>积压</th>
+<th>处置</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>4</td>
+<td>Dario 被曝从 LibGen 下 500 万本书</td>
+<td>—</td>
+<td>公众号</td>
+<td>1 天</td>
+<td><strong>仍缺 court filing 原文</strong>，继续备料</td>
+</tr>
+<tr>
+<td>5</td>
+<td>本地模型够用了？（Klabbet 实测）</td>
+<td>94</td>
+<td>小红书</td>
+<td>2 天</td>
+<td>n=2 单人实测，小成本可出</td>
+</tr>
+<tr>
+<td>6</td>
+<td>野地 vibecoding（1208 #2）</td>
+<td>95</td>
+<td>小红书</td>
+<td>2 天</td>
+<td>独立保留</td>
+</tr>
+<tr>
+<td>7</td>
+<td>P-256 讣告（1208 #1）</td>
+<td>98</td>
+<td>公众号</td>
+<td>4 天</td>
+<td><strong>并入今晚 #1 作前情，不再独立成稿</strong></td>
+</tr>
+<tr>
+<td>8</td>
+<td>ecdlp.live 每日榜单</td>
+<td>97</td>
+<td>公众号</td>
+<td>3 天</td>
+<td>并入 #1 附录</td>
+</tr>
+<tr>
+<td>9</td>
+<td>开源落后闭源多少个月（Raschka）</td>
+<td>96</td>
+<td>公众号+小红书</td>
+<td>6 天</td>
+<td>并入 Knuth 做对照</td>
+</tr>
+<tr>
+<td>10</td>
+<td>你的注意力值 10 万美元</td>
+<td>94</td>
+<td>小红书</td>
+<td>4 天</td>
+<td>独立保留</td>
+</tr>
+<tr>
+<td>11</td>
+<td>那杯咖啡占掉 23% Claude 账单</td>
+<td>94</td>
+<td>公众号+Twitter</td>
+<td>8 天</td>
+<td>并入 OpenRouter 2026 数据重写</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>今日采集未推</strong>：OpenAI AI 用水用电（175/209，厂商自报）｜ Backblaze 追踪像素泄文件名（168/45，素材）｜ 量子攻击 ECC 进加密货币出块时间（148/172，可并入 #1）｜ HashiCorp HCP Terraform 未授权访问（406/141）+ Microsoft 修 1300 漏洞（90/29）+ Cisco SEG 在野 root RCE（15/0）→ 合并一句｜ Anthropic Explore artifacts 商店（40/24，观察）</p>
+<hr />
+<h2>🎯 今晚只做一件事</h2>
+<p><strong>写 #1，公众号，2000–2400 字。这是三天主线的收束点，也是公众号 77 天的破冰稿。</strong></p>
+<p>结构：</p>
+<blockquote>
+<p>开头：直接上对照——NSA 只说"哪些还安全"，不说"哪个破了"。<strong>用标准公文的沉默说话。</strong><br />
+一：Soghoian 的账——封锁的收益归美国公司，成本落在别国研究者<br />
+二：两组数字：≥384 位 vs 256 位；Chrome 2027-03-15 死线 vs Anthropic 提前到 2027 上半年<br />
+三：AISI 实测报告（含全部限制条件，别标题党）<br />
+四：他的最狠一刀——封锁等于把最强的破解研究外包给不受管制的平台<br />
+五：他的方案——别按 NSA 的清单选，按独立密码学家最信任的选<br />
+结尾：三条读者今天能做的事（迁移、轮换密钥、盯政策页）</p>
+</blockquote>
+<p><strong>如果今晚只能写 300 字</strong>：先发 Twitter 单条——</p>
+<blockquote>
+<p>NSA 公布的清单只收 ≥384 位椭圆曲线，且至今没说哪个算法被破。密码学界把这份沉默读成"256 位废了"。美国实验室按要求停了 AI 密码学研究、不公开方法。英国 AISI 上周实测：开放权重的 Kimi 一次都没拒答，闭源的 Claude 拒了。<strong>你把问题封了，答案只是换了个模型。</strong></p>
+</blockquote>
+<hr />
+<blockquote>
+<p>一句话：<strong>材料不缺，三天主线今天闭环，缺的只是 2000 字。</strong></p>
+</blockquote><div class="pager"><a class="l" href="2026-12-09-选题方案.html">← 2026-12-09 选题方案</a><a class="r" href="2026-12-10-选题方案.html">2026-12-10 选题方案 →</a></div></article>
+<footer>自动生成 · 2026-12-10</footer>
+</div>
+</body></html>
