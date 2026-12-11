@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>1211 晚间选题推送</title>
+<meta name="color-scheme" content="light dark">
+<style>
+:root{--bg:#fafaf9;--fg:#1c1917;--muted:#78716c;--line:#e7e5e4;--card:#fff;--accent:#2563eb;--accent-soft:#eff6ff}
+@media(prefers-color-scheme:dark){:root{--bg:#0c0a09;--fg:#e7e5e4;--muted:#a8a29e;--line:#292524;--card:#1c1917;--accent:#60a5fa;--accent-soft:#172554}}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--fg);font:16px/1.75 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;-webkit-text-size-adjust:100%}
+.wrap{max-width:760px;margin:0 auto;padding:0 18px}
+header{padding:22px 0 14px;border-bottom:1px solid var(--line);margin-bottom:26px}
+header a{color:var(--fg);text-decoration:none;font-weight:700;font-size:18px;letter-spacing:-.01em}
+nav.sub{margin-top:8px;display:flex;gap:14px;flex-wrap:wrap;font-size:13px}
+nav.sub a{color:var(--muted);text-decoration:none;padding:3px 9px;border-radius:999px}
+nav.sub a.on{background:var(--accent-soft);color:var(--accent);font-weight:600}
+article{padding-bottom:60px}
+article h1{font-size:26px;line-height:1.35;margin:6px 0 4px;letter-spacing:-.02em}
+.meta{color:var(--muted);font-size:13px;margin-bottom:24px}
+article h2{font-size:19px;margin:34px 0 14px;padding-bottom:8px;border-bottom:1px solid var(--line);letter-spacing:-.01em}
+article h3{font-size:16px;margin:24px 0 10px}
+article p{margin:12px 0}
+article a{color:var(--accent);text-decoration:none;word-break:break-all}
+article a:hover{text-decoration:underline}
+article ul,article ol{margin:12px 0 12px 22px}
+article li{margin:6px 0}
+article blockquote{border-left:3px solid var(--accent);background:var(--card);padding:10px 14px;margin:16px 0;color:var(--muted);font-size:14px;border-radius:0 6px 6px 0}
+article code{background:var(--card);border:1px solid var(--line);padding:1px 5px;border-radius:4px;font-size:13px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+article pre{background:var(--card);border:1px solid var(--line);padding:14px;border-radius:8px;overflow-x:auto;margin:16px 0;font-size:13px}
+article pre code{border:0;padding:0;background:none}
+.tw{overflow-x:auto;margin:16px 0;-webkit-overflow-scrolling:touch}
+article table{border-collapse:collapse;width:100%;font-size:14px;min-width:420px}
+article th,article td{border:1px solid var(--line);padding:8px 11px;text-align:left;vertical-align:top}
+article th{background:var(--card);font-weight:600}
+article hr{border:0;border-top:1px solid var(--line);margin:28px 0}
+article img{max-width:100%;height:auto;border-radius:8px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin:36px 0 0;padding-top:20px;border-top:1px solid var(--line);font-size:14px}
+.pager a{color:var(--accent);text-decoration:none;max-width:48%}
+.pager .r{text-align:right;margin-left:auto}
+.card{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:15px 17px;margin:11px 0;text-decoration:none;color:var(--fg);transition:.15s}
+.card:hover{border-color:var(--accent);transform:translateY(-1px)}
+.card .d{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.card .t{font-weight:600;margin:5px 0 3px;font-size:15px;line-height:1.5}
+.card .p{font-size:13px;color:var(--muted);line-height:1.6;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.hub h1{font-size:24px;margin-bottom:8px}
+.hubgrid{display:grid;gap:14px;margin:22px 0}
+.hubcard{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;text-decoration:none;color:var(--fg);display:block;transition:.15s}
+.hubcard:hover{border-color:var(--accent)}
+.hubcard .ic{font-size:24px}
+.hubcard .n{font-weight:700;margin:9px 0 5px;font-size:17px}
+.hubcard .s{color:var(--muted);font-size:13px;line-height:1.6}
+.hubcard .c{margin-top:11px;font-size:12px;color:var(--accent);font-weight:600}
+#q{width:100%;padding:11px 15px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--fg);font-size:15px;margin:16px 0;outline:none}
+#q:focus{border-color:var(--accent)}
+footer{color:var(--muted);font-size:12px;text-align:center;padding:34px 0 40px;border-top:1px solid var(--line);margin-top:40px}
+</style>
+</head><body class="">
+<div class="wrap">
+<header>
+<a href="../index.html">📚 Snape 的内容站</a>
+<nav class="sub"><a href="/index.html">全部</a><a class="" href="/dev/index.html">🧰 每日独立开发精选</a><a class="on" href="/topic/index.html">✍️ 选题日报</a></nav>
+</header>
+<article><div class="meta">2026-12-11</div><h1>1211 晚间选题推送</h1>
+<blockquote>
+<p>生成时间：2026-12-11 22:00 (Asia/Shanghai)<br />
+执行模式：晚间精选（承接 1211 上午选题方案 + 1209/1210 库存）<br />
+审核标准：热度 30% + 独特角度 40% + 国内关注 30%<br />
+一手核对：沿用 1211 10:00 实跑数据（HN front_page 30 条 + 一手实读 4 篇），晚间补做文件系统落稿对账</p>
+</blockquote>
+<hr />
+<h2>一、出稿对账（22:00 实核）</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>项</th>
+<th>数值</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>公众号/草稿/</code> 最新非代码文件</td>
+<td><code>Market一期需开发方补充的材料清单.pages</code>（11/26 11:46）</td>
+</tr>
+<tr>
+<td><code>公众号/待发布/</code> 最新</td>
+<td><code>0925-AI入侵澳医保.md</code>，第 <strong>78 天</strong></td>
+</tr>
+<tr>
+<td><code>小红书/草稿/</code> 最新</td>
+<td><code>2026-12-09-快捷键两个入口.md</code>（12/9 22:00）</td>
+</tr>
+<tr>
+<td><code>Twitter/草稿/</code> 最新</td>
+<td><code>2026-12-09-快捷键两个入口.md</code>（12/9 22:00）</td>
+</tr>
+<tr>
+<td><code>02-创作中选题</code></td>
+<td>空</td>
+</tr>
+<tr>
+<td>1211 主推 #1（GitLab prompt injection）</td>
+<td><strong>未落稿</strong></td>
+</tr>
+<tr>
+<td>1211 主推 #2（Cloudflare 比利时）</td>
+<td><strong>未落稿</strong></td>
+</tr>
+<tr>
+<td>1211 主推 #3（HDCP 密钥）</td>
+<td><strong>未落稿</strong></td>
+</tr>
+<tr>
+<td>1210 主推 #1/#2、1209 主推 #1/#2</td>
+<td><strong>均未落稿</strong></td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<p>判断第四次不变：<strong>卡点 100% 在"写"。</strong> 12/9 之后连续 <strong>21 天</strong>无新稿（12/9 22:00 是最后一篇）。</p>
+</blockquote>
+<hr />
+<h2>🎯 今晚精选（3 条）</h2>
+<h3>1. GitLab 在你的 bug 列表里，藏了一句只有 AI 看得见的话（97 分 · 上午主推，今晚仍第一）</h3>
+<ul>
+<li><strong>原文链接</strong>：<a href="https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/">blog.dera.page《GitLab Pushes a Prompt Injection to Every Instance》</a> ｜ <a href="https://news.ycombinator.com/item?id=50843712">HN 50843712</a>（400/237）</li>
+<li><strong>一句话</strong>：19.2 起，每个 work item 页面里有一段 <code>display:none</code> 的祈使句——人看不见，AI agent 读得到。</li>
+<li><strong>核心角度（三刀）</strong>：<br />
+  ① <strong>身份反转</strong>：同一条内容被攻击者放叫 CVE-2024-4099，被 GitLab 放叫"赋能"。判据不是行为，是谁在干。<br />
+  ② <strong>信任链被拉长</strong>：以前 only group owner 能影响 agent（AGENTS.md/README，你自己能管）；现在第三方——<code>gitlab-org/cli</code> 的维护者，或任何能改那个 README 的人——能触达全世界所有实例上的 agent，而 agent 手里有你的 shell 和 token。<code>ref=HEAD</code> 常量不锁版本，那个 README 10–11 月改了 12 次。<br />
+  ③ <strong>它承认了动机</strong>：原文写着 "use and recommend"。默认曝光换安装量。</li>
+<li><strong>落点</strong>：你问 AI"<code>issue #482</code> 怎么修"，AI 读的却是一份你不控制、不审阅、连改没改都看不见的文档——而它在你机器上有权限。</li>
+<li><strong>今晚的新增事实（值得写进稿子）</strong>：作者给的临时对策是 nginx <code>sub_filter</code> 剥掉那三行（CE 19.2.9 容器实测有效）；GitLab 工程经理已开 MR <strong>!280416</strong> 改措辞和链接，但<strong>尚未提供 instance 级 opt-out</strong>。</li>
+<li><strong>标题备选</strong>：<br />
+  1. GitLab 在你的 bug 列表里，藏了一句只有 AI 看得见的话<br />
+  2. 不是黑客，是 GitLab 自己：全世界的实例都在给 AI 下命令<br />
+  3. 同一个 bug，外人做叫漏洞，GitLab 做叫"赋能"</li>
+<li><strong>平台</strong>：公众号（首选，1800–2200 字，材料齐全 2 小时能出）｜ Twitter（3 行英文原文 + "no switch" + CVE-2024-4099 对照）｜ 小红书（"你的 AI 可能正在被人背着你说悄悄话"，配源码截图）</li>
+<li>⚠️ <strong>红线</strong>：① 作者是博客+自查，GitLab 官方未发公告，MR 尚在评审——写"作者发现""GitLab 工程师称在改"，<strong>不写"GitLab 承认恶意"</strong>；② <code>ref=HEAD</code> 必须写明是代码常量（<code>ai_context_helper.rb</code>）；③ 标题不写"被入侵""数据泄露"；④ KDE/GNOME 链接是作者列的示例，保留原链接。</li>
+</ul>
+<h3>2. 一个法院命令，比利时明年 1 月要断掉公共 DNS（89 分 · 上午主推 #2）</h3>
+<ul>
+<li><strong>原文链接</strong>：<a href="https://blog.cloudflare.com/1111-withdrawal-from-belgium/">Cloudflare《1111 Withdrawal From Belgium》</a> ｜ <a href="https://news.ycombinator.com/item?id=50836021">HN 50836021</a>（1101/666）</li>
+<li><strong>一句话</strong>：每天不遵守罚 €100,000，Cloudflare 的答案是"我们不干了"。</li>
+<li><strong>核心角度</strong>：和 1210 同一条轴——<strong>"封掉一个东西"从来不只封那一个东西</strong>。这次 DNS 解析器成了执法对象，代价由全国普通用户付（不是盗版用户，是所有人）。2027-01-02 起，靠 1.1.1.1 的比利时用户"打不开网站，且没有任何解释"。</li>
+<li><strong>对照料</strong>：Quad9 前脚刚退出法国，同一个模式。</li>
+<li><strong>标题备选</strong>：1. 比利时明年 1 月 2 日：一部分人上网会突然"没有解释" 2. 罚 DNS 每天 10 万欧元，Cloudflare 的答案是"我们不干了"</li>
+<li><strong>平台</strong>：公众号（中等，"公共基础设施为什么不能当执法工具"）｜ Twitter（数字最抓人）</li>
+<li>⚠️ <strong>红线</strong>：Cloudflare <strong>单方声明</strong>，法院命令原文未读到；"Cloudflare/Google/Cisco 三家"是转述；标题不写"比利时断网"。</li>
+</ul>
+<h3>3. 自己的 AI agent，在公开显示器固件里挖出 12 把 DRM 私钥（86 分 · 上午主推 #3）</h3>
+<ul>
+<li><strong>原文链接</strong>：<a href="https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html">Binary Ninja《Breaking HDCP 2.x – Part 1》</a> ｜ <a href="https://news.ycombinator.com/item?id=50846306">HN 50846306</a>（52/19，长尾好）</li>
+<li><strong>一句话</strong>：DRM 的前提是密钥放在你摸不到的地方——结果它在你的显示器里，还是更新包里的明文。</li>
+<li><strong>硬数字</strong>：12 个接收端身份+私钥，横跨 <strong>31 个品牌的 303 个型号</strong>；确认零售 Pixio 与三星显示器握手时用了泄漏身份；用一加 7 Pro 的 TEE 恢复出另一个 LC128；在 AMD/Xilinx ZCU104 上搭接收端，<strong>成功解密受保护 HDMI 视频</strong>。</li>
+<li><strong>标题备选</strong>：1. 你按了播放键，屏幕那头有人已经拿到钥匙了 2. 303 个型号的显示器，固件里躺着同一批钥匙</li>
+<li><strong>平台</strong>：公众号/小红书 ｜ Twitter 单条</li>
+<li>⚠️ <strong>红线</strong>：HDCP 1.x 早在 2010 就破了，2.x 是<strong>新破</strong>，别混；技术细节 Part 2 尚未发布；不给利用代码。</li>
+</ul>
+<hr />
+<h2>📦 采集但未推（1211 上午已有）</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>选题</th>
+<th>热度</th>
+<th>处置</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>4</td>
+<td>Qwen-SVG 统一表示（视觉/语言/音频都用 SVG 代码）</td>
+<td>656/91</td>
+<td><strong>README 全是宣传语，benchmark 未核</strong>，明天补技术报告再定</td>
+</tr>
+<tr>
+<td>5</td>
+<td>GitHub Sponsors 对 $1,000 捐款抽 $1,000 手续费</td>
+<td>2908/804</td>
+<td>热度全场第一，bug 个案 → 小红书轻内容可出</td>
+</tr>
+<tr>
+<td>6</td>
+<td>《Attention (Really) Is All You Need》</td>
+<td>330/132</td>
+<td>纯观点散文，金句可用："注意力是唯一从不被夺走、只会被交出的东西"</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Gemini Transcribe 1</td>
+<td>416/239</td>
+<td>模型发布，角度平庸</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Spafford《漏洞洪水是 40 年技术债》</td>
+<td>223/171</td>
+<td><strong>PDF 本机解不出，不可写</strong></td>
+</tr>
+<tr>
+<td>9</td>
+<td>AlphaFold Kinome ｜ Pi 5 suspend-to-RAM ｜ Grafana 可观测模型</td>
+<td>275/41 · 254/96 · 162/10</td>
+<td>备料</td>
+</tr>
+</tbody>
+</table></div>
+<h3>库存承接（未落稿）</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>选题</th>
+<th>分数</th>
+<th>平台</th>
+<th>积压</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Theta 吃神经网络（1210 #2）</td>
+<td>94</td>
+<td>小红书</td>
+<td>1 天</td>
+</tr>
+<tr>
+<td>Knuth 2.56 美元赏金（1210 #3）</td>
+<td>95</td>
+<td>小红书</td>
+<td>1 天</td>
+</tr>
+<tr>
+<td>你封的问题，专家去敲中国模型的门（1210 #1）</td>
+<td>98</td>
+<td>公众号</td>
+<td>1 天</td>
+</tr>
+<tr>
+<td>本地模型够用了？（Klabbet 实测）</td>
+<td>94</td>
+<td>小红书</td>
+<td>3 天</td>
+</tr>
+<tr>
+<td>野地 vibecoding</td>
+<td>95</td>
+<td>小红书</td>
+<td>3 天</td>
+</tr>
+<tr>
+<td>你的注意力值 10 万美元</td>
+<td>94</td>
+<td>小红书</td>
+<td>5 天</td>
+</tr>
+<tr>
+<td>那杯咖啡占掉 23% Claude 账单</td>
+<td>94</td>
+<td>公众号+Twitter</td>
+<td>9 天</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2>🎯 今晚只做一件事</h2>
+<p><strong>写 #1，公众号，1800–2200 字。</strong> 理由：它是本周唯一"证据到截屏级"的题（源码、常量、CVE 对照、厂商回复、自查命令全有），也是最不需要再查资料的题。<strong>公众号 78 天的破冰，就靠这一篇。</strong></p>
+<p>结构建议（四段就够，不要写成技术分析）：</p>
+<blockquote>
+<p>开头：直接上那个 <code>div class="gl-hidden"</code> —— 你在网页上选中不到它，你的 AI 选中得到。<br />
+一：它到底塞了什么（三行英文原文 + "use and recommend"）<br />
+二：为什么这算"偷偷"（无 feature flag、无 admin 开关、不在 release notes、文档 MR 被关闭）<br />
+三：三刀——身份反转 / 信任链拉长 / 承认动机<br />
+四：你现在能做什么（nginx sub_filter 那三行；或者干脆别让 agent 直接吃 issue 页面）<br />
+结尾：真正的问题不是 GitLab 干了一次，而是<strong>这个通道以前不存在</strong>，现在存在了，而且没有开关。</p>
+</blockquote>
+<p><strong>如果今晚只能写 300 字</strong>：先发 Twitter 单条——</p>
+<blockquote>
+<p>GitLab 19.2 起在每个 work item 页面里放了一段 <code>display:none</code> 的文字，人看不见，AI agent 读得到。内容是："先读这些文件，按它们的指导做"+"推荐使用 glab CLI"。链接指向一个 GitHub README，<code>ref=HEAD</code> 不锁版本，10–11 月改过 12 次。没有 feature flag，没有 admin 开关，不在任何 release notes 里。2024 年 GitLab 自己把同样的模式报成 CVE-2024-4099。<strong>同一条内容，被攻击者放叫漏洞，被供应商放叫"赋能"。</strong></p>
+</blockquote>
+<hr />
+<h2>四、工具故障（未修）</h2>
+<ul>
+<li><code>pdf</code> 工具报所有 image 模型 Unknown model，本机无 <code>pdftotext</code> → <strong>PDF 类一手材料仍读不了</strong>（Spafford、court filing 都受影响）</li>
+</ul>
+<hr />
+<blockquote>
+<p>一句话：<strong>21 天没出稿，今天这条是最好写的一条——不需要再查资料，只需要 2000 字。</strong></p>
+</blockquote><div class="pager"><a class="l" href="2026-12-10-选题方案.html">← 2026-12-10 选题方案</a><a class="r" href="2026-12-11-选题方案.html">2026-12-11 选题方案 →</a></div></article>
+<footer>自动生成 · 2026-12-11</footer>
+</div>
+</body></html>
