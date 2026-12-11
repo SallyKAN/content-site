@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>每日独立开发精选 · 2026-12-12</title>
+<meta name="color-scheme" content="light dark">
+<style>
+:root{--bg:#fafaf9;--fg:#1c1917;--muted:#78716c;--line:#e7e5e4;--card:#fff;--accent:#2563eb;--accent-soft:#eff6ff}
+@media(prefers-color-scheme:dark){:root{--bg:#0c0a09;--fg:#e7e5e4;--muted:#a8a29e;--line:#292524;--card:#1c1917;--accent:#60a5fa;--accent-soft:#172554}}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--fg);font:16px/1.75 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;-webkit-text-size-adjust:100%}
+.wrap{max-width:760px;margin:0 auto;padding:0 18px}
+header{padding:22px 0 14px;border-bottom:1px solid var(--line);margin-bottom:26px}
+header a{color:var(--fg);text-decoration:none;font-weight:700;font-size:18px;letter-spacing:-.01em}
+nav.sub{margin-top:8px;display:flex;gap:14px;flex-wrap:wrap;font-size:13px}
+nav.sub a{color:var(--muted);text-decoration:none;padding:3px 9px;border-radius:999px}
+nav.sub a.on{background:var(--accent-soft);color:var(--accent);font-weight:600}
+article{padding-bottom:60px}
+article h1{font-size:26px;line-height:1.35;margin:6px 0 4px;letter-spacing:-.02em}
+.meta{color:var(--muted);font-size:13px;margin-bottom:24px}
+article h2{font-size:19px;margin:34px 0 14px;padding-bottom:8px;border-bottom:1px solid var(--line);letter-spacing:-.01em}
+article h3{font-size:16px;margin:24px 0 10px}
+article p{margin:12px 0}
+article a{color:var(--accent);text-decoration:none;word-break:break-all}
+article a:hover{text-decoration:underline}
+article ul,article ol{margin:12px 0 12px 22px}
+article li{margin:6px 0}
+article blockquote{border-left:3px solid var(--accent);background:var(--card);padding:10px 14px;margin:16px 0;color:var(--muted);font-size:14px;border-radius:0 6px 6px 0}
+article code{background:var(--card);border:1px solid var(--line);padding:1px 5px;border-radius:4px;font-size:13px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+article pre{background:var(--card);border:1px solid var(--line);padding:14px;border-radius:8px;overflow-x:auto;margin:16px 0;font-size:13px}
+article pre code{border:0;padding:0;background:none}
+.tw{overflow-x:auto;margin:16px 0;-webkit-overflow-scrolling:touch}
+article table{border-collapse:collapse;width:100%;font-size:14px;min-width:420px}
+article th,article td{border:1px solid var(--line);padding:8px 11px;text-align:left;vertical-align:top}
+article th{background:var(--card);font-weight:600}
+article hr{border:0;border-top:1px solid var(--line);margin:28px 0}
+article img{max-width:100%;height:auto;border-radius:8px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin:36px 0 0;padding-top:20px;border-top:1px solid var(--line);font-size:14px}
+.pager a{color:var(--accent);text-decoration:none;max-width:48%}
+.pager .r{text-align:right;margin-left:auto}
+.card{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:15px 17px;margin:11px 0;text-decoration:none;color:var(--fg);transition:.15s}
+.card:hover{border-color:var(--accent);transform:translateY(-1px)}
+.card .d{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.card .t{font-weight:600;margin:5px 0 3px;font-size:15px;line-height:1.5}
+.card .p{font-size:13px;color:var(--muted);line-height:1.6;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.hub h1{font-size:24px;margin-bottom:8px}
+.hubgrid{display:grid;gap:14px;margin:22px 0}
+.hubcard{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;text-decoration:none;color:var(--fg);display:block;transition:.15s}
+.hubcard:hover{border-color:var(--accent)}
+.hubcard .ic{font-size:24px}
+.hubcard .n{font-weight:700;margin:9px 0 5px;font-size:17px}
+.hubcard .s{color:var(--muted);font-size:13px;line-height:1.6}
+.hubcard .c{margin-top:11px;font-size:12px;color:var(--accent);font-weight:600}
+#q{width:100%;padding:11px 15px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--fg);font-size:15px;margin:16px 0;outline:none}
+#q:focus{border-color:var(--accent)}
+footer{color:var(--muted);font-size:12px;text-align:center;padding:34px 0 40px;border-top:1px solid var(--line);margin-top:40px}
+</style>
+</head><body class="">
+<div class="wrap">
+<header>
+<a href="../index.html">📚 Snape 的内容站</a>
+<nav class="sub"><a href="/index.html">全部</a><a class="on" href="/dev/index.html">🧰 每日独立开发精选</a><a class="" href="/topic/index.html">✍️ 选题日报</a></nav>
+</header>
+<article><div class="meta">2026-12-12</div><h1>每日独立开发精选 · 2026-12-12</h1>
+<blockquote>
+<p>Reddit / SomebodyMakeThis 仍不可用，本期 HN + PH 两源（PH 10 条）。</p>
+</blockquote>
+<h2>HN</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>标题</th>
+<th>分数/评论</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>OpenFace – A permanent archive for open-source AI models</td>
+<td>775 / 156</td>
+<td><a href="https://news.ycombinator.com/item?id=50850418" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=50850418</a> · <a href="https://openface.co/" target="_blank" rel="noopener">https://openface.co/</a></td>
+</tr>
+<tr>
+<td>2</td>
+<td>GPT-6.3 Astra</td>
+<td>691 / 384</td>
+<td><a href="https://news.ycombinator.com/item?id=50857431" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=50857431</a> · <a href="https://openai.com/index/introducing-gpt-6-3-astra/" target="_blank" rel="noopener">https://openai.com/index/introducing-gpt-6-3-astra/</a></td>
+</tr>
+<tr>
+<td>3</td>
+<td>MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead</td>
+<td>269 / 99</td>
+<td><a href="https://news.ycombinator.com/item?id=50856761" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=50856761</a></td>
+</tr>
+<tr>
+<td>4</td>
+<td>A Statement from Cryptography Researchers</td>
+<td>256 / 69</td>
+<td><a href="https://news.ycombinator.com/item?id=50852427" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=50852427</a> · <a href="https://cryptography-letter.ai" target="_blank" rel="noopener">https://cryptography-letter.ai</a></td>
+</tr>
+<tr>
+<td>5</td>
+<td>Jank is being renamed to ClojureNative</td>
+<td>162 / 26</td>
+<td><a href="https://news.ycombinator.com/item?id=50857365" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=50857365</a></td>
+</tr>
+<tr>
+<td>6</td>
+<td>Evolution strategies at scale: LLM fine-tuning beyond RL</td>
+<td>128 / 29</td>
+<td><a href="https://news.ycombinator.com/item?id=50855968" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=50855968</a> · <a href="https://arxiv.org/abs/2509.24372" target="_blank" rel="noopener">https://arxiv.org/abs/2509.24372</a></td>
+</tr>
+<tr>
+<td>7</td>
+<td>Crush v1.0.0 (charmbracelet)</td>
+<td>114 / 76</td>
+<td><a href="https://news.ycombinator.com/item?id=50856699" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=50856699</a></td>
+</tr>
+<tr>
+<td>8</td>
+<td>IBM banning communications about HashiCorp incident</td>
+<td>80 / 23</td>
+<td><a href="https://news.ycombinator.com/item?id=50858627" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=50858627</a></td>
+</tr>
+<tr>
+<td>9</td>
+<td>Lean is cool, but have you heard of Dafny?</td>
+<td>76 / 26</td>
+<td><a href="https://news.ycombinator.com/item?id=50856392" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=50856392</a></td>
+</tr>
+<tr>
+<td>10</td>
+<td>Secret Squares: Why Do Quadratic Forms Rule Physics?</td>
+<td>52 / 38</td>
+<td><a href="https://news.ycombinator.com/item?id=50856305" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=50856305</a></td>
+</tr>
+<tr>
+<td>11</td>
+<td>RISC-V ISA Manuals Ratified as ISO/IEC 26791</td>
+<td>43 / 8</td>
+<td><a href="https://news.ycombinator.com/item?id=50856949" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=50856949</a></td>
+</tr>
+<tr>
+<td>12</td>
+<td>Designing fault-tolerant industrial networks</td>
+<td>19 / 1</td>
+<td><a href="https://news.ycombinator.com/item?id=50858350" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=50858350</a></td>
+</tr>
+</tbody>
+</table></div>
+<h2>Product Hunt（10 条）</h2>
+<ol>
+<li>Bond — <a href="https://www.producthunt.com/products/bond-12" target="_blank" rel="noopener">https://www.producthunt.com/products/bond-12</a></li>
+<li>Programmable Tooltip for Mac — <a href="https://www.producthunt.com/products/programmable-tooltip-for-mac" target="_blank" rel="noopener">https://www.producthunt.com/products/programmable-tooltip-for-mac</a></li>
+<li>Dotmail by OpenAI — <a href="https://www.producthunt.com/products/openai" target="_blank" rel="noopener">https://www.producthunt.com/products/openai</a></li>
+<li>MiniMax Code — <a href="https://www.producthunt.com/products/minimax" target="_blank" rel="noopener">https://www.producthunt.com/products/minimax</a></li>
+<li>Mantle Funding Round Calculator — <a href="https://www.producthunt.com/products/withmantle" target="_blank" rel="noopener">https://www.producthunt.com/products/withmantle</a></li>
+<li>Vibe Kids — <a href="https://www.producthunt.com/products/vibe-kids" target="_blank" rel="noopener">https://www.producthunt.com/products/vibe-kids</a></li>
+<li>Behavly — <a href="https://www.producthunt.com/products/behavly-2" target="_blank" rel="noopener">https://www.producthunt.com/products/behavly-2</a></li>
+<li>OpenNetMeter — <a href="https://www.producthunt.com/products/opennetmeter" target="_blank" rel="noopener">https://www.producthunt.com/products/opennetmeter</a></li>
+<li>Exa 3.1 — <a href="https://www.producthunt.com/products/exa-ai" target="_blank" rel="noopener">https://www.producthunt.com/products/exa-ai</a></li>
+<li>frugl — <a href="https://www.producthunt.com/products/frugl-3" target="_blank" rel="noopener">https://www.producthunt.com/products/frugl-3</a></li>
+</ol>
+<h2>点评</h2>
+<ul>
+<li>GPT-6.3 Astra 发布（691/384），OpenAI 新一代旗舰。aigocode 分组是否跟进值得留意（Snape 的 codex 线路）。</li>
+<li>OpenFace（775/156，第一）：开源模型永久归档，解决"模型从 HuggingFace 下架"的现实问题——对做本地部署/长期可复现的人极重要。</li>
+<li>密码学第 7 天：研究者联署声明（cryptography-letter.ai）。同时 IBM 禁止内部讨论 HashiCorp 事件（80），安全事件进入沉默期。</li>
+<li>MSNightmare 去世（269/99）：安全研究圈的大事，另一面是研究者的处境。</li>
+<li>Exa 3.1（agent 搜索，结构化索引更大）和 frugl（本地微调 1B，不需要云 GPU）跟本地化/agent 工程直接相关。</li>
+<li>Vibe Kids（5-12 岁 vibe coding）——产品角度有趣，教育赛道。</li>
+</ul><div class="pager"><a class="l" href="2026-12-11.html">← 2026-12-11</a></div></article>
+<footer>自动生成 · 2026-12-12</footer>
+</div>
+</body></html>
