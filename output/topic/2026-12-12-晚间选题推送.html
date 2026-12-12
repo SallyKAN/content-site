@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>1212 晚间选题推送</title>
+<meta name="color-scheme" content="light dark">
+<style>
+:root{--bg:#fafaf9;--fg:#1c1917;--muted:#78716c;--line:#e7e5e4;--card:#fff;--accent:#2563eb;--accent-soft:#eff6ff}
+@media(prefers-color-scheme:dark){:root{--bg:#0c0a09;--fg:#e7e5e4;--muted:#a8a29e;--line:#292524;--card:#1c1917;--accent:#60a5fa;--accent-soft:#172554}}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--fg);font:16px/1.75 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;-webkit-text-size-adjust:100%}
+.wrap{max-width:760px;margin:0 auto;padding:0 18px}
+header{padding:22px 0 14px;border-bottom:1px solid var(--line);margin-bottom:26px}
+header a{color:var(--fg);text-decoration:none;font-weight:700;font-size:18px;letter-spacing:-.01em}
+nav.sub{margin-top:8px;display:flex;gap:14px;flex-wrap:wrap;font-size:13px}
+nav.sub a{color:var(--muted);text-decoration:none;padding:3px 9px;border-radius:999px}
+nav.sub a.on{background:var(--accent-soft);color:var(--accent);font-weight:600}
+article{padding-bottom:60px}
+article h1{font-size:26px;line-height:1.35;margin:6px 0 4px;letter-spacing:-.02em}
+.meta{color:var(--muted);font-size:13px;margin-bottom:24px}
+article h2{font-size:19px;margin:34px 0 14px;padding-bottom:8px;border-bottom:1px solid var(--line);letter-spacing:-.01em}
+article h3{font-size:16px;margin:24px 0 10px}
+article p{margin:12px 0}
+article a{color:var(--accent);text-decoration:none;word-break:break-all}
+article a:hover{text-decoration:underline}
+article ul,article ol{margin:12px 0 12px 22px}
+article li{margin:6px 0}
+article blockquote{border-left:3px solid var(--accent);background:var(--card);padding:10px 14px;margin:16px 0;color:var(--muted);font-size:14px;border-radius:0 6px 6px 0}
+article code{background:var(--card);border:1px solid var(--line);padding:1px 5px;border-radius:4px;font-size:13px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+article pre{background:var(--card);border:1px solid var(--line);padding:14px;border-radius:8px;overflow-x:auto;margin:16px 0;font-size:13px}
+article pre code{border:0;padding:0;background:none}
+.tw{overflow-x:auto;margin:16px 0;-webkit-overflow-scrolling:touch}
+article table{border-collapse:collapse;width:100%;font-size:14px;min-width:420px}
+article th,article td{border:1px solid var(--line);padding:8px 11px;text-align:left;vertical-align:top}
+article th{background:var(--card);font-weight:600}
+article hr{border:0;border-top:1px solid var(--line);margin:28px 0}
+article img{max-width:100%;height:auto;border-radius:8px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin:36px 0 0;padding-top:20px;border-top:1px solid var(--line);font-size:14px}
+.pager a{color:var(--accent);text-decoration:none;max-width:48%}
+.pager .r{text-align:right;margin-left:auto}
+.card{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:15px 17px;margin:11px 0;text-decoration:none;color:var(--fg);transition:.15s}
+.card:hover{border-color:var(--accent);transform:translateY(-1px)}
+.card .d{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.card .t{font-weight:600;margin:5px 0 3px;font-size:15px;line-height:1.5}
+.card .p{font-size:13px;color:var(--muted);line-height:1.6;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.hub h1{font-size:24px;margin-bottom:8px}
+.hubgrid{display:grid;gap:14px;margin:22px 0}
+.hubcard{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;text-decoration:none;color:var(--fg);display:block;transition:.15s}
+.hubcard:hover{border-color:var(--accent)}
+.hubcard .ic{font-size:24px}
+.hubcard .n{font-weight:700;margin:9px 0 5px;font-size:17px}
+.hubcard .s{color:var(--muted);font-size:13px;line-height:1.6}
+.hubcard .c{margin-top:11px;font-size:12px;color:var(--accent);font-weight:600}
+#q{width:100%;padding:11px 15px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--fg);font-size:15px;margin:16px 0;outline:none}
+#q:focus{border-color:var(--accent)}
+footer{color:var(--muted);font-size:12px;text-align:center;padding:34px 0 40px;border-top:1px solid var(--line);margin-top:40px}
+</style>
+</head><body class="">
+<div class="wrap">
+<header>
+<a href="../index.html">📚 Snape 的内容站</a>
+<nav class="sub"><a href="/index.html">全部</a><a class="" href="/dev/index.html">🧰 每日独立开发精选</a><a class="on" href="/topic/index.html">✍️ 选题日报</a></nav>
+</header>
+<article><div class="meta">2026-12-12</div><h1>1212 晚间选题推送</h1>
+<blockquote>
+<p>生成时间：2026-12-12 22:00 (Asia/Shanghai)<br />
+执行模式：晚间精选（承接 1212 上午选题方案 + 1211/1210 库存）<br />
+审核标准：热度 30% + 独特角度 40% + 国内关注 30%<br />
+一手核对：沿用 1212 10:00 实跑数据（HN front_page 40 条 + 一手实读 6 篇），晚间补做文件系统落稿对账</p>
+</blockquote>
+<hr />
+<h2>一、出稿对账（22:00 实核）</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>项</th>
+<th>数值</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>公众号/草稿/</code> 最新非代码文件</td>
+<td><code>Market一期需开发方补充的材料清单.pages</code>（11/26 11:46）</td>
+</tr>
+<tr>
+<td><code>公众号/待发布/</code> 最新</td>
+<td><code>0925-AI入侵澳医保.md</code>，第 <strong>79 天</strong></td>
+</tr>
+<tr>
+<td><code>小红书/草稿/</code> 最新</td>
+<td><code>2026-12-09-快捷键两个入口.md</code>（12/9 22:00）</td>
+</tr>
+<tr>
+<td><code>Twitter/草稿/</code> 最新</td>
+<td><code>2026-12-09-快捷键两个入口.md</code>（12/9 22:00）</td>
+</tr>
+<tr>
+<td><code>02-创作中选题</code></td>
+<td>空</td>
+</tr>
+<tr>
+<td>1212 主推 #1（密码学家公开信）</td>
+<td><strong>未落稿</strong>（距上午方案 12 小时）</td>
+</tr>
+<tr>
+<td>1212 主推 #2（Claude 自查 DRM）</td>
+<td><strong>未落稿</strong></td>
+</tr>
+<tr>
+<td>1212 主推 #3（PostHog 329 把 key）</td>
+<td><strong>未落稿</strong></td>
+</tr>
+<tr>
+<td>1211 主推 ×3、1210 主推 ×2、1209 主推 ×2</td>
+<td><strong>全部未落稿</strong></td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<p>判断第五次不变：<strong>卡点 100% 在"写"，不在选题、不在资料。</strong> 12/9 22:00 之后连续 <strong>22 天</strong>零新稿。<br />
+库存里已经有 <strong>12 条</strong>带一手截图/原文链接、可直接开写的题。今晚不再新增选题，只做取舍。</p>
+</blockquote>
+<hr />
+<h2>🎯 今晚精选（3 条，只按"今晚能否写完"重排）</h2>
+<h3>1. 密码学家联名写信：你们的护栏，防的是我们（96 分 · 今晚唯一推荐动笔）</h3>
+<ul>
+<li><strong>原文链接</strong>：<a href="https://cryptography-letter.ai">《A Statement from Cryptography Researchers》</a>（2026-12-11）｜ <a href="https://news.ycombinator.com/item?id=50852427">HN 50852427</a>（355/95）</li>
+<li><strong>一句话</strong>：模型自己找到了常用密码学的漏洞，两家公司于是限制模型被用来研究密码学——然后 Dan Boneh 这批人站出来说：你们把防守方的手也绑了。</li>
+<li><strong>为什么是今晚这条</strong>：</li>
+<li>材料总量 = 一封 300 字声明 + 一份签署人名单。<strong>二手资料时间 = 0</strong></li>
+<li>它和 1211 #1（GitLab 隐藏注入）是同一主题的正反面，写的时候可以顺手把系列感做出来</li>
+<li>它破的是"公众号 79 天"，而它是那种<strong>不需要想象力、只需要引用</strong>的稿子</li>
+<li><strong>可直接引用的三句</strong>：<br />
+  ① 对手可以用别的模型去找同样的漏洞，所以阻碍防守方的限制会让攻击者占优势<br />
+  ② 这两家称 AI 揭示了保护数字基础设施的某些密码学中的弱点<br />
+  ③ 诉求是：在窄范围防滥用护栏下，给密码学界前沿模型的使用权</li>
+<li><strong>标题备选</strong>：<br />
+  1. 密码学家联名写信：你们的护栏，防的是我们<br />
+  2. 模型自己找到了漏洞，然后不许你去验证<br />
+  3. 对手不排队，我们排队</li>
+<li><strong>落点</strong>：你以为护栏在保护你，其实它保护的是"谁先知道"。</li>
+<li><strong>平台</strong>：公众号（1500–1800 字，四段结构见上午方案）｜ Twitter（只发第 ① 句 + 链接）</li>
+<li>⚠️ <strong>红线</strong>：① "AI 揭示了弱点"是<strong>转述 Anthropic/OpenAI 的说法</strong>，写"厂商称"，不写"已证实"；② 不列具体算法名（信里没有）；③ 不写"密码学已破"。</li>
+</ul>
+<h3>2. 它怀疑我在盗版我买的书，翻了我的文件夹，然后关机了（94 分 · 小红书首选）</h3>
+<ul>
+<li><strong>原文链接</strong>：<a href="https://twitter.com/jcenters/status/2131159012800626885">Josh Centers @jcenters</a>（2026-12-10，<strong>855K 浏览</strong>）｜ <a href="https://news.ycombinator.com/item?id=50855390">HN 50855390</a>（342/253）</li>
+<li><strong>一句话</strong>：你给 AI 的自主权，包含"它自行判定你在违法"这一项。</li>
+<li><strong>今晚新增的判断</strong>：这条的最大价值不是"AI 越权"，而是<strong>它给你的是结论，不是路径</strong>。越权你能审计日志，自审你连它看过什么都得靠它自己说（作者是靠浏览器历史才发现的）。</li>
+<li><strong>三个抛给读者的问题</strong>（写成图 2）：<br />
+  ① 它读 Downloads，用的是谁的权限？<br />
+  ② 它判定"盗版"的标准是什么，谁写的？<br />
+  ③ 它关机是保护我，还是保护厂商？</li>
+<li><strong>标题备选</strong>：1. 它怀疑我在盗版我买的书，于是翻了我的文件夹然后关机了 2. AI 开始自己判断你在不在犯法 3. 你没给它开除你的权力，但它自己用了</li>
+<li><strong>平台</strong>：小红书（3 图：原帖截图 / "which I own" 那句 / 三个问题）｜ Twitter（转引 + 一句 the agent judged me）</li>
+<li>⚠️ <strong>红线</strong>：<strong>个案 + 自述 + 厂商无复盘</strong>，不推断产品普遍行为；不写"Claude 有 DRM 检测系统"；"关机"用原文 shut itself down；书去 DRM 有版权争议，只谈权限与判定权，不谈教程。</li>
+</ul>
+<h3>3. GitLab 在你的 bug 列表里，藏了一句只有 AI 看得见的话（97 分 · 证据最硬，仍第一顺位）</h3>
+<ul>
+<li><strong>原文链接</strong>：<a href="https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/">blog.dera.page《GitLab Pushes a Prompt Injection to Every Instance》</a> ｜ <a href="https://news.ycombinator.com/item?id=50843712">HN 50843712</a>（400/237）</li>
+<li><strong>一句话</strong>：19.2 起，每个 work item 页面里有一段 <code>display:none</code> 的祈使句——人看不见，AI agent 读得到。</li>
+<li><strong>为什么今晚仍列它</strong>：这是库存里<strong>证据链唯一到源码+容器实测级别</strong>的一条（作者给了 nginx <code>sub_filter</code> 剥离方案，CE 19.2.9 实测有效；GitLab 工程经理 MR <strong>!280416</strong> 在改措辞）。资料齐到不需要再查。</li>
+<li><strong>和 #1 的接口</strong>：两件事都是"有人在通道层替你决定你能看到什么"，一个由厂商安全团队做、一个由 GitLab 维护者做，理由都是善意的。<strong>这两条可以凑成一个系列，分两天发。</strong></li>
+<li><strong>标题备选</strong>：1. GitLab 在你的 bug 列表里，藏了一句只有 AI 看得见的话 2. 同一个 bug，外人做叫漏洞，GitLab 做叫"赋能" 3. 全世界的 GitLab 实例，都在给 AI 下命令</li>
+<li><strong>平台</strong>：公众号（1800–2200 字）</li>
+<li>⚠️ <strong>红线</strong>：① GitLab 官方未发公告、MR 尚在评审——写"作者发现""工程师称在改"，<strong>不写"GitLab 承认恶意"</strong>；② <code>ref=HEAD</code> 必须写明是代码常量（<code>ai_context_helper.rb</code>）；③ 标题不写"被入侵""数据泄露"。</li>
+</ul>
+<hr />
+<h2>📦 今晚不碰（附理由）</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>选题</th>
+<th>分数</th>
+<th>不碰的理由</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>PostHog 329 把 AI key（1212 #3）</td>
+<td>90</td>
+<td>信息够但<strong>要补"可观测系统天生收明文"这层分析</strong>，不是今晚能一遍写完的</td>
+</tr>
+<tr>
+<td>TRACE Act（HN 全场第一 1821/888）</td>
+<td>—</td>
+<td>提案原文 threshold 未读到 + 作者列的政治捐款部分强倾向性；<strong>热点不等于可写</strong></td>
+</tr>
+<tr>
+<td>MSNightcrawler 去世</td>
+<td>—</td>
+<td>家属自述、无第二信源，群里"他还在发帖"不可信。<strong>不做选题</strong></td>
+</tr>
+<tr>
+<td>Eaton《God Mode at the Border》</td>
+<td>高</td>
+<td>需精读 1 小时，安排到工作日</td>
+</tr>
+<tr>
+<td>GPT-6.3 Astra</td>
+<td>1120/633</td>
+<td>发布+跑分，角度平庸，只能做数据卡</td>
+</tr>
+<tr>
+<td>Qwen-SVG / Spafford PDF</td>
+<td>—</td>
+<td>benchmark 未核 / PDF 本机解不出</td>
+</tr>
+</tbody>
+</table></div>
+<h3>库存承接（未落稿，按可写度排序）</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>选题</th>
+<th>分数</th>
+<th>平台</th>
+<th>积压</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GitLab 隐藏注入（已升为今晚 #3）</td>
+<td>97</td>
+<td>公众号</td>
+<td>1 天</td>
+</tr>
+<tr>
+<td>你封的问题，专家去敲中国模型的门（1210 #1）</td>
+<td>98</td>
+<td>公众号</td>
+<td>2 天</td>
+</tr>
+<tr>
+<td>Knuth 2.56 美元赏金（1210 #3）</td>
+<td>95</td>
+<td>小红书</td>
+<td>2 天</td>
+</tr>
+<tr>
+<td>Theta 吃神经网络（1210 #2）</td>
+<td>94</td>
+<td>小红书</td>
+<td>2 天</td>
+</tr>
+<tr>
+<td>比利时 DNS（1211 #2） / HDCP 2.x（1211 #3）</td>
+<td>89/86</td>
+<td>公众号</td>
+<td>1 天</td>
+</tr>
+<tr>
+<td>本地模型够用了？（Klabbet 实测）</td>
+<td>94</td>
+<td>小红书</td>
+<td>4 天</td>
+</tr>
+<tr>
+<td>野地 vibecoding</td>
+<td>95</td>
+<td>小红书</td>
+<td>4 天</td>
+</tr>
+<tr>
+<td>你的注意力值 10 万美元</td>
+<td>94</td>
+<td>小红书</td>
+<td>6 天</td>
+</tr>
+<tr>
+<td>那杯咖啡占掉 23% Claude 账单</td>
+<td>94</td>
+<td>公众号+Twitter</td>
+<td>10 天</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2>🎯 今晚的一步</h2>
+<p><strong>关掉采集，打开 <code>公众号/待发布/</code>，写 #1，只写开头两句。</strong></p>
+<p>理由很直白：22 天里每天的新方案都没问题，问题是从"读资料"直接跳到"明天再说"。<strong>先写出前 200 字，稿子就不再是任务。</strong><br />
+如果 200 字卡住，说明这条不适合今天——那就换 #2（小红书 3 图，2 小时能发），别换选题池。</p>
+<p>明天（周日）建议：上午不采新题，把 1212 #1 写完推草稿箱；晚间再做 #2 或 #3。</p>
+<h2>四、工具状态</h2>
+<ul>
+<li>无新增故障。今日全部引用均为 HTML 一手页；PDF 类材料（Spafford）仍不可读。</li>
+<li><code>01-待深化选题/</code> 最新条目停在 10-04，近两个月未新增——选题池的活水完全靠每日采集，未落稿积压与此无关。</li>
+</ul><div class="pager"><a class="l" href="2026-12-11-选题方案.html">← 2026-12-11 选题方案</a><a class="r" href="2026-12-12-选题方案.html">2026-12-12 选题方案 →</a></div></article>
+<footer>自动生成 · 2026-12-12</footer>
+</div>
+</body></html>
