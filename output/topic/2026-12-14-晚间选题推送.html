@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>1214 晚间选题推送</title>
+<meta name="color-scheme" content="light dark">
+<style>
+:root{--bg:#fafaf9;--fg:#1c1917;--muted:#78716c;--line:#e7e5e4;--card:#fff;--accent:#2563eb;--accent-soft:#eff6ff}
+@media(prefers-color-scheme:dark){:root{--bg:#0c0a09;--fg:#e7e5e4;--muted:#a8a29e;--line:#292524;--card:#1c1917;--accent:#60a5fa;--accent-soft:#172554}}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--fg);font:16px/1.75 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;-webkit-text-size-adjust:100%}
+.wrap{max-width:760px;margin:0 auto;padding:0 18px}
+header{padding:22px 0 14px;border-bottom:1px solid var(--line);margin-bottom:26px}
+header a{color:var(--fg);text-decoration:none;font-weight:700;font-size:18px;letter-spacing:-.01em}
+nav.sub{margin-top:8px;display:flex;gap:14px;flex-wrap:wrap;font-size:13px}
+nav.sub a{color:var(--muted);text-decoration:none;padding:3px 9px;border-radius:999px}
+nav.sub a.on{background:var(--accent-soft);color:var(--accent);font-weight:600}
+article{padding-bottom:60px}
+article h1{font-size:26px;line-height:1.35;margin:6px 0 4px;letter-spacing:-.02em}
+.meta{color:var(--muted);font-size:13px;margin-bottom:24px}
+article h2{font-size:19px;margin:34px 0 14px;padding-bottom:8px;border-bottom:1px solid var(--line);letter-spacing:-.01em}
+article h3{font-size:16px;margin:24px 0 10px}
+article p{margin:12px 0}
+article a{color:var(--accent);text-decoration:none;word-break:break-all}
+article a:hover{text-decoration:underline}
+article ul,article ol{margin:12px 0 12px 22px}
+article li{margin:6px 0}
+article blockquote{border-left:3px solid var(--accent);background:var(--card);padding:10px 14px;margin:16px 0;color:var(--muted);font-size:14px;border-radius:0 6px 6px 0}
+article code{background:var(--card);border:1px solid var(--line);padding:1px 5px;border-radius:4px;font-size:13px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+article pre{background:var(--card);border:1px solid var(--line);padding:14px;border-radius:8px;overflow-x:auto;margin:16px 0;font-size:13px}
+article pre code{border:0;padding:0;background:none}
+.tw{overflow-x:auto;margin:16px 0;-webkit-overflow-scrolling:touch}
+article table{border-collapse:collapse;width:100%;font-size:14px;min-width:420px}
+article th,article td{border:1px solid var(--line);padding:8px 11px;text-align:left;vertical-align:top}
+article th{background:var(--card);font-weight:600}
+article hr{border:0;border-top:1px solid var(--line);margin:28px 0}
+article img{max-width:100%;height:auto;border-radius:8px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin:36px 0 0;padding-top:20px;border-top:1px solid var(--line);font-size:14px}
+.pager a{color:var(--accent);text-decoration:none;max-width:48%}
+.pager .r{text-align:right;margin-left:auto}
+.card{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:15px 17px;margin:11px 0;text-decoration:none;color:var(--fg);transition:.15s}
+.card:hover{border-color:var(--accent);transform:translateY(-1px)}
+.card .d{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.card .t{font-weight:600;margin:5px 0 3px;font-size:15px;line-height:1.5}
+.card .p{font-size:13px;color:var(--muted);line-height:1.6;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.hub h1{font-size:24px;margin-bottom:8px}
+.hubgrid{display:grid;gap:14px;margin:22px 0}
+.hubcard{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;text-decoration:none;color:var(--fg);display:block;transition:.15s}
+.hubcard:hover{border-color:var(--accent)}
+.hubcard .ic{font-size:24px}
+.hubcard .n{font-weight:700;margin:9px 0 5px;font-size:17px}
+.hubcard .s{color:var(--muted);font-size:13px;line-height:1.6}
+.hubcard .c{margin-top:11px;font-size:12px;color:var(--accent);font-weight:600}
+#q{width:100%;padding:11px 15px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--fg);font-size:15px;margin:16px 0;outline:none}
+#q:focus{border-color:var(--accent)}
+footer{color:var(--muted);font-size:12px;text-align:center;padding:34px 0 40px;border-top:1px solid var(--line);margin-top:40px}
+</style>
+</head><body class="">
+<div class="wrap">
+<header>
+<a href="../index.html">📚 Snape 的内容站</a>
+<nav class="sub"><a href="/index.html">全部</a><a class="" href="/dev/index.html">🧰 每日独立开发精选</a><a class="on" href="/topic/index.html">✍️ 选题日报</a></nav>
+</header>
+<article><div class="meta">2026-12-14</div><h1>1214 晚间选题推送</h1>
+<blockquote>
+<p>生成时间：2026-12-14 22:00 (Asia/Shanghai)<br />
+执行模式：晚间精选（承接 1214 上午方案，不新增采集）<br />
+审核标准：热度 30% + 独特角度 40% + 国内关注 30%</p>
+</blockquote>
+<hr />
+<h2>一、出稿对账（22:00 实核）</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>项</th>
+<th>数值</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>公众号/待发布/</code> 最新</td>
+<td><code>0925-AI入侵澳医保.md</code>，第 <strong>80 天</strong></td>
+</tr>
+<tr>
+<td><code>小红书/草稿/</code> 最新</td>
+<td><code>2026-12-09-快捷键两个入口.md</code></td>
+</tr>
+<tr>
+<td><code>Twitter/草稿/</code> 最新</td>
+<td><code>2026-12-09-快捷键两个入口.md</code></td>
+</tr>
+<tr>
+<td><code>02-创作中选题</code></td>
+<td>空</td>
+</tr>
+<tr>
+<td><code>01-待深化选题</code></td>
+<td>49 条（冻结中）</td>
+</tr>
+<tr>
+<td>今日（12/14）内容目录改动</td>
+<td><strong>0 个文件</strong></td>
+</tr>
+<tr>
+<td>1214 上午主推 ×3</td>
+<td>全部未落稿</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<p><strong>第 24 天零落稿。</strong> 今晚不再新增选题、不再评分、不再重排。<br />
+上午的三条结论已经够用了——现在缺的不是判断，是一次打开编辑器的动作。</p>
+</blockquote>
+<hr />
+<h2>二、今晚只保留一条（其余全部撤下）</h2>
+<h3>定稿：OpenAI 说它证了黎曼猜想，负责「相信」的是一个 MIT 教授（93 分）</h3>
+<ul>
+<li><strong>原文</strong>：<a href="https://math.mit.edu/~drew/erh/">ERH 校验页</a>｜<a href="https://github.com/openai/math/blob/main/history.md#december-12-2026">history.md</a>｜<a href="https://news.ycombinator.com/item?id=50867875">HN 50867875</a>（485/467）</li>
+<li><strong>一句话</strong>：2,008 个 Lean 模块、192 核跑出 <code>all pass</code>；而检查方自己写着——命题陈述对不对，<strong>不由这些检查解决</strong>。</li>
+<li><strong>今晚唯一落点</strong>：门槛已经从「看懂证明」变成「看懂它检查了什么」。</li>
+<li><strong>平台</strong>：小红书，两张图（5 条 sorry 警告 / all pass）+ 一个卡点，<strong>30 分钟</strong>。</li>
+<li><strong>红线</strong>：不说「RH 被解决」，不说「数学界已承认」；abc 的 Lean 只覆盖部分结论。</li>
+</ul>
+<p><strong>为什么今晚只留这一条</strong>：材料全在手里，不用查新资料；视觉对比现成；是三条里唯一能在睡前完成并「发出去」的。</p>
+<p>⚠️ 另外两条（STOP CSAM 96 分 / 阿尔茨海默 88 分）<strong>不是废掉，是冻结</strong>——在 #1 落稿之前，禁止再给它们改标题、改结构、重新排序。选题过剩时，再做方案就是拖延的另一种写法。</p>
+<hr />
+<h2>三、今晚的一句建议</h2>
+<p>写吧。<strong>写成 600 字也算。</strong> 24 天的真正敌人不是选题质量，是「还有明天」。</p>
+<p>如果连 30 分钟都没有——那就在明天早上 10 点前，把上午推送里 #2 的标题备选里挑一个，贴进草稿文件，存盘。破零从存盘开始。</p><div class="pager"><a class="l" href="2026-12-14-上午选题推送.html">← 2026-12-14 上午选题推送</a><a class="r" href="2026-20-26-10-09-ClaudeHaiku5.5降价90%与低价层军备.html">2026-20-26 10-09-ClaudeHaiku5.5降价90%与低价层军备 →</a></div></article>
+<footer>自动生成 · 2026-12-14</footer>
+</div>
+</body></html>
