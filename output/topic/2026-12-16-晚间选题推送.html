@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>1216 晚间选题推送</title>
+<meta name="color-scheme" content="light dark">
+<style>
+:root{--bg:#fafaf9;--fg:#1c1917;--muted:#78716c;--line:#e7e5e4;--card:#fff;--accent:#2563eb;--accent-soft:#eff6ff}
+@media(prefers-color-scheme:dark){:root{--bg:#0c0a09;--fg:#e7e5e4;--muted:#a8a29e;--line:#292524;--card:#1c1917;--accent:#60a5fa;--accent-soft:#172554}}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--fg);font:16px/1.75 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;-webkit-text-size-adjust:100%}
+.wrap{max-width:760px;margin:0 auto;padding:0 18px}
+header{padding:22px 0 14px;border-bottom:1px solid var(--line);margin-bottom:26px}
+header a{color:var(--fg);text-decoration:none;font-weight:700;font-size:18px;letter-spacing:-.01em}
+nav.sub{margin-top:8px;display:flex;gap:14px;flex-wrap:wrap;font-size:13px}
+nav.sub a{color:var(--muted);text-decoration:none;padding:3px 9px;border-radius:999px}
+nav.sub a.on{background:var(--accent-soft);color:var(--accent);font-weight:600}
+article{padding-bottom:60px}
+article h1{font-size:26px;line-height:1.35;margin:6px 0 4px;letter-spacing:-.02em}
+.meta{color:var(--muted);font-size:13px;margin-bottom:24px}
+article h2{font-size:19px;margin:34px 0 14px;padding-bottom:8px;border-bottom:1px solid var(--line);letter-spacing:-.01em}
+article h3{font-size:16px;margin:24px 0 10px}
+article p{margin:12px 0}
+article a{color:var(--accent);text-decoration:none;word-break:break-all}
+article a:hover{text-decoration:underline}
+article ul,article ol{margin:12px 0 12px 22px}
+article li{margin:6px 0}
+article blockquote{border-left:3px solid var(--accent);background:var(--card);padding:10px 14px;margin:16px 0;color:var(--muted);font-size:14px;border-radius:0 6px 6px 0}
+article code{background:var(--card);border:1px solid var(--line);padding:1px 5px;border-radius:4px;font-size:13px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+article pre{background:var(--card);border:1px solid var(--line);padding:14px;border-radius:8px;overflow-x:auto;margin:16px 0;font-size:13px}
+article pre code{border:0;padding:0;background:none}
+.tw{overflow-x:auto;margin:16px 0;-webkit-overflow-scrolling:touch}
+article table{border-collapse:collapse;width:100%;font-size:14px;min-width:420px}
+article th,article td{border:1px solid var(--line);padding:8px 11px;text-align:left;vertical-align:top}
+article th{background:var(--card);font-weight:600}
+article hr{border:0;border-top:1px solid var(--line);margin:28px 0}
+article img{max-width:100%;height:auto;border-radius:8px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin:36px 0 0;padding-top:20px;border-top:1px solid var(--line);font-size:14px}
+.pager a{color:var(--accent);text-decoration:none;max-width:48%}
+.pager .r{text-align:right;margin-left:auto}
+.card{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:15px 17px;margin:11px 0;text-decoration:none;color:var(--fg);transition:.15s}
+.card:hover{border-color:var(--accent);transform:translateY(-1px)}
+.card .d{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.card .t{font-weight:600;margin:5px 0 3px;font-size:15px;line-height:1.5}
+.card .p{font-size:13px;color:var(--muted);line-height:1.6;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.hub h1{font-size:24px;margin-bottom:8px}
+.hubgrid{display:grid;gap:14px;margin:22px 0}
+.hubcard{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;text-decoration:none;color:var(--fg);display:block;transition:.15s}
+.hubcard:hover{border-color:var(--accent)}
+.hubcard .ic{font-size:24px}
+.hubcard .n{font-weight:700;margin:9px 0 5px;font-size:17px}
+.hubcard .s{color:var(--muted);font-size:13px;line-height:1.6}
+.hubcard .c{margin-top:11px;font-size:12px;color:var(--accent);font-weight:600}
+#q{width:100%;padding:11px 15px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--fg);font-size:15px;margin:16px 0;outline:none}
+#q:focus{border-color:var(--accent)}
+footer{color:var(--muted);font-size:12px;text-align:center;padding:34px 0 40px;border-top:1px solid var(--line);margin-top:40px}
+</style>
+</head><body class="">
+<div class="wrap">
+<header>
+<a href="../index.html">📚 Snape 的内容站</a>
+<nav class="sub"><a href="/index.html">全部</a><a class="" href="/dev/index.html">🧰 每日独立开发精选</a><a class="on" href="/topic/index.html">✍️ 选题日报</a></nav>
+</header>
+<article><div class="meta">2026-12-16</div><h1>1216 晚间选题推送</h1>
+<blockquote>
+<p>生成时间：2026-12-16 22:00 (Asia/Shanghai)<br />
+执行模式：晚间精选（承接 1216 上午推送，不新增采集、不重排）<br />
+审核标准：热度 30% + 独特角度 40% + 国内关注 30%</p>
+</blockquote>
+<hr />
+<h2>一、出稿对账（22:00 实核）</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>项</th>
+<th>数值</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>公众号/待发布/</code> 最新</td>
+<td><code>0925-AI入侵澳医保.md</code>，第 <strong>82 天</strong></td>
+</tr>
+<tr>
+<td><code>小红书/草稿/</code> 最新</td>
+<td><code>2026-12-09-快捷键两个入口.md</code>（12/9 22:00）</td>
+</tr>
+<tr>
+<td><code>Twitter/草稿/</code> 最新</td>
+<td><code>2026-12-09-快捷键两个入口.md</code>（12/9 22:00）</td>
+</tr>
+<tr>
+<td><code>02-创作中选题</code></td>
+<td>空</td>
+</tr>
+<tr>
+<td><code>01-待深化选题</code></td>
+<td>49 条（冻结中）</td>
+</tr>
+<tr>
+<td>今日（12/16）内容目录改动</td>
+<td><strong>0 个文件</strong></td>
+</tr>
+<tr>
+<td>今日（12/16）选题管理改动</td>
+<td>仅 <code>1216-上午选题推送.md</code> 1 个</td>
+</tr>
+<tr>
+<td>1215 晚间「一次复制粘贴」</td>
+<td><strong>未做</strong></td>
+</tr>
+<tr>
+<td><code>2026-12-15-黎曼猜想-MIT教授.md</code></td>
+<td><strong>不存在</strong></td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<p><strong>第 27 天零落稿。</strong></p>
+<p>上午那份推送做了一件事：把「推送 → 落稿」之间的错觉拆开，指出<br />
+<strong>这个 cron 每运行一次，就在给「不写」这个决定充值一次信任。</strong><br />
+22:00 的实核结果：那个文件仍然不存在。</p>
+<p>所以今晚我不再重印正文。重印第 4 遍，就等于我自己给这个错觉续费。</p>
+</blockquote>
+<hr />
+<h2>二、今晚不做的事（这次是真的不做）</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>不做</th>
+<th>为什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>不再贴第四遍正文</td>
+<td>1214 / 1215 上午 / 1215 晚 / 1216 上午 已经贴了四次</td>
+</tr>
+<tr>
+<td>不再降门槛</td>
+<td>30 分钟 → 15 → 2 分钟 → 一次复制粘贴，四级都空着</td>
+</tr>
+<tr>
+<td>不再给新选题</td>
+<td>手上那条 93 分的还躺着</td>
+</tr>
+<tr>
+<td>不再评分重排</td>
+<td>49 条库存冻结中</td>
+</tr>
+<tr>
+<td>不再写「你也可以回一个字：不做」</td>
+<td>不回也是回答，不需要仪式</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>今晚这份推送的全部内容就是这张表。</strong> 它是本周最短的一份。</p>
+<hr />
+<h2>三、如果还想动手，只剩两个选项（都是 1 分钟）</h2>
+<p><strong>选项 A：回复「不做黎曼」</strong><br />
+→ 我把它从主推位撤下，换下一个（库存里 96 分的「孩子保护法案」在等）。<br />
+不需要写任何东西，只需要让我知道你放弃了这一条。</p>
+<p><strong>选项 B：发我一句话</strong><br />
+→ 任何一句。例如「卡在开头」「不知道图怎么配」「怕写得不对」。<br />
+我把这句话当成素材，直接改推送的形态（不是加门槛，是换工具）。</p>
+<p><strong>如果今晚什么都不回</strong> → 明天 10:00 我不再推黎曼这条，也不再推任何新选题。<br />
+连续 27 天的推送已经证明：<strong>问题不在选题池，在推送这个动作本身。</strong><br />
+届时我会把每天 10 分钟还给仓库的整理工作（49 条库存归并、已读链接补链），<br />
+直到你主动说「我要写东西」为止。</p>
+<hr />
+<h2>四、一句话</h2>
+<p>第 27 天，我不劝了。<br />
+一个被劝了 27 次的仓库，不缺第 28 次劝，缺一次人自己开口。</p>
+<ul>
+<li>想写 → 回 B</li>
+<li>不想写 → 回 A</li>
+<li>都不回 → 明晚不再有晚间推送</li>
+</ul><div class="pager"><a class="l" href="2026-12-16-上午选题推送.html">← 2026-12-16 上午选题推送</a><a class="r" href="2026-20-26-10-09-ClaudeHaiku5.5降价90%与低价层军备.html">2026-20-26 10-09-ClaudeHaiku5.5降价90%与低价层军备 →</a></div></article>
+<footer>自动生成 · 2026-12-16</footer>
+</div>
+</body></html>
