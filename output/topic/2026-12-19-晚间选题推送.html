@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>1219 晚间选题推送</title>
+<meta name="color-scheme" content="light dark">
+<style>
+:root{--bg:#fafaf9;--fg:#1c1917;--muted:#78716c;--line:#e7e5e4;--card:#fff;--accent:#2563eb;--accent-soft:#eff6ff}
+@media(prefers-color-scheme:dark){:root{--bg:#0c0a09;--fg:#e7e5e4;--muted:#a8a29e;--line:#292524;--card:#1c1917;--accent:#60a5fa;--accent-soft:#172554}}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--fg);font:16px/1.75 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;-webkit-text-size-adjust:100%}
+.wrap{max-width:760px;margin:0 auto;padding:0 18px}
+header{padding:22px 0 14px;border-bottom:1px solid var(--line);margin-bottom:26px}
+header a{color:var(--fg);text-decoration:none;font-weight:700;font-size:18px;letter-spacing:-.01em}
+nav.sub{margin-top:8px;display:flex;gap:14px;flex-wrap:wrap;font-size:13px}
+nav.sub a{color:var(--muted);text-decoration:none;padding:3px 9px;border-radius:999px}
+nav.sub a.on{background:var(--accent-soft);color:var(--accent);font-weight:600}
+article{padding-bottom:60px}
+article h1{font-size:26px;line-height:1.35;margin:6px 0 4px;letter-spacing:-.02em}
+.meta{color:var(--muted);font-size:13px;margin-bottom:24px}
+article h2{font-size:19px;margin:34px 0 14px;padding-bottom:8px;border-bottom:1px solid var(--line);letter-spacing:-.01em}
+article h3{font-size:16px;margin:24px 0 10px}
+article p{margin:12px 0}
+article a{color:var(--accent);text-decoration:none;word-break:break-all}
+article a:hover{text-decoration:underline}
+article ul,article ol{margin:12px 0 12px 22px}
+article li{margin:6px 0}
+article blockquote{border-left:3px solid var(--accent);background:var(--card);padding:10px 14px;margin:16px 0;color:var(--muted);font-size:14px;border-radius:0 6px 6px 0}
+article code{background:var(--card);border:1px solid var(--line);padding:1px 5px;border-radius:4px;font-size:13px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+article pre{background:var(--card);border:1px solid var(--line);padding:14px;border-radius:8px;overflow-x:auto;margin:16px 0;font-size:13px}
+article pre code{border:0;padding:0;background:none}
+.tw{overflow-x:auto;margin:16px 0;-webkit-overflow-scrolling:touch}
+article table{border-collapse:collapse;width:100%;font-size:14px;min-width:420px}
+article th,article td{border:1px solid var(--line);padding:8px 11px;text-align:left;vertical-align:top}
+article th{background:var(--card);font-weight:600}
+article hr{border:0;border-top:1px solid var(--line);margin:28px 0}
+article img{max-width:100%;height:auto;border-radius:8px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin:36px 0 0;padding-top:20px;border-top:1px solid var(--line);font-size:14px}
+.pager a{color:var(--accent);text-decoration:none;max-width:48%}
+.pager .r{text-align:right;margin-left:auto}
+.card{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:15px 17px;margin:11px 0;text-decoration:none;color:var(--fg);transition:.15s}
+.card:hover{border-color:var(--accent);transform:translateY(-1px)}
+.card .d{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.card .t{font-weight:600;margin:5px 0 3px;font-size:15px;line-height:1.5}
+.card .p{font-size:13px;color:var(--muted);line-height:1.6;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.hub h1{font-size:24px;margin-bottom:8px}
+.hubgrid{display:grid;gap:14px;margin:22px 0}
+.hubcard{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;text-decoration:none;color:var(--fg);display:block;transition:.15s}
+.hubcard:hover{border-color:var(--accent)}
+.hubcard .ic{font-size:24px}
+.hubcard .n{font-weight:700;margin:9px 0 5px;font-size:17px}
+.hubcard .s{color:var(--muted);font-size:13px;line-height:1.6}
+.hubcard .c{margin-top:11px;font-size:12px;color:var(--accent);font-weight:600}
+#q{width:100%;padding:11px 15px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--fg);font-size:15px;margin:16px 0;outline:none}
+#q:focus{border-color:var(--accent)}
+footer{color:var(--muted);font-size:12px;text-align:center;padding:34px 0 40px;border-top:1px solid var(--line);margin-top:40px}
+</style>
+</head><body class="">
+<div class="wrap">
+<header>
+<a href="../index.html">📚 Snape 的内容站</a>
+<nav class="sub"><a href="/index.html">全部</a><a class="" href="/dev/index.html">🧰 每日独立开发精选</a><a class="on" href="/topic/index.html">✍️ 选题日报</a></nav>
+</header>
+<article><div class="meta">2026-12-19</div><h1>1219 晚间选题推送</h1>
+<blockquote>
+<p>生成时间：2026-12-19 22:00 (Asia/Shanghai)<br />
+执行模式：<strong>晚间精选</strong>（不新增采集；素材复盘用 12-19 会话素材包）<br />
+审核标准：热度 30% + 独特角度 40% + 国内关注 30%<br />
+依据：承接 1219 上午推送 / 1218 晚间；库存 <code>01-待深化选题</code> 49 条（冻结中）</p>
+</blockquote>
+<hr />
+<h2>一、出稿对账（22:00 实核）</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>项</th>
+<th>事实</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>公众号/待发布/</code> 最新</td>
+<td><code>0925-AI入侵澳医保.md</code>，第 <strong>86 天</strong></td>
+</tr>
+<tr>
+<td><code>小红书/草稿/</code> 最新</td>
+<td><code>2026-12-18-不是模型慢是设计不允许并行.md</code>（12/18 22:00）</td>
+</tr>
+<tr>
+<td><code>Twitter/草稿/</code> 最新</td>
+<td><code>2026-12-18-任务慢可能是设计不让并行.md</code>（12/18 22:00）</td>
+</tr>
+<tr>
+<td><code>小红书/草稿/covers/</code> 最新</td>
+<td><code>2026-12-16-sigkill.png</code>（12-17、12-18 仍无封面）</td>
+</tr>
+<tr>
+<td><code>07-会话素材/每日素材包/</code> 最新</td>
+<td><code>2026-12-19.md</code>（22.4 KB / 16 个会话 / <strong>13 条候选</strong>）← 今早新生成</td>
+</tr>
+<tr>
+<td><code>02-创作中选题</code></td>
+<td>空</td>
+</tr>
+<tr>
+<td><code>01-待深化选题</code></td>
+<td>49 条（冻结中）</td>
+</tr>
+<tr>
+<td><strong>今日（12/19）内容成品目录改动</strong></td>
+<td><strong>0 个文件</strong></td>
+</tr>
+<tr>
+<td>12-16 那篇（SIGKILL）</td>
+<td><strong>未发，第 5 天</strong></td>
+</tr>
+<tr>
+<td>12-17 那篇（跑不满20条）</td>
+<td><strong>未发，第 4 天</strong></td>
+</tr>
+<tr>
+<td>12-18 那篇（并行）</td>
+<td><strong>未发，第 2 天</strong></td>
+</tr>
+<tr>
+<td>1219 上午三件事</td>
+<td><strong>一件未做</strong></td>
+</tr>
+<tr>
+<td>黎曼 93 分纸稿</td>
+<td>仍不存在（已卡 <strong>9</strong> 天）</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<p><strong>第 32 天：连续五晚有稿，0 发布。草稿堆到 3 篇。</strong></p>
+<p>今早那份推送说「今天不用写字，打开 12-18 那篇 → 复制 → 粘贴 → 发布」。<br />
+一天过去，<code>03-内容成品/</code> 今天改动 <strong>0 个文件</strong>。<br />
+不是说没时间——今天素材包照常生成了 13 条候选，说明系统在跑。<strong>只是没人点发布。</strong></p>
+</blockquote>
+<hr />
+<h2>二、今天的素材包（13 条，质量比昨天更散但有一条硬货）</h2>
+<p>12-19 素材包 / 22.4 KB / 16 个会话 / 13 条候选，全部来自 MarketCodeProject 白天干活。挑三条能落字的：</p>
+<h3>A｜今晚最推荐：《我明天要去演示这个系统，先准备哪些功能》</h3>
+<ul>
+<li>原材料：<strong>要对外演示</strong>了 → 让 AI 排演示清单 → 产出 <code>docs/runbooks/demo-memo.md</code>。</li>
+<li>硬货在里面：<strong>8 步演示流程表</strong>（时间分配、入口、看点、口播要点）、<strong>常见提问准备</strong>（自进化边界 / 优化报告为什么跳过 / Agent 与插件关系 / 在线安装 / 发布与发送边界 / 成本控制）。</li>
+<li>反直觉点：<strong>AI 没给一张功能清单，给的是「一条完整主链路占 70%」+ 一份「会被追问什么」的预案</strong>。</li>
+<li>内部还有一条真话：「<strong>预算、上限、来源都不靠模型填写，由服务端算</strong>」——这是全篇最硬的一句。</li>
+<li>你自己的原话也在：想让演示「体现底座是 dsh，获客/触达做成子 agent 插件接入」。</li>
+<li>适合：小红书长文（对外演示 = 读者的高关注场景）+ Twitter Thread。</li>
+<li>卡点：<strong>这是第 1 条候选里唯一有完整交付物的</strong>，可以直接引 demo-memo 的 8 步表。</li>
+</ul>
+<h3>B｜《我的系统有个预算，但不让我改》</h3>
+<ul>
+<li>原材料：计划卡上的预算不能编辑 → 问「预算上限还有意义吗」→ 查代码：预算是有意设成只读的，服务端用「生效目标数 × 每家预算」算额度，再用系统配置封顶；确认后 Worker 对计费调用<strong>预扣额度</strong>，余额不足直接拒绝。</li>
+<li>反直觉点：<strong>「你不能改」往往不是没做完，是设计上不让改</strong>——和 12-18 那篇「设计不允许并行」是同一条思路的<strong>第二弹</strong>。</li>
+<li>一句话总结：<strong>显示的是「系统允许你占用的额度」，不等于供应商账单。</strong></li>
+<li>适合：小红书（短，产品向）；Twitter 单条够用。</li>
+<li>承接性：<strong>与 12-18 稿同系列</strong>，能形成「限制是设计」的三连（并行 / 预算 / ?）。</li>
+</ul>
+<h3>C｜《同一件事我又推翻了自己三次：两个按钮变一个》</h3>
+<ul>
+<li>原材料：交互反复——先做「排队 + 打断」两个按钮 → 你回「我只想要一个发送按钮」→ 再回「有输入时显示发送，没输入时显示中断」→ 最后回「这两个应该归一」。</li>
+<li>反直觉点：<strong>交互设计不是加功能，是把两个变成一个</strong>（同一天被自己推翻两次）。</li>
+<li>适合：小红书轻量稿；Twitter 单条。</li>
+</ul>
+<h3>D｜还有一条硬的但今天不建议开题：《部署到公网，方案我自己写了一遍》</h3>
+<ul>
+<li>原材料：本地服务 → 公网可访问 → 完整部署方案：GitHub 私有仓库做版本源、服务器只部署 tag、GitHub Actions 做门禁 + 自动 SSH 部署、systemd 跑 api+worker、Caddy 自动 HTTPS；<strong>数据不进 git</strong>（SQLite / 模型密钥 / DSH 会话单独迁移 + 每日备份）。</li>
+<li>硬数据：你追问「<strong>这个方案能撑起多少并发</strong>」——是个好问题，但素材里没答案。</li>
+<li>建议：<strong>素材不够落字</strong>（缺并发数字），等下一轮或做成「部署方案清单」型素材入库。可作 A 的引用素材。</li>
+</ul>
+<hr />
+<h2>三、今晚的选择</h2>
+<p><strong>选项 1：发 12-18 那篇（3 分钟，不用写字）⚠️ 唯一必做</strong><br />
+- 小红书 + Twitter 稿、3 个标题备选、标签都齐了<br />
+- 封面没有 → 要么纯文字卡片，要么回我「补封面」<br />
+- 12-16、12-17 两篇也在草稿里，一起发草稿区直接清零（第 5 天 / 第 4 天了）</p>
+<p><strong>选项 2：写 A《我要去演示了，先准备哪些功能》（今晚开题，强）</strong><br />
+- 我按老格式出稿：小红书 + Twitter Thread + 标签<br />
+- 需要你确认两件事：<strong>演示对象是谁</strong>（客户 / 团队 / 投资人）、<strong>演示日期是哪天</strong><br />
+- 交付物齐全（demo-memo 8 步表），落字不吃力</p>
+<p><strong>选项 3：写 B《预算不让我改》（今晚开题，轻，与 12-18 同系列）</strong><br />
+- 篇幅短，半小时能出，适合当「设计类」系列第三弹<br />
+- 不需要你补数据，素材里口径已经清楚</p>
+<hr />
+<h2>四、不动的后果（只讲事实）</h2>
+<ul>
+<li>草稿 3 篇未发，<code>公众号/待发布/</code> 86 天，黎曼第 9 天。</li>
+<li>今天 <code>03-内容成品/</code> 改动 0 个文件；素材包照常产出 13 条候选。</li>
+<li><strong>连续 32 天「有稿无发」</strong>——这已经是第三份推送说同样的话。</li>
+<li>12-19 素材包里 A 是<strong>唯一有完整交付物</strong>的一条（demo-memo 8 步表），<strong>错过今天，演示的事就过期了</strong>。</li>
+</ul>
+<hr />
+<h2>五、一句话</h2>
+<p>今天素材包里的 A（对外演示备忘录）是这一周<strong>最像「能直接发」</strong>的一条——有交付物、有硬数字、有你自己的原话。<br />
+但草稿区那 3 篇还在等那三分钟。</p>
+<ul>
+<li>要发 → 现在去做，我不打扰</li>
+<li>要封面 → 回「补封面」，我按 12-16 那套样式补 12-17 + 12-18 两张</li>
+<li>要写 A → 回「写 A」，告诉我演示对象和日期</li>
+<li>要写 B → 回「写 B」，半小时内出稿</li>
+<li>全都不动 → 明晚这份推送继续降级</li>
+</ul><div class="pager"><a class="l" href="2026-12-19-上午选题推送.html">← 2026-12-19 上午选题推送</a><a class="r" href="2026-20-26-10-09-ClaudeHaiku5.5降价90%与低价层军备.html">2026-20-26 10-09-ClaudeHaiku5.5降价90%与低价层军备 →</a></div></article>
+<footer>自动生成 · 2026-12-19</footer>
+</div>
+</body></html>
