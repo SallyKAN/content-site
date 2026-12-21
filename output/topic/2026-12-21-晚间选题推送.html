@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>1221 晚间选题推送</title>
+<meta name="color-scheme" content="light dark">
+<style>
+:root{--bg:#fafaf9;--fg:#1c1917;--muted:#78716c;--line:#e7e5e4;--card:#fff;--accent:#2563eb;--accent-soft:#eff6ff}
+@media(prefers-color-scheme:dark){:root{--bg:#0c0a09;--fg:#e7e5e4;--muted:#a8a29e;--line:#292524;--card:#1c1917;--accent:#60a5fa;--accent-soft:#172554}}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--fg);font:16px/1.75 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;-webkit-text-size-adjust:100%}
+.wrap{max-width:760px;margin:0 auto;padding:0 18px}
+header{padding:22px 0 14px;border-bottom:1px solid var(--line);margin-bottom:26px}
+header a{color:var(--fg);text-decoration:none;font-weight:700;font-size:18px;letter-spacing:-.01em}
+nav.sub{margin-top:8px;display:flex;gap:14px;flex-wrap:wrap;font-size:13px}
+nav.sub a{color:var(--muted);text-decoration:none;padding:3px 9px;border-radius:999px}
+nav.sub a.on{background:var(--accent-soft);color:var(--accent);font-weight:600}
+article{padding-bottom:60px}
+article h1{font-size:26px;line-height:1.35;margin:6px 0 4px;letter-spacing:-.02em}
+.meta{color:var(--muted);font-size:13px;margin-bottom:24px}
+article h2{font-size:19px;margin:34px 0 14px;padding-bottom:8px;border-bottom:1px solid var(--line);letter-spacing:-.01em}
+article h3{font-size:16px;margin:24px 0 10px}
+article p{margin:12px 0}
+article a{color:var(--accent);text-decoration:none;word-break:break-all}
+article a:hover{text-decoration:underline}
+article ul,article ol{margin:12px 0 12px 22px}
+article li{margin:6px 0}
+article blockquote{border-left:3px solid var(--accent);background:var(--card);padding:10px 14px;margin:16px 0;color:var(--muted);font-size:14px;border-radius:0 6px 6px 0}
+article code{background:var(--card);border:1px solid var(--line);padding:1px 5px;border-radius:4px;font-size:13px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+article pre{background:var(--card);border:1px solid var(--line);padding:14px;border-radius:8px;overflow-x:auto;margin:16px 0;font-size:13px}
+article pre code{border:0;padding:0;background:none}
+.tw{overflow-x:auto;margin:16px 0;-webkit-overflow-scrolling:touch}
+article table{border-collapse:collapse;width:100%;font-size:14px;min-width:420px}
+article th,article td{border:1px solid var(--line);padding:8px 11px;text-align:left;vertical-align:top}
+article th{background:var(--card);font-weight:600}
+article hr{border:0;border-top:1px solid var(--line);margin:28px 0}
+article img{max-width:100%;height:auto;border-radius:8px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin:36px 0 0;padding-top:20px;border-top:1px solid var(--line);font-size:14px}
+.pager a{color:var(--accent);text-decoration:none;max-width:48%}
+.pager .r{text-align:right;margin-left:auto}
+.card{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:15px 17px;margin:11px 0;text-decoration:none;color:var(--fg);transition:.15s}
+.card:hover{border-color:var(--accent);transform:translateY(-1px)}
+.card .d{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.card .t{font-weight:600;margin:5px 0 3px;font-size:15px;line-height:1.5}
+.card .p{font-size:13px;color:var(--muted);line-height:1.6;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.hub h1{font-size:24px;margin-bottom:8px}
+.hubgrid{display:grid;gap:14px;margin:22px 0}
+.hubcard{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;text-decoration:none;color:var(--fg);display:block;transition:.15s}
+.hubcard:hover{border-color:var(--accent)}
+.hubcard .ic{font-size:24px}
+.hubcard .n{font-weight:700;margin:9px 0 5px;font-size:17px}
+.hubcard .s{color:var(--muted);font-size:13px;line-height:1.6}
+.hubcard .c{margin-top:11px;font-size:12px;color:var(--accent);font-weight:600}
+#q{width:100%;padding:11px 15px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--fg);font-size:15px;margin:16px 0;outline:none}
+#q:focus{border-color:var(--accent)}
+footer{color:var(--muted);font-size:12px;text-align:center;padding:34px 0 40px;border-top:1px solid var(--line);margin-top:40px}
+</style>
+</head><body class="">
+<div class="wrap">
+<header>
+<a href="../index.html">📚 Snape 的内容站</a>
+<nav class="sub"><a href="/index.html">全部</a><a class="" href="/dev/index.html">🧰 每日独立开发精选</a><a class="on" href="/topic/index.html">✍️ 选题日报</a></nav>
+</header>
+<article><div class="meta">2026-12-21</div><h1>1221 晚间选题推送</h1>
+<blockquote>
+<p>生成时间：2026-12-21 22:00 (Asia/Shanghai)<br />
+执行模式：<strong>晚间精选</strong>（不新增采集；素材复盘用 12-21 会话素材包）<br />
+审核标准：热度 30% + 独特角度 40% + 国内关注 30%<br />
+依据：承接 1221 上午推送 / 1220 晚间；库存 <code>01-待深化选题</code> 49 条（冻结中）</p>
+</blockquote>
+<hr />
+<h2>一、出稿对账（22:00 实核）</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>项</th>
+<th>事实</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>公众号/待发布/</code> 最新</td>
+<td><code>0925-AI入侵澳医保.md</code>，第 <strong>87 天</strong></td>
+</tr>
+<tr>
+<td><code>小红书/草稿/</code> 最新</td>
+<td><code>2026-12-19-789秒到757秒.md</code>（12/19 22:00）——<strong>没有新稿</strong></td>
+</tr>
+<tr>
+<td><code>Twitter/草稿/</code> 最新</td>
+<td><code>2026-12-19-只快4%的优化.md</code>（12/19 22:00）——<strong>没有新稿</strong></td>
+</tr>
+<tr>
+<td><code>小红书/草稿/covers/</code> 最新</td>
+<td><code>2026-12-16-sigkill.png</code>（12-17 / 12-18 / 12-19 仍全无封面）</td>
+</tr>
+<tr>
+<td><code>07-会话素材/每日素材包/</code></td>
+<td><code>2026-12-21.md</code> 已生成 —— <strong>15.8 KB / 17 会话 / 9 条候选</strong>（昨天只有 1 条）</td>
+</tr>
+<tr>
+<td><code>02-创作中选题</code></td>
+<td>空</td>
+</tr>
+<tr>
+<td><code>01-待深化选题</code></td>
+<td>49 条（冻结中）</td>
+</tr>
+<tr>
+<td><strong>今日（12/21）全工作区改动文件</strong></td>
+<td><strong>3 个</strong>：1221 上午推送、12-21 素材包、12-21 raw json</td>
+</tr>
+<tr>
+<td><strong>今日内容成品目录改动</strong></td>
+<td><strong>0 个文件</strong>（连续第 4 天）</td>
+</tr>
+<tr>
+<td>12-16 那篇（SIGKILL）</td>
+<td><strong>未发，第 9 天</strong></td>
+</tr>
+<tr>
+<td>12-17 那篇（跑不满20条）</td>
+<td><strong>未发，第 8 天</strong></td>
+</tr>
+<tr>
+<td>12-18 那篇（并行）</td>
+<td><strong>未发，第 6 天</strong></td>
+</tr>
+<tr>
+<td>12-19 那篇（789→757）</td>
+<td><strong>未发，第 4 天</strong></td>
+</tr>
+<tr>
+<td>黎曼 93 分纸稿</td>
+<td>仍不存在（已卡 <strong>13</strong> 天）</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<p><strong>第 36 天：连续七晚有稿，0 发布。草稿堆在 4 篇。</strong></p>
+<p><strong>但今晚有个真变化：素材池回来了。</strong> 12-20 只有 991 字节 / 1 条自循环；12-21 是 <strong>15.8 KB / 9 条候选</strong>。<br />
+我上午说的「连续第二天断粮就把素材枯竭当主线」——不用了，今天有肉。<br />
+而这个「池子回来」本身也说明一件事：<strong>不是没素材，是昨天没人干活；今天干了，素材自己就长出来。</strong></p>
+</blockquote>
+<hr />
+<h2>二、今晚素材（9 条候选，挑 2 条能落字的）</h2>
+<p>素材包里一个惊人的事实：<strong>9 条候选全部来自 MarketCodeProject 白天</strong>，也就是今天一天之内的事。而且质量比 12-19 那批更硬——因为今天的会话里全是<strong>「查出来的 bug」和「量出来的数字」</strong>。</p>
+<h3>🎯 选题 1：用户选了埃及，系统把它国家写成了墨西哥（分 25）✅ 推荐</h3>
+<p><strong>原文</strong>（素材包第 4 条 · MarketCodeProject 11:34–14:57）</p>
+<blockquote>
+<p>用户确实选了埃及：计划 <code>normalized_json.country = "EG"</code>，<code>locations = ["Cairo"]</code>；该任务 277 条候选的国家也全是 <code>EG</code>。<br />
+但 <strong>sink 阶段写入 <code>lead</code> 表时，国家被代码硬编码成了 <code>'MX'</code></strong>，完全没有使用计划里的 country。</p>
+</blockquote>
+<ul>
+<li><strong>一句话</strong>：用户选埃及、277 条候选全标 EG，最后入库却全变成 MX——因为 sink 阶段有一行写死的 <code>'MX'</code>。查代码 + 查线上数据后定位，改完回填数据发布。</li>
+<li><strong>核心角度</strong>：<strong>「硬编码的国家」是一类最典型的早期业务债</strong>。三刀：① 为什么会有这一行——项目是从墨西哥开始做的，第一版所有路径都假设 MX，后面加了国家选项但 sink 没跟着改；② 这一点和 12-19 那篇、12-18 那篇是同一条逻辑：<strong>限制/错误往往是设计遗留，不是没做完</strong>；③ 落点：<strong>判断题不在"谁写错了"，在"为什么它这么久都没被发现"——因为数据看起来是对的，只是国家是错的，没人对账</strong>。</li>
+<li><strong>标题备选</strong>：<br />
+  1. 用户选了埃及，入库变成了墨西哥：一行硬编码藏了多久<br />
+  2. 277 条埃及线索，国家全标成 MX<br />
+  3. 我的系统把 country 写死了</li>
+<li><strong>推荐平台</strong>：小红书（案例感强）+ Twitter 单条</li>
+<li><strong>状态</strong>：⭐ 今晚最高优先级，可当天出稿。</li>
+</ul>
+<h3>🎯 选题 2：7727 个候选，只有 899 个拿到官网正文（分 26）✅ 推荐</h3>
+<p><strong>原文</strong>（素材包第 3 条 · MarketCodeProject 15:41–19:30）</p>
+<blockquote>
+<p>联系方式抓取率低的主因不是"抽不到"，而是<strong>"读不到官网"</strong>：7727 个候选里只有 899 个（11.6%）拿到 <code>page_text</code>；而在拿到页面的 888 条中，687 条（77%）直接抽到了电话、邮箱或 WhatsApp。主要失败原因是 <code>access_failed</code>（3317 条）。</p>
+</blockquote>
+<ul>
+<li><strong>一句话</strong>：我以为是抽取器不行，查数据发现是<strong>读不到页面</strong>——7727 个候选只 11.6% 拿到 page_text；而拿到页面的，77% 都能抽出联系方式。<strong>瓶颈不在"抽"，在"进门"。</strong></li>
+<li><strong>核心角度</strong>：<strong>12-19 那篇的完美续集</strong>。12-19 说的是「789→757 只快 4%，因为 101 次搜索在失败」；这篇说的是「抓取率低不是抽不到，是读不到」。<strong>同一个诊断思路的第二、第三个案例</strong>——先量失败，再改代码。</li>
+<li>三刀：① 11.6% vs 77% 这两个数字的对比，就是「你要优化的是前面那一步」；② <code>access_failed</code> 3317 条占大头——<strong>是反爬/超时/超链接，不是解析</strong>；③ 顺带一个硬料：<strong>数据源配置还是「墨西哥强相关」</strong>（<code>registry-mx-v3</code> 这种命名还带 mx），后来扩到 18 个国家（新增 6 个非洲）——这是业务从 1 国到 18 国的自然演化账。</li>
+<li><strong>标题备选</strong>：<br />
+  1. 7727 个候选，只有 899 个读到了官网<br />
+  2. 抓取率低的真相：不是抽不到，是读不到<br />
+  3. 11.6% 和 77%：这两个数字说明瓶颈在门口</li>
+<li><strong>推荐平台</strong>：小红书（长文，带数字）+ Twitter Thread</li>
+<li><strong>状态</strong>：⭐ 高优先级。<strong>和 12-19 那篇形成系列</strong>（12-18 限制是设计 → 12-19 先数失败 → 12-21 瓶颈在门口），三连有结构。</li>
+</ul>
+<h3>备选 3：DeepSeek 接口没有总额度字段，进度条画了个假的 100%（分 26）</h3>
+<ul>
+<li>原文：<code>DeepSeek /user/balance</code> 返回 <code>total_balance: "92.33"</code>，<strong>没有总额度字段</strong>（只有余额）。之前代码在无总额度时仍画了一条 100% 的灰色「未知总额」条，看起来就是空的。现在改为<strong>无总额度时不显示进度条，只显示「剩余 ¥92.33」</strong>。</li>
+<li>角度：<strong>「无法计算的显示，就不该假装能算」</strong>——你给不出的数字，界面上就不该画一根进度条。顺带一句好料：「Firecrawl 剩余 711/5,000 credits 这个进度条也反了」。</li>
+<li>平台：小红书（短）+ Twitter 单条。<strong>可与选题 2 搭成"诊断→展示"两篇，也可单独出。</strong></li>
+<li>状态：备选，今晚如果只写一条，选这个最省时。</li>
+</ul>
+<h3>备选 4：我的部署不是无损的（分 25）</h3>
+<ul>
+<li>原文：结论：<strong>不是无损部署</strong>。重启窗口内新请求会短暂 502，进行中的对话、SSE 流和 Worker 作业都会被打断；而且构建阶段会直接改线上正在运行的目录，比单纯重启风险更大。</li>
+<li>角度：<strong>「你以为的无损部署，其实会打断正在跑的东西」</strong>——尤其构建阶段直接改线上运行目录这一段，是很多人没想过的风险。</li>
+<li>平台：公众号（技术深度向）或 Twitter Thread。</li>
+</ul>
+<hr />
+<h2>三、今晚的选择</h2>
+<h3>首选：写选题 2（11.6% vs 77%）——承接 12-19，系列第三篇</h3>
+<p>理由：数字最硬（7727 / 899 / 11.6% / 77% / 3317），角度和 12-19 一脉相承，读者会立刻懂「瓶颈在门口」。</p>
+<h3>次选：选题 1（埃及变墨西哥）——案例最抓人，适合小红书</h3>
+<p>理由：有具体的故事感（用户选埃及，结果全是墨西哥），好写好懂。</p>
+<h3>最省时：备选 3（进度条画了个假的）——200 字能写完，可用于 Twitter 当天发</h3>
+<h3>⚠️ 今晚必须做的一件事（还是老话，第 4 遍）</h3>
+<p><strong>发 12-19 那篇</strong>（3 分钟，不用写字）。素材变了、题变了，但草稿区那 4 篇一篇没动。</p>
+<pre><code>03-内容成品/小红书/草稿/2026-12-19-789秒到757秒.md → 标题选第 1 个 → 粘贴发布
+03-内容成品/Twitter/草稿/2026-12-19-只快4%的优化.md → 单条 + 6 条 Thread
+</code></pre>
+<p><strong>12-16 那篇封面现成</strong>（<code>covers/2026-12-16-sigkill.png</code>），第 9 天了，连封面都不用补。</p>
+<hr />
+<h2>四、不动的后果（只讲事实）</h2>
+<ul>
+<li>草稿 <strong>4 篇</strong>未发，<code>公众号/待发布/</code> <strong>87 天</strong>，黎曼第 <strong>13</strong> 天。</li>
+<li><strong>连续 36 天「有稿无发」</strong>，连续 4 天内容成品 0 改动。</li>
+<li>12-16 那篇连封面都现成，<strong>9 天</strong>没人碰。</li>
+<li>好消息：<strong>素材池今天回来了</strong>（1 条 → 9 条）。<strong>坏的：素材长出来了，还是没人写、没人发。</strong></li>
+</ul>
+<hr />
+<h2>五、一句话</h2>
+<p>今晚终于有新题了——素材包从 1 条回到 9 条，全是今天白天干活拆出来的硬数字：<br />
+<strong>7727 个候选只有 899 个读到官网（11.6%），而读到的 77% 都能抽出联系方式。</strong><br />
+瓶颈不在抽，在进门。</p>
+<ul>
+<li>要写 → 回「写 2」或「写 1」，我现在起稿</li>
+<li>要发 → 12-19 那篇在草稿里第 4 天，12-16 那篇第 9 天封面现成</li>
+<li>要封面 → 回「补封面」，我补 12-17 / 12-18 / 12-19 三张</li>
+<li>要撤黎曼 → 回「撤」，明早换库存 96 分的「孩子保护法案」</li>
+</ul><div class="pager"><a class="l" href="2026-12-21-上午选题推送.html">← 2026-12-21 上午选题推送</a><a class="r" href="2026-20-26-10-09-ClaudeHaiku5.5降价90%与低价层军备.html">2026-20-26 10-09-ClaudeHaiku5.5降价90%与低价层军备 →</a></div></article>
+<footer>自动生成 · 2026-12-21</footer>
+</div>
+</body></html>
