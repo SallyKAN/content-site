@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>每日独立开发精选 · 2026-12-22</title>
+<meta name="color-scheme" content="light dark">
+<style>
+:root{--bg:#fafaf9;--fg:#1c1917;--muted:#78716c;--line:#e7e5e4;--card:#fff;--accent:#2563eb;--accent-soft:#eff6ff}
+@media(prefers-color-scheme:dark){:root{--bg:#0c0a09;--fg:#e7e5e4;--muted:#a8a29e;--line:#292524;--card:#1c1917;--accent:#60a5fa;--accent-soft:#172554}}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--fg);font:16px/1.75 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;-webkit-text-size-adjust:100%}
+.wrap{max-width:760px;margin:0 auto;padding:0 18px}
+header{padding:22px 0 14px;border-bottom:1px solid var(--line);margin-bottom:26px}
+header a{color:var(--fg);text-decoration:none;font-weight:700;font-size:18px;letter-spacing:-.01em}
+nav.sub{margin-top:8px;display:flex;gap:14px;flex-wrap:wrap;font-size:13px}
+nav.sub a{color:var(--muted);text-decoration:none;padding:3px 9px;border-radius:999px}
+nav.sub a.on{background:var(--accent-soft);color:var(--accent);font-weight:600}
+article{padding-bottom:60px}
+article h1{font-size:26px;line-height:1.35;margin:6px 0 4px;letter-spacing:-.02em}
+.meta{color:var(--muted);font-size:13px;margin-bottom:24px}
+article h2{font-size:19px;margin:34px 0 14px;padding-bottom:8px;border-bottom:1px solid var(--line);letter-spacing:-.01em}
+article h3{font-size:16px;margin:24px 0 10px}
+article p{margin:12px 0}
+article a{color:var(--accent);text-decoration:none;word-break:break-all}
+article a:hover{text-decoration:underline}
+article ul,article ol{margin:12px 0 12px 22px}
+article li{margin:6px 0}
+article blockquote{border-left:3px solid var(--accent);background:var(--card);padding:10px 14px;margin:16px 0;color:var(--muted);font-size:14px;border-radius:0 6px 6px 0}
+article code{background:var(--card);border:1px solid var(--line);padding:1px 5px;border-radius:4px;font-size:13px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+article pre{background:var(--card);border:1px solid var(--line);padding:14px;border-radius:8px;overflow-x:auto;margin:16px 0;font-size:13px}
+article pre code{border:0;padding:0;background:none}
+.tw{overflow-x:auto;margin:16px 0;-webkit-overflow-scrolling:touch}
+article table{border-collapse:collapse;width:100%;font-size:14px;min-width:420px}
+article th,article td{border:1px solid var(--line);padding:8px 11px;text-align:left;vertical-align:top}
+article th{background:var(--card);font-weight:600}
+article hr{border:0;border-top:1px solid var(--line);margin:28px 0}
+article img{max-width:100%;height:auto;border-radius:8px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin:36px 0 0;padding-top:20px;border-top:1px solid var(--line);font-size:14px}
+.pager a{color:var(--accent);text-decoration:none;max-width:48%}
+.pager .r{text-align:right;margin-left:auto}
+.card{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:15px 17px;margin:11px 0;text-decoration:none;color:var(--fg);transition:.15s}
+.card:hover{border-color:var(--accent);transform:translateY(-1px)}
+.card .d{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.card .t{font-weight:600;margin:5px 0 3px;font-size:15px;line-height:1.5}
+.card .p{font-size:13px;color:var(--muted);line-height:1.6;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.hub h1{font-size:24px;margin-bottom:8px}
+.hubgrid{display:grid;gap:14px;margin:22px 0}
+.hubcard{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;text-decoration:none;color:var(--fg);display:block;transition:.15s}
+.hubcard:hover{border-color:var(--accent)}
+.hubcard .ic{font-size:24px}
+.hubcard .n{font-weight:700;margin:9px 0 5px;font-size:17px}
+.hubcard .s{color:var(--muted);font-size:13px;line-height:1.6}
+.hubcard .c{margin-top:11px;font-size:12px;color:var(--accent);font-weight:600}
+#q{width:100%;padding:11px 15px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--fg);font-size:15px;margin:16px 0;outline:none}
+#q:focus{border-color:var(--accent)}
+footer{color:var(--muted);font-size:12px;text-align:center;padding:34px 0 40px;border-top:1px solid var(--line);margin-top:40px}
+</style>
+</head><body class="">
+<div class="wrap">
+<header>
+<a href="../index.html">📚 Snape 的内容站</a>
+<nav class="sub"><a href="/index.html">全部</a><a class="on" href="/dev/index.html">🧰 每日独立开发精选</a><a class="" href="/topic/index.html">✍️ 选题日报</a></nav>
+</header>
+<article><div class="meta">2026-12-22</div><h1>每日独立开发精选 · 2026-12-22</h1>
+<blockquote>
+<p>Reddit / SomebodyMakeThis 仍不可用，本期 HN + PH 两源（PH 10 条）。</p>
+</blockquote>
+<h2>HN</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>标题</th>
+<th>分数/评论</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>To Anthropic: "Not a great way for paying back what you learned from others"</td>
+<td>905 / 369</td>
+<td><a href="https://news.ycombinator.com/item?id=50988103" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=50988103</a></td>
+</tr>
+<tr>
+<td>2</td>
+<td>Working on Servo and improving the web platform for everyone</td>
+<td>274 / 92</td>
+<td><a href="https://news.ycombinator.com/item?id=50988234" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=50988234</a></td>
+</tr>
+<tr>
+<td>3</td>
+<td>Formal Methods Theater</td>
+<td>261 / 99</td>
+<td><a href="https://news.ycombinator.com/item?id=50952351" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=50952351</a></td>
+</tr>
+<tr>
+<td>4</td>
+<td>OpenAI Voyager announced</td>
+<td>214 / 168</td>
+<td><a href="https://news.ycombinator.com/item?id=50990681" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=50990681</a> · <a href="https://openai.com/index/voyager/" target="_blank" rel="noopener">https://openai.com/index/voyager/</a></td>
+</tr>
+<tr>
+<td>5</td>
+<td>Meta Spies on Muse Conversations</td>
+<td>206 / 83</td>
+<td><a href="https://news.ycombinator.com/item?id=50989599" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=50989599</a></td>
+</tr>
+<tr>
+<td>6</td>
+<td>Brain adapts to robotic 'Third Thumb' almost instantly</td>
+<td>142 / 45</td>
+<td><a href="https://news.ycombinator.com/item?id=50989948" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=50989948</a></td>
+</tr>
+<tr>
+<td>7</td>
+<td>ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation</td>
+<td>84 / 15</td>
+<td><a href="https://actionmeshv2.rsabathier.com/" target="_blank" rel="noopener">https://actionmeshv2.rsabathier.com/</a></td>
+</tr>
+<tr>
+<td>8</td>
+<td>Anthropic Wants to End Humanity's Good Fortunes</td>
+<td>70 / 12</td>
+<td><a href="https://simmsreeve.com/blog/lucky/" target="_blank" rel="noopener">https://simmsreeve.com/blog/lucky/</a></td>
+</tr>
+<tr>
+<td>9</td>
+<td>GPT-Ada helps physicists make progress on decades-old problems</td>
+<td>70 / 21</td>
+<td><a href="https://openai.com/index/gpt-ada-physics/" target="_blank" rel="noopener">https://openai.com/index/gpt-ada-physics/</a></td>
+</tr>
+<tr>
+<td>10</td>
+<td>A Protein-Folding Expert Would Like a Word with Mathematicians</td>
+<td>51 / 5</td>
+<td><a href="https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/" target="_blank" rel="noopener">https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/</a></td>
+</tr>
+<tr>
+<td>11</td>
+<td>I am not afraid for the future of mathematics (Terry Tao)</td>
+<td>42 / 37</td>
+<td><a href="https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/" target="_blank" rel="noopener">https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/</a></td>
+</tr>
+<tr>
+<td>12</td>
+<td>Darktable 5.8.0 Released</td>
+<td>39 / 16</td>
+<td><a href="https://www.darktable.org/2026/12/darktable-5.8.0-released/" target="_blank" rel="noopener">https://www.darktable.org/2026/12/darktable-5.8.0-released/</a></td>
+</tr>
+</tbody>
+</table></div>
+<h2>Product Hunt（10 条）</h2>
+<ol>
+<li>ZizkaDB — <a href="https://www.producthunt.com/products/zizka-ai" target="_blank" rel="noopener">https://www.producthunt.com/products/zizka-ai</a></li>
+<li>Fish Audio Realtime1-Mini — <a href="https://www.producthunt.com/products/fish-speech" target="_blank" rel="noopener">https://www.producthunt.com/products/fish-speech</a></li>
+<li>Upwind — <a href="https://www.producthunt.com/products/upwind" target="_blank" rel="noopener">https://www.producthunt.com/products/upwind</a></li>
+<li>Perch — <a href="https://www.producthunt.com/products/perch-15" target="_blank" rel="noopener">https://www.producthunt.com/products/perch-15</a></li>
+<li>Boop Diary — <a href="https://www.producthunt.com/products/boop-diary" target="_blank" rel="noopener">https://www.producthunt.com/products/boop-diary</a></li>
+<li>Boski — <a href="https://www.producthunt.com/products/boski" target="_blank" rel="noopener">https://www.producthunt.com/products/boski</a></li>
+<li>Descript Expand Frame &amp; Erase — <a href="https://www.producthunt.com/products/descript" target="_blank" rel="noopener">https://www.producthunt.com/products/descript</a></li>
+<li>Foremerge — <a href="https://www.producthunt.com/products/foremerge" target="_blank" rel="noopener">https://www.producthunt.com/products/foremerge</a></li>
+<li>Koji — <a href="https://www.producthunt.com/products/koji-ai-native-research-platform" target="_blank" rel="noopener">https://www.producthunt.com/products/koji-ai-native-research-platform</a></li>
+<li>Suno Spin — <a href="https://www.producthunt.com/products/suno" target="_blank" rel="noopener">https://www.producthunt.com/products/suno</a></li>
+</ol>
+<h2>点评</h2>
+<ul>
+<li><strong>Anthropic 话题第五天连续在榜（905/369）</strong>：Arthur Mensch（Mistral CEO）发推说 Anthropic "你从别人那里学的东西，不是这么还的"。反 Anthropic 情绪已经从"技术封锁"走到"同行公开点名"。</li>
+<li><strong>Formal Methods Theater（261/99）</strong> —— Hillel Wayne 写的，讲形式化方法"表演性使用"。对验收工作有直接参考：<strong>只做给人看的证明，不真跑</strong>。</li>
+<li><strong>Foremerge（PH）—— "在代码冲突之前抓意图冲突"</strong> —— 多智能体协作的冲突检测，与信诺多 agent 协作质量问题对位。</li>
+<li><strong>Koji（PH）—— 一天跟 100 个客户聊，不用约一次会</strong> —— 跟 Market 的"AI 精准客户开发"是同一赛道。</li>
+<li><strong>Upwind（PH）—— Next.js 跑在 CF Workers 的开源 runtime</strong> —— 与 DSH/CF Pages 站点的部署技术栈相近。</li>
+<li><strong>Meta Spies on Muse Conversations（206/83）</strong> —— Bruce Schneier 出手，隐私话题继续。</li>
+<li><strong>Terry Tao：我不怕数学的未来</strong>（42/37） —— 数学家立场，值得一读。</li>
+</ul><div class="pager"><a class="l" href="2026-12-21.html">← 2026-12-21</a></div></article>
+<footer>自动生成 · 2026-12-21</footer>
+</div>
+</body></html>
