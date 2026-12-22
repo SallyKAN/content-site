@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>1222 晚间选题推送</title>
+<meta name="color-scheme" content="light dark">
+<style>
+:root{--bg:#fafaf9;--fg:#1c1917;--muted:#78716c;--line:#e7e5e4;--card:#fff;--accent:#2563eb;--accent-soft:#eff6ff}
+@media(prefers-color-scheme:dark){:root{--bg:#0c0a09;--fg:#e7e5e4;--muted:#a8a29e;--line:#292524;--card:#1c1917;--accent:#60a5fa;--accent-soft:#172554}}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--fg);font:16px/1.75 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;-webkit-text-size-adjust:100%}
+.wrap{max-width:760px;margin:0 auto;padding:0 18px}
+header{padding:22px 0 14px;border-bottom:1px solid var(--line);margin-bottom:26px}
+header a{color:var(--fg);text-decoration:none;font-weight:700;font-size:18px;letter-spacing:-.01em}
+nav.sub{margin-top:8px;display:flex;gap:14px;flex-wrap:wrap;font-size:13px}
+nav.sub a{color:var(--muted);text-decoration:none;padding:3px 9px;border-radius:999px}
+nav.sub a.on{background:var(--accent-soft);color:var(--accent);font-weight:600}
+article{padding-bottom:60px}
+article h1{font-size:26px;line-height:1.35;margin:6px 0 4px;letter-spacing:-.02em}
+.meta{color:var(--muted);font-size:13px;margin-bottom:24px}
+article h2{font-size:19px;margin:34px 0 14px;padding-bottom:8px;border-bottom:1px solid var(--line);letter-spacing:-.01em}
+article h3{font-size:16px;margin:24px 0 10px}
+article p{margin:12px 0}
+article a{color:var(--accent);text-decoration:none;word-break:break-all}
+article a:hover{text-decoration:underline}
+article ul,article ol{margin:12px 0 12px 22px}
+article li{margin:6px 0}
+article blockquote{border-left:3px solid var(--accent);background:var(--card);padding:10px 14px;margin:16px 0;color:var(--muted);font-size:14px;border-radius:0 6px 6px 0}
+article code{background:var(--card);border:1px solid var(--line);padding:1px 5px;border-radius:4px;font-size:13px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+article pre{background:var(--card);border:1px solid var(--line);padding:14px;border-radius:8px;overflow-x:auto;margin:16px 0;font-size:13px}
+article pre code{border:0;padding:0;background:none}
+.tw{overflow-x:auto;margin:16px 0;-webkit-overflow-scrolling:touch}
+article table{border-collapse:collapse;width:100%;font-size:14px;min-width:420px}
+article th,article td{border:1px solid var(--line);padding:8px 11px;text-align:left;vertical-align:top}
+article th{background:var(--card);font-weight:600}
+article hr{border:0;border-top:1px solid var(--line);margin:28px 0}
+article img{max-width:100%;height:auto;border-radius:8px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin:36px 0 0;padding-top:20px;border-top:1px solid var(--line);font-size:14px}
+.pager a{color:var(--accent);text-decoration:none;max-width:48%}
+.pager .r{text-align:right;margin-left:auto}
+.card{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:15px 17px;margin:11px 0;text-decoration:none;color:var(--fg);transition:.15s}
+.card:hover{border-color:var(--accent);transform:translateY(-1px)}
+.card .d{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.card .t{font-weight:600;margin:5px 0 3px;font-size:15px;line-height:1.5}
+.card .p{font-size:13px;color:var(--muted);line-height:1.6;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.hub h1{font-size:24px;margin-bottom:8px}
+.hubgrid{display:grid;gap:14px;margin:22px 0}
+.hubcard{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;text-decoration:none;color:var(--fg);display:block;transition:.15s}
+.hubcard:hover{border-color:var(--accent)}
+.hubcard .ic{font-size:24px}
+.hubcard .n{font-weight:700;margin:9px 0 5px;font-size:17px}
+.hubcard .s{color:var(--muted);font-size:13px;line-height:1.6}
+.hubcard .c{margin-top:11px;font-size:12px;color:var(--accent);font-weight:600}
+#q{width:100%;padding:11px 15px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--fg);font-size:15px;margin:16px 0;outline:none}
+#q:focus{border-color:var(--accent)}
+footer{color:var(--muted);font-size:12px;text-align:center;padding:34px 0 40px;border-top:1px solid var(--line);margin-top:40px}
+</style>
+</head><body class="">
+<div class="wrap">
+<header>
+<a href="../index.html">📚 Snape 的内容站</a>
+<nav class="sub"><a href="/index.html">全部</a><a class="" href="/dev/index.html">🧰 每日独立开发精选</a><a class="on" href="/topic/index.html">✍️ 选题日报</a></nav>
+</header>
+<article><div class="meta">2026-12-22</div><h1>1222 晚间选题推送</h1>
+<blockquote>
+<p>生成时间：2026-12-22 22:00 (Asia/Shanghai)<br />
+执行模式：<strong>晚间精选</strong>（不新增采集；素材复盘用 12-22 会话素材包）<br />
+审核标准：热度 30% + 独特角度 40% + 国内关注 30%<br />
+依据：承接 1222 上午推送 / 1221 晚间；库存 <code>01-待深化选题</code> 49 条（冻结中）</p>
+</blockquote>
+<hr />
+<h2>一、出稿对账（22:00 实核）</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>项</th>
+<th>事实</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>公众号/待发布/</code> 最新</td>
+<td><code>0925-AI入侵澳医保.md</code>，第 <strong>88 天</strong></td>
+</tr>
+<tr>
+<td><code>小红书/草稿/</code> 最新</td>
+<td><code>2026-12-21-7727个候选只有11%读到官网.md</code>（12/21 22:00）——<strong>今天没有新稿</strong></td>
+</tr>
+<tr>
+<td><code>Twitter/草稿/</code> 最新</td>
+<td><code>2026-12-21-瓶颈不在抽取在读到官网.md</code>（12/21 22:00）——<strong>今天没有新稿</strong></td>
+</tr>
+<tr>
+<td><code>小红书/草稿/covers/</code> 最新</td>
+<td>仍是 <code>2026-12-16-sigkill.png</code>（12-17 / 12-18 / 12-19 / 12-21 全无封面）</td>
+</tr>
+<tr>
+<td><code>07-会话素材/每日素材包/</code></td>
+<td><code>2026-12-22.md</code> 已生成 —— <strong>12.5 KB / 8 条候选（+4 低分）</strong></td>
+</tr>
+<tr>
+<td><code>02-创作中选题</code></td>
+<td>空</td>
+</tr>
+<tr>
+<td><code>01-待深化选题</code></td>
+<td>49 条（冻结中）</td>
+</tr>
+<tr>
+<td><strong>今日（12/22）全工作区改动文件</strong></td>
+<td><strong>3 个</strong>：1222 上午推送、12-22 素材包、12-22 raw json</td>
+</tr>
+<tr>
+<td><strong>今日内容成品目录改动</strong></td>
+<td><strong>0 个文件</strong>（12-21 破了之后，今天又回 0）</td>
+</tr>
+<tr>
+<td>12-16 那篇（SIGKILL）</td>
+<td><strong>未发，第 10 天</strong>（封面现成）</td>
+</tr>
+<tr>
+<td>12-17 那篇（跑不满20条）</td>
+<td><strong>未发，第 9 天</strong></td>
+</tr>
+<tr>
+<td>12-18 那篇（并行）</td>
+<td><strong>未发，第 7 天</strong></td>
+</tr>
+<tr>
+<td>12-19 那篇（789→757）</td>
+<td><strong>未发，第 5 天</strong></td>
+</tr>
+<tr>
+<td>12-21 那篇（11.6% vs 77%）</td>
+<td><strong>未发，第 1 天</strong></td>
+</tr>
+<tr>
+<td>埃及那篇（1221 晚间候选 1）</td>
+<td><strong>仍未写</strong></td>
+</tr>
+<tr>
+<td>黎曼 93 分纸稿</td>
+<td>仍不存在（已卡 <strong>15</strong> 天）</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<p><strong>第 38 天：草稿堆到 5 篇，昨天写的那篇还没发。</strong></p>
+<p>素材池是好的——<strong>12-22 又有 8 条候选，全是今天白天拆出来的硬数字</strong>。<br />
+而且今天这批比 12-21 那批更像"可写的题"：<strong>一个 48% 的时间在等模型、一个抓取率原来还能这么算、一个上限从 20 改到 1000</strong>。<br />
+问题还是那一句：<strong>写得出，发不出。</strong> 五篇草稿，一篇都没发。</p>
+</blockquote>
+<hr />
+<h2>二、昨晚推送讲了什么（一句话回看）</h2>
+<p>《1221 晚间》——选了素材包里的 <strong>选题 2（11.6% vs 77%）</strong>，落了两篇：<br />
+- 小红书《7727个候选只有11%读到官网》+ Twitter《瓶颈不在抽取在读到官网》（单条 + 8 条 Thread）<br />
+- 备选留了：<strong>埃及变墨西哥（还没写）</strong>、DeepSeek 假进度条、无损部署</p>
+<blockquote>
+<p>上午推送只做了一件事：告诉你<strong>发它</strong>。那篇现在第 1 天。</p>
+</blockquote>
+<hr />
+<h2>三、今晚素材（8 条候选，挑 2 条能落字的）</h2>
+<h3>🎯 选题 1：一个任务跑了 500 秒，242 秒在等模型（分 28）✅ 首推</h3>
+<p><strong>原文</strong>（素材包第 2 条 · MarketCodeProject 13:35–18:59）</p>
+<blockquote>
+<p>先看瓶颈分布（499.9s）：<br />
+- Worker 实际作业约 <strong>258s</strong>：discover 57.6s + read 200.6s + resolve/assess/sink 毫秒级<br />
+- <strong>Agent 模型回合之间的空档约 242s（48%）</strong>：read 后到 resolve 33.5s、resolve 到 assess 93.7s、assess 到 sink 69.6s、discover 到 read 14.3s<br />
+- 模型调用 <strong>58 次、6.68M tokens</strong></p>
+</blockquote>
+<ul>
+<li><strong>一句话</strong>：我以为优化生效了（"我感觉提升了很多"），结果一量——<strong>Worker 真干活只占 258 秒，另外 242 秒（48%）全是模型回合之间的空档</strong>。四个空档加起来正好约 211 秒：33.5 + 93.7 + 69.6 + 14.3。</li>
+<li><strong>核心角度</strong>：<strong>这是系列第四篇，也是最反直觉的一篇。</strong></li>
+<li>前三篇（12-18 限制不让并行 → 12-19 先数失败 → 12-21 瓶颈在门口）都是「<strong>你以为是 A，其实是 B</strong>」。这篇是同一个招式的第四次：<strong>你以为慢在计算，其实慢在交接。</strong></li>
+<li>三刀：① <strong>48% 的时间不干活</strong>——不是模型慢，是"模型想完了 → 下一个环节接手"这段空隙没人填；② 最狠的一个数是 <strong>resolve 到 assess 空档 93.7 秒</strong>，比其他三个加起来还多；③ 落点：<strong>性能优化先别改代码，先把 500 秒切开</strong>——切不开，你就只能猜。</li>
+<li>顺带一个更硬的料：<strong>模型调用 58 次、6.68M tokens</strong> 才产出这一个任务的结果——token 账和延迟账要一起看。</li>
+<li><strong>标题备选</strong>：<br />
+  1. 一个任务跑了 500 秒，242 秒在等模型<br />
+  2. 48% 的时间不在干活：瓶颈在交接<br />
+  3. 我把 500 秒切开，发现一半是空档</li>
+<li><strong>推荐平台</strong>：小红书（长文，带 499.9 / 258 / 242 / 48% 这几个数字）+ Twitter Thread</li>
+<li><strong>状态</strong>：⭐ 今晚首推。数字最硬、角度能和前三篇接上、也是"先量再改"的完美第四例。</li>
+</ul>
+<h3>🎯 选题 2：我把上限从 20 改到 1000，才看清系统到底能收多少（分 26·合并第 4 + 第 6 条）</h3>
+<p><strong>原文</strong>（素材包第 4 条 23:19–23:34 + 第 6 条 17:30–17:47）</p>
+<blockquote>
+<p>按仓库默认配置，当前系统能收集的数据量分三层看：<code>TARGET_CAP</code> 默认 <strong>100</strong>（一个任务最多送审 100 条 lead）；<code>BUDGET_CAP_USD</code> 默认 <strong>100 美元</strong>，<code>BUDGET_USD_PER_LEAD</code> 默认 <strong>1 美元/条</strong>。<br />
+后来：<code>TARGET_CAP</code> 默认 100 → <strong>1000</strong>；<code>DISCOVER_LIMIT</code> 默认 20 → <strong>50</strong>；<code>packages/sources/src/discovery.ts</code> 单发现单元硬顶 20 → <strong>100</strong>，并去掉 TomTom / ScrapeCreators / Apify 的固定 20 条截断。</p>
+</blockquote>
+<ul>
+<li><strong>一句话</strong>：客户验收标准写「单次任务 ≥100 条」，我回头查系统实际能力——<strong>默认上限只有 100，而且发现层还有一个写死的 20 条截断</strong>。一路改到 1000，才发现"上限"是<strong>三层套娃</strong>：任务上限 100 条、预算 1 美元/条、发现单元硬顶 20 条。</li>
+<li><strong>核心角度</strong>：<strong>「我给了 1000 条，但系统只肯给 20 条」——三层套娃的上限。</strong></li>
+<li>三刀：① 你以为设了 <code>TARGET_CAP=1000</code> 就能收 1000 条，<strong>但 <code>discovery.ts</code> 里还写死过一个 20</strong>；② 更隐蔽的是 <strong>BUDGET_CAP_USD=100 / BUDGET_USD_PER_LEAD=1</strong>：<strong>预算在偷偷定义你的上限</strong>，你改条数不改预算，等于白改；③ 落点：<strong>「上限」从来不是一个数字，是一串数字里最小的那个</strong>——改之前先把它们全找出来。</li>
+<li>顺带一个很真实的料：<strong>TomTom / ScrapeCreators / Apify 三个来源各自写死 20 条截断</strong>——这是"每个来源单独接的时候都够用，一合并就成了瓶颈"的经典。</li>
+<li><strong>标题备选</strong>：<br />
+  1. 我把上限改到 1000，系统只肯给 20 条<br />
+  2. 上限不是一个数字，是一串数字里最小的那个<br />
+  3. 验收要 100 条，我的系统默认只给 100</li>
+<li><strong>推荐平台</strong>：小红书（长文）+ Twitter 单条</li>
+<li><strong>状态</strong>：⭐ 高优先级。和「埃及变墨西哥」同一个赛道（都是早期业务债），但这篇有具体数字和明确的改法。</li>
+</ul>
+<h3>备选 3：重试成功，旧号码终于能收发了（分 32，最高分但角度偏操作）</h3>
+<ul>
+<li>原文：iTNIO 提供 WhatsApp 号码检测接口——<strong>"我感觉没有，我倾向于方案 c+d"</strong>；后来重试成功，旧号码 <code>8613065117572</code> 已能正常发送和接收回执；用 <code>Sinovcle Auto</code> 通过 iTNIO 发已批准模板 <code>sinovcle_company_intro_en</code> 到测试号，<strong>iTNIO 返回 <code>status=0</code>，回调链路完整：<code>sent</code> 08:59:44 → <code>delivered</code></strong>。</li>
+<li>角度：<strong>"我感觉没有"不是证据</strong>——但这条的落点容易写成操作手册。<strong>建议只留作 Twitter 单条备选</strong>（"你感觉没有，和接口有没有，是两件事"）。</li>
+<li>状态：备选。<strong>它是今天素材包里分数最高的（32），但最难写成文</strong>——因为全是操作细节。</li>
+</ul>
+<h3>备选 4：4 条"正式触达"里没有一条真送达（分 32，同一会话）</h3>
+<ul>
+<li>原文：我核对了线上数据：<strong><code>outreach_message</code> 里只有 4 条记录，而且都不是成功送达的正式触达</strong>——2 条发送阶段失败（iTNIO 错误 / Meta 错误码 100）、1 条送达失败（131026 Message undeliverable）、1 条只有提交记录一直没有送达回执。之前直接标成「正式触达」确实会让人误解，已调整并部署 <code>v2026.12.22.9</code>。</li>
+<li>角度：<strong>「正式触达」四个字，底下 4 条记录、0 条送达</strong>——标签比事实好听。这是很典型的"仪表盘撒谎"，和 12-21 那个假进度条同源。</li>
+<li>状态：备选。<strong>可以和「假进度条」合并成"界面在骗我"系列</strong>，单独出也行，短。</li>
+</ul>
+<h3>备选 5：验收标准对完，邮件通道整个是空的（分 16）</h3>
+<ul>
+<li>原文：整体判断——<strong>采集、画像、评分、WhatsApp 单发与批量触达的主体已经具备；邮件通道完全缺失，回应名单/高意向标记、群发失败重试、多来源占比和部分"可验收证明"还不具备。</strong> 后来接了 SES，并要求"真发一封邮件，看到送达/退信回执"。</li>
+<li>角度：<strong>验收清单是最好的功能清单</strong>——对完一份 docx，缺的 P0 一目了然。</li>
+<li>状态：备选，<strong>偏长，适合公众号</strong>；今晚不推。</li>
+</ul>
+<hr />
+<h2>四、今晚的选择</h2>
+<h3>首选：写选题 1（500 秒里 242 秒在等模型）</h3>
+<p>理由：数字最硬（499.9 / 258 / 242 / 48% / 58 次 / 6.68M tokens），<strong>和前三天形成一个完整的"先量再改"四连</strong>，而且反直觉——"慢在交接，不是慢在计算"。</p>
+<h3>次选：选题 2（上限 20 → 1000 三层套娃）</h3>
+<p>理由：有明确的"我以为…结果…"结构，三层上限讲清楚很好懂；和埃及那篇同赛道，可选其一。</p>
+<h3>最省时：备选 4（4 条正式触达 0 条送达）</h3>
+<p>理由：200 字能写完，和"假进度条"合成一个 Twitter 单条。</p>
+<h3>⚠️ 今晚必须做的一件事（老话，第 5 遍）</h3>
+<p><strong>发 12-21 那篇</strong>（3 分钟，不用写字）。</p>
+<pre><code>03-内容成品/小红书/草稿/2026-12-21-7727个候选只有11%读到官网.md → 标题选第 1 个 → 粘贴发布
+03-内容成品/Twitter/草稿/2026-12-21-瓶颈不在抽取在读到官网.md → 单条 + 8 条 Thread
+</code></pre>
+<p><strong>12-16 那篇封面现成</strong>（<code>covers/2026-12-16-sigkill.png</code>），<strong>第 10 天</strong>了，连封面都不用补。<br />
+封面：12-17 / 12-18 / 12-19 / 12-21 <strong>四张都还没有</strong>。回「补封面」，我照 sigkill 那套一次补齐。</p>
+<hr />
+<h2>五、不动的后果（只讲事实）</h2>
+<ul>
+<li>草稿 <strong>5 篇</strong>未发，<code>公众号/待发布/</code> <strong>88 天</strong>，黎曼第 <strong>15</strong> 天。</li>
+<li><strong>连续 38 天「有稿无发」</strong>；昨天落了两篇，今天内容成品 <strong>0 改动</strong>。</li>
+<li>12-16 那篇封面现成，<strong>10 天</strong>没人碰。</li>
+<li>好消息：<strong>素材连续两天充沛</strong>（12-21 九条、12-22 八条）。<strong>坏的：素材从没加工成发布动作。</strong></li>
+</ul>
+<hr />
+<h2>六、一句话</h2>
+<p>今晚的题是今天白天量出来的：<strong>一个任务跑 499.9 秒，Worker 真干活 258 秒，另外 242 秒（48%）全在模型回合之间的空档里</strong>——慢不在算，在交接。<br />
+另一个候选：<strong>我以为把上限改到 1000 就能收 1000 条，结果发现 <code>discovery.ts</code> 里还写死过一个 20</strong>。</p>
+<ul>
+<li>要写 → 回「写 1」（500 秒那篇）或「写 2」（上限套娃），我现在起稿</li>
+<li>要发 → 12-21 那篇在草稿里第 1 天，12-16 那篇第 10 天封面现成</li>
+<li>要封面 → 回「补封面」，我补 12-17 / 12-18 / 12-19 / 12-21 四张</li>
+<li>要撤黎曼 → 回「撤」，明早换库存 96 分的「孩子保护法案」</li>
+</ul><div class="pager"><a class="l" href="2026-12-22-上午选题推送.html">← 2026-12-22 上午选题推送</a><a class="r" href="2026-20-26-10-09-ClaudeHaiku5.5降价90%与低价层军备.html">2026-20-26 10-09-ClaudeHaiku5.5降价90%与低价层军备 →</a></div></article>
+<footer>自动生成 · 2026-12-22</footer>
+</div>
+</body></html>
