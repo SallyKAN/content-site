@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>每日独立开发精选 · 2026-12-24</title>
+<meta name="color-scheme" content="light dark">
+<style>
+:root{--bg:#fafaf9;--fg:#1c1917;--muted:#78716c;--line:#e7e5e4;--card:#fff;--accent:#2563eb;--accent-soft:#eff6ff}
+@media(prefers-color-scheme:dark){:root{--bg:#0c0a09;--fg:#e7e5e4;--muted:#a8a29e;--line:#292524;--card:#1c1917;--accent:#60a5fa;--accent-soft:#172554}}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--fg);font:16px/1.75 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;-webkit-text-size-adjust:100%}
+.wrap{max-width:760px;margin:0 auto;padding:0 18px}
+header{padding:22px 0 14px;border-bottom:1px solid var(--line);margin-bottom:26px}
+header a{color:var(--fg);text-decoration:none;font-weight:700;font-size:18px;letter-spacing:-.01em}
+nav.sub{margin-top:8px;display:flex;gap:14px;flex-wrap:wrap;font-size:13px}
+nav.sub a{color:var(--muted);text-decoration:none;padding:3px 9px;border-radius:999px}
+nav.sub a.on{background:var(--accent-soft);color:var(--accent);font-weight:600}
+article{padding-bottom:60px}
+article h1{font-size:26px;line-height:1.35;margin:6px 0 4px;letter-spacing:-.02em}
+.meta{color:var(--muted);font-size:13px;margin-bottom:24px}
+article h2{font-size:19px;margin:34px 0 14px;padding-bottom:8px;border-bottom:1px solid var(--line);letter-spacing:-.01em}
+article h3{font-size:16px;margin:24px 0 10px}
+article p{margin:12px 0}
+article a{color:var(--accent);text-decoration:none;word-break:break-all}
+article a:hover{text-decoration:underline}
+article ul,article ol{margin:12px 0 12px 22px}
+article li{margin:6px 0}
+article blockquote{border-left:3px solid var(--accent);background:var(--card);padding:10px 14px;margin:16px 0;color:var(--muted);font-size:14px;border-radius:0 6px 6px 0}
+article code{background:var(--card);border:1px solid var(--line);padding:1px 5px;border-radius:4px;font-size:13px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+article pre{background:var(--card);border:1px solid var(--line);padding:14px;border-radius:8px;overflow-x:auto;margin:16px 0;font-size:13px}
+article pre code{border:0;padding:0;background:none}
+.tw{overflow-x:auto;margin:16px 0;-webkit-overflow-scrolling:touch}
+article table{border-collapse:collapse;width:100%;font-size:14px;min-width:420px}
+article th,article td{border:1px solid var(--line);padding:8px 11px;text-align:left;vertical-align:top}
+article th{background:var(--card);font-weight:600}
+article hr{border:0;border-top:1px solid var(--line);margin:28px 0}
+article img{max-width:100%;height:auto;border-radius:8px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin:36px 0 0;padding-top:20px;border-top:1px solid var(--line);font-size:14px}
+.pager a{color:var(--accent);text-decoration:none;max-width:48%}
+.pager .r{text-align:right;margin-left:auto}
+.card{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:15px 17px;margin:11px 0;text-decoration:none;color:var(--fg);transition:.15s}
+.card:hover{border-color:var(--accent);transform:translateY(-1px)}
+.card .d{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.card .t{font-weight:600;margin:5px 0 3px;font-size:15px;line-height:1.5}
+.card .p{font-size:13px;color:var(--muted);line-height:1.6;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.hub h1{font-size:24px;margin-bottom:8px}
+.hubgrid{display:grid;gap:14px;margin:22px 0}
+.hubcard{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;text-decoration:none;color:var(--fg);display:block;transition:.15s}
+.hubcard:hover{border-color:var(--accent)}
+.hubcard .ic{font-size:24px}
+.hubcard .n{font-weight:700;margin:9px 0 5px;font-size:17px}
+.hubcard .s{color:var(--muted);font-size:13px;line-height:1.6}
+.hubcard .c{margin-top:11px;font-size:12px;color:var(--accent);font-weight:600}
+#q{width:100%;padding:11px 15px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--fg);font-size:15px;margin:16px 0;outline:none}
+#q:focus{border-color:var(--accent)}
+footer{color:var(--muted);font-size:12px;text-align:center;padding:34px 0 40px;border-top:1px solid var(--line);margin-top:40px}
+</style>
+</head><body class="">
+<div class="wrap">
+<header>
+<a href="../index.html">📚 Snape 的内容站</a>
+<nav class="sub"><a href="/index.html">全部</a><a class="on" href="/dev/index.html">🧰 每日独立开发精选</a><a class="" href="/topic/index.html">✍️ 选题日报</a></nav>
+</header>
+<article><div class="meta">2026-12-24</div><h1>每日独立开发精选 · 2026-12-24</h1>
+<blockquote>
+<p>Reddit / SomebodyMakeThis 仍不可用，本期 HN + PH 两源（PH 10 条）。</p>
+</blockquote>
+<h2>HN</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>标题</th>
+<th>分数/评论</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Tell HN: Claude Is Stopping My Everything</td>
+<td>1041 / 402</td>
+<td><a href="https://news.ycombinator.com/item?id=51019938" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=51019938</a></td>
+</tr>
+<tr>
+<td>2</td>
+<td>Ask HN: Will "AI Safety and Guardrails" lead us to a dystopia?</td>
+<td>320 / 223</td>
+<td><a href="https://news.ycombinator.com/item?id=51020354" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=51020354</a></td>
+</tr>
+<tr>
+<td>3</td>
+<td>Moonshot Kimi 3.2 Flash</td>
+<td>314 / 99</td>
+<td><a href="https://news.ycombinator.com/item?id=51019176" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=51019176</a></td>
+</tr>
+<tr>
+<td>4</td>
+<td>Undocumented Hacker News Features</td>
+<td>238 / 68</td>
+<td><a href="https://news.ycombinator.com/item?id=51022690" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=51022690</a></td>
+</tr>
+<tr>
+<td>5</td>
+<td>Claude 5.6 kills guaranteed JSON outputs and bills you when it fails</td>
+<td>139 / 51</td>
+<td><a href="https://news.ycombinator.com/item?id=51022703" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=51022703</a></td>
+</tr>
+<tr>
+<td>6</td>
+<td>Show HN: Inferrax – Rust + Metal 4.1 LLM engine, 95B MoE in 23 GiB</td>
+<td>84 / 13</td>
+<td><a href="https://github.com/erfanzar/inferrex" target="_blank" rel="noopener">https://github.com/erfanzar/inferrex</a></td>
+</tr>
+<tr>
+<td>7</td>
+<td>GLM-5.4 Weights Released</td>
+<td>75 / 13</td>
+<td><a href="https://huggingface.co/zai-org/GLM-5.4" target="_blank" rel="noopener">https://huggingface.co/zai-org/GLM-5.4</a></td>
+</tr>
+<tr>
+<td>8</td>
+<td>Making sense of Anthropic's crypto dump</td>
+<td>50 / 12</td>
+<td><a href="https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/" target="_blank" rel="noopener">https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/</a></td>
+</tr>
+<tr>
+<td>9</td>
+<td>The UK Web Archive: behind the scenes</td>
+<td>46 / 2</td>
+<td><a href="https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes" target="_blank" rel="noopener">https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes</a></td>
+</tr>
+<tr>
+<td>10</td>
+<td>Companies Race to Make Their Cochlear Implants Invisible</td>
+<td>39 / 15</td>
+<td><a href="https://spectrum.ieee.org/fully-implantable-cochlear-implant-device" target="_blank" rel="noopener">https://spectrum.ieee.org/fully-implantable-cochlear-implant-device</a></td>
+</tr>
+<tr>
+<td>11</td>
+<td>Is Technological Stagnation Behind Construction's Poor Productivity?</td>
+<td>23 / 22</td>
+<td><a href="https://www.construction-physics.com/p/is-technological-stagnation-behind" target="_blank" rel="noopener">https://www.construction-physics.com/p/is-technological-stagnation-behind</a></td>
+</tr>
+<tr>
+<td>12</td>
+<td>What Claude 3D Builds produces</td>
+<td>15 / 8</td>
+<td><a href="https://compilecad.com/claude-3d-builds" target="_blank" rel="noopener">https://compilecad.com/claude-3d-builds</a></td>
+</tr>
+</tbody>
+</table></div>
+<h2>Product Hunt（10 条）</h2>
+<ol>
+<li>Suno Studio 2.1 — <a href="https://www.producthunt.com/products/suno" target="_blank" rel="noopener">https://www.producthunt.com/products/suno</a></li>
+<li>Shell — <a href="https://www.producthunt.com/products/shopify" target="_blank" rel="noopener">https://www.producthunt.com/products/shopify</a></li>
+<li>Tidy Pane — <a href="https://www.producthunt.com/products/tidy-pane" target="_blank" rel="noopener">https://www.producthunt.com/products/tidy-pane</a></li>
+<li>Eleven Lipsync — <a href="https://www.producthunt.com/products/elevenlabs" target="_blank" rel="noopener">https://www.producthunt.com/products/elevenlabs</a></li>
+<li>Muse Network by Meta — <a href="https://www.producthunt.com/products/muse-by-meta" target="_blank" rel="noopener">https://www.producthunt.com/products/muse-by-meta</a></li>
+<li>Mistral 5 — <a href="https://www.producthunt.com/products/mistral-7b" target="_blank" rel="noopener">https://www.producthunt.com/products/mistral-7b</a></li>
+<li>GentleMail — <a href="https://www.producthunt.com/products/gentlemail" target="_blank" rel="noopener">https://www.producthunt.com/products/gentlemail</a></li>
+<li>Perplexity Search API — <a href="https://www.producthunt.com/products/perplexity-ai" target="_blank" rel="noopener">https://www.producthunt.com/products/perplexity-ai</a></li>
+<li>TraceX — <a href="https://www.producthunt.com/products/tracex" target="_blank" rel="noopener">https://www.producthunt.com/products/tracex</a></li>
+<li>Tabfall — <a href="https://www.producthunt.com/products/tabfall" target="_blank" rel="noopener">https://www.producthunt.com/products/tabfall</a></li>
+</ol>
+<h2>点评</h2>
+<ul>
+<li><strong>Claude 5.6 取消"保证 JSON 输出"并且失败还要计费（139/51）</strong> —— 对验收工作是一次直接冲击：<strong>结构化输出保证一旦取消，"用 schema 卡住 agent 输出"这个测试就失效了</strong>。附件1 里"结果可解析、字段完整"这类验收项以后要写明"失败重试不计入额度"。</li>
+<li><strong>Tell HN: Claude Is Stopping My Everything（1041/402）+ Ask HN: AI Safety/Guardrails 会带我们去反乌托邦吗（320/223）</strong> —— 第七天，话题从"离开"变成"被拦住干的活"。</li>
+<li><strong>Kimi 3.2 Flash（314）+ GLM-5.4 权重发布（75）+ Mistral 5 上 PH（6 位）</strong> —— 开源/开放权重同一天三家齐发，替代面变宽。</li>
+<li><strong>Perplexity Search API（PH）</strong> —— 为 agent 重建的搜索，100B+ 文档。信诺"线索采集"，可用来对比现成方案。</li>
+<li><strong>TraceX（PH）—— 录个 bug，直接给根因和修复</strong> —— 直击"验收时开发方说修好了但你没法复现"。</li>
+<li><strong>GentleMail（PH）</strong> —— Cloudflare 账号上的开源邮件平台：跟"供应商锁定"反着来的例子。</li>
+<li><strong>Show HN: Inferrax（84）</strong> —— Rust + Metal 本地跑 95B MoE 在 23 GiB 显存，Mac 本地推理这条线越来越实。</li>
+</ul><div class="pager"><a class="l" href="2026-12-23.html">← 2026-12-23</a></div></article>
+<footer>自动生成 · 2026-12-23</footer>
+</div>
+</body></html>
