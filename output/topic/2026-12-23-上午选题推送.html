@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>1223 上午选题推送</title>
+<meta name="color-scheme" content="light dark">
+<style>
+:root{--bg:#fafaf9;--fg:#1c1917;--muted:#78716c;--line:#e7e5e4;--card:#fff;--accent:#2563eb;--accent-soft:#eff6ff}
+@media(prefers-color-scheme:dark){:root{--bg:#0c0a09;--fg:#e7e5e4;--muted:#a8a29e;--line:#292524;--card:#1c1917;--accent:#60a5fa;--accent-soft:#172554}}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--fg);font:16px/1.75 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;-webkit-text-size-adjust:100%}
+.wrap{max-width:760px;margin:0 auto;padding:0 18px}
+header{padding:22px 0 14px;border-bottom:1px solid var(--line);margin-bottom:26px}
+header a{color:var(--fg);text-decoration:none;font-weight:700;font-size:18px;letter-spacing:-.01em}
+nav.sub{margin-top:8px;display:flex;gap:14px;flex-wrap:wrap;font-size:13px}
+nav.sub a{color:var(--muted);text-decoration:none;padding:3px 9px;border-radius:999px}
+nav.sub a.on{background:var(--accent-soft);color:var(--accent);font-weight:600}
+article{padding-bottom:60px}
+article h1{font-size:26px;line-height:1.35;margin:6px 0 4px;letter-spacing:-.02em}
+.meta{color:var(--muted);font-size:13px;margin-bottom:24px}
+article h2{font-size:19px;margin:34px 0 14px;padding-bottom:8px;border-bottom:1px solid var(--line);letter-spacing:-.01em}
+article h3{font-size:16px;margin:24px 0 10px}
+article p{margin:12px 0}
+article a{color:var(--accent);text-decoration:none;word-break:break-all}
+article a:hover{text-decoration:underline}
+article ul,article ol{margin:12px 0 12px 22px}
+article li{margin:6px 0}
+article blockquote{border-left:3px solid var(--accent);background:var(--card);padding:10px 14px;margin:16px 0;color:var(--muted);font-size:14px;border-radius:0 6px 6px 0}
+article code{background:var(--card);border:1px solid var(--line);padding:1px 5px;border-radius:4px;font-size:13px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+article pre{background:var(--card);border:1px solid var(--line);padding:14px;border-radius:8px;overflow-x:auto;margin:16px 0;font-size:13px}
+article pre code{border:0;padding:0;background:none}
+.tw{overflow-x:auto;margin:16px 0;-webkit-overflow-scrolling:touch}
+article table{border-collapse:collapse;width:100%;font-size:14px;min-width:420px}
+article th,article td{border:1px solid var(--line);padding:8px 11px;text-align:left;vertical-align:top}
+article th{background:var(--card);font-weight:600}
+article hr{border:0;border-top:1px solid var(--line);margin:28px 0}
+article img{max-width:100%;height:auto;border-radius:8px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin:36px 0 0;padding-top:20px;border-top:1px solid var(--line);font-size:14px}
+.pager a{color:var(--accent);text-decoration:none;max-width:48%}
+.pager .r{text-align:right;margin-left:auto}
+.card{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:15px 17px;margin:11px 0;text-decoration:none;color:var(--fg);transition:.15s}
+.card:hover{border-color:var(--accent);transform:translateY(-1px)}
+.card .d{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.card .t{font-weight:600;margin:5px 0 3px;font-size:15px;line-height:1.5}
+.card .p{font-size:13px;color:var(--muted);line-height:1.6;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.hub h1{font-size:24px;margin-bottom:8px}
+.hubgrid{display:grid;gap:14px;margin:22px 0}
+.hubcard{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;text-decoration:none;color:var(--fg);display:block;transition:.15s}
+.hubcard:hover{border-color:var(--accent)}
+.hubcard .ic{font-size:24px}
+.hubcard .n{font-weight:700;margin:9px 0 5px;font-size:17px}
+.hubcard .s{color:var(--muted);font-size:13px;line-height:1.6}
+.hubcard .c{margin-top:11px;font-size:12px;color:var(--accent);font-weight:600}
+#q{width:100%;padding:11px 15px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--fg);font-size:15px;margin:16px 0;outline:none}
+#q:focus{border-color:var(--accent)}
+footer{color:var(--muted);font-size:12px;text-align:center;padding:34px 0 40px;border-top:1px solid var(--line);margin-top:40px}
+</style>
+</head><body class="">
+<div class="wrap">
+<header>
+<a href="../index.html">📚 Snape 的内容站</a>
+<nav class="sub"><a href="/index.html">全部</a><a class="" href="/dev/index.html">🧰 每日独立开发精选</a><a class="on" href="/topic/index.html">✍️ 选题日报</a></nav>
+</header>
+<article><div class="meta">2026-12-23</div><h1>1223 上午选题推送</h1>
+<blockquote>
+<p>生成时间：2026-12-23 10:00 (Asia/Shanghai)<br />
+执行模式：<strong>上午精选（不新增采集，只做取舍）</strong><br />
+审核标准：热度 30% + 独特角度 40% + 国内关注 30%<br />
+依据：承接 1222 上午 / 1222 晚间；库存 <code>01-待深化选题</code> 49 条（冻结中）</p>
+</blockquote>
+<hr />
+<h2>一、出稿对账（10:00 实核）</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>项</th>
+<th>事实</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>公众号/待发布/</code> 最新</td>
+<td><code>0925-AI入侵澳医保.md</code>，第 <strong>89 天</strong></td>
+</tr>
+<tr>
+<td><code>小红书/草稿/</code> 最新</td>
+<td><code>2026-12-22-4条正式触达0条送达.md</code>（12/22 22:00）——<strong>昨晚落了新稿</strong></td>
+</tr>
+<tr>
+<td><code>Twitter/草稿/</code> 最新</td>
+<td><code>2026-12-22-4条正式触达0条送达.md</code>（12/22 22:00）——<strong>同步落稿</strong></td>
+</tr>
+<tr>
+<td><code>小红书/草稿/covers/</code> 最新</td>
+<td>仍是 <code>2026-12-16-sigkill.png</code>（12-17 / 18 / 19 / 21 / <strong>22</strong> 全无封面）</td>
+</tr>
+<tr>
+<td><code>07-会话素材/每日素材包/</code></td>
+<td>停在 <code>2026-12-22.md</code>（12.5 KB / 8 条候选）——<strong>12-23 素材包尚未生成</strong></td>
+</tr>
+<tr>
+<td><code>02-创作中选题</code></td>
+<td>空</td>
+</tr>
+<tr>
+<td><code>01-待深化选题</code></td>
+<td>49 条（冻结中）</td>
+</tr>
+<tr>
+<td><strong>12-22 22:00 → 12-23 09:00 内容成品改动</strong></td>
+<td><strong>2 个新稿</strong>（小红书 + Twitter 各一篇）</td>
+</tr>
+<tr>
+<td>12-16 那篇（SIGKILL）</td>
+<td><strong>未发，第 11 天</strong>（封面现成）</td>
+</tr>
+<tr>
+<td>12-17 那篇（跑不满20条）</td>
+<td><strong>未发，第 10 天</strong></td>
+</tr>
+<tr>
+<td>12-18 那篇（并行）</td>
+<td><strong>未发，第 8 天</strong></td>
+</tr>
+<tr>
+<td>12-19 那篇（789→757）</td>
+<td><strong>未发，第 6 天</strong></td>
+</tr>
+<tr>
+<td>12-21 那篇（11.6% vs 77%）</td>
+<td><strong>未发，第 2 天</strong></td>
+</tr>
+<tr>
+<td>12-22 那篇（4条触达0条送达）</td>
+<td><strong>新稿，未发，第 1 天</strong></td>
+</tr>
+<tr>
+<td>埃及那篇（1221 晚间候选 1）</td>
+<td><strong>仍未写</strong></td>
+</tr>
+<tr>
+<td>黎曼 93 分纸稿</td>
+<td>仍不存在（已卡 <strong>16</strong> 天）</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<p><strong>第 39 天。昨晚 22:00 又落了一篇新稿——但草稿堆到 6 篇，仍未发出一篇。</strong></p>
+<p>好消息：素材→成稿的链路是通的（12-21、12-22 连续两晚都有产出）。<br />
+坏消息还是那一句：<strong>写得出，发不出。</strong></p>
+</blockquote>
+<hr />
+<h2>二、昨晚推送讲了什么（一句话回看）</h2>
+<p>《1222 晚间》推荐了 <strong>选题 1（499.9 秒里 242 秒在等模型）</strong>，但<strong>实际落盘的是备选 4</strong>《4条「正式触达」，0条送达》：<br />
+- 小红书《4条「正式触达」，0条送达》+ Twitter（单条 + 6 条 Thread）<br />
+- 核心：<code>outreach_message</code> 4 条记录、0 条成功送达（2 条发送失败 / 1 条 131026 / 1 条只有提交）；<strong>提交 ≠ 送达</strong>，状态以回执为准<br />
+- <strong>备选未写</strong>：<strong>499.9 秒那篇（分 28，首推）还没落字</strong>、<strong>上限 20→1000 套娃（分 26）没写</strong></p>
+<blockquote>
+<p>也就是说：昨晚选的是"最省时"那条，<strong>首推和次选都还躺着</strong>。</p>
+</blockquote>
+<hr />
+<h2>三、今天三件事，按成本从低到高</h2>
+<h3>1. 发 12-22 那篇（3 分钟，不用写字）⚠️ 今天唯一必做项</h3>
+<p>昨晚刚落的稿，短、标签齐 → 直接粘贴发布：</p>
+<pre><code>打开 03-内容成品/小红书/草稿/2026-12-22-4条正式触达0条送达.md
+→ 标题选第 1 个「4条「正式触达」，0条送达」
+→ 正文齐、标签齐（#outreach #WhatsApp #agent #自动化 #工程实践 #数据质量）→ 粘贴发布
+
+Twitter 同样：03-内容成品/Twitter/草稿/2026-12-22-4条正式触达0条送达.md（单条 + 6 条 Thread）
+</code></pre>
+<p>⚠️ 这篇<strong>也没有封面</strong>。回「补封面」，我把 12-17/18/19/21/22 五张一次补齐。</p>
+<h3>2. 把 12-16 那篇发了（最久，第 11 天；封面现成）</h3>
+<p><code>03-内容成品/小红书/草稿/2026-12-16-我把采集进程直接杀了.md</code> + <code>covers/2026-12-16-sigkill.png</code> —— 11 天，0 操作。</p>
+<h3>3. 可选：把昨的首推补上——499.9 秒那篇（分 28，没写）</h3>
+<p>一句话：<strong>一个任务跑 499.9 秒，Worker 真干活 258 秒（discover 57.6 + read 200.6），另外 242 秒（48%）全在模型回合之间的空档里</strong>；最狠一个空档是 resolve→assess 93.7 秒；模型调用 58 次、6.68M tokens。<br />
+- 角度：<strong>慢不在算，在交接</strong>；性能优化先别改代码，先把 500 秒切开<br />
+- 标题备选：① 一个任务跑了 500 秒，242 秒在等模型 ② 48% 的时间不在干活：瓶颈在交接 ③ 我把 500 秒切开，发现一半是空档<br />
+- 状态：⭐ 昨晚首推、<strong>仍未写</strong>。今天想写就回「写 1」</p>
+<hr />
+<h2>四、一句话</h2>
+<p>昨晚又落了一篇：<strong>4 条「正式触达」，0 条送达</strong>——但草稿已经 6 篇，一篇未发。<br />
+今天<strong>不用写字</strong>——打开 12-22 那篇 → 标题选第 1 个 → 复制粘贴发布；顺手把 12-16 那篇也发了（封面现成，第 11 天）。<br />
+昨晚的首推（499.9 秒 · 242 秒在等）还躺着，要写就回「写 1」。</p>
+<ul>
+<li>要发 → 现在去做，我不打扰</li>
+<li>要封面 → 回「补封面」，我补 12-17 / 18 / 19 / 21 / 22 五张</li>
+<li>要写 → 回「写 1」，我出 499.9 秒那篇</li>
+<li>要撤黎曼 → 回「撤」，明早换库存 96 分的「孩子保护法案」</li>
+</ul><div class="pager"><a class="l" href="2026-12-22-晚间选题推送.html">← 2026-12-22 晚间选题推送</a><a class="r" href="2026-20-26-10-09-ClaudeHaiku5.5降价90%与低价层军备.html">2026-20-26 10-09-ClaudeHaiku5.5降价90%与低价层军备 →</a></div></article>
+<footer>自动生成 · 2026-12-23</footer>
+</div>
+</body></html>
