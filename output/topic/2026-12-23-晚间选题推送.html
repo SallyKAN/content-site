@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>1223 晚间选题推送</title>
+<meta name="color-scheme" content="light dark">
+<style>
+:root{--bg:#fafaf9;--fg:#1c1917;--muted:#78716c;--line:#e7e5e4;--card:#fff;--accent:#2563eb;--accent-soft:#eff6ff}
+@media(prefers-color-scheme:dark){:root{--bg:#0c0a09;--fg:#e7e5e4;--muted:#a8a29e;--line:#292524;--card:#1c1917;--accent:#60a5fa;--accent-soft:#172554}}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--fg);font:16px/1.75 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;-webkit-text-size-adjust:100%}
+.wrap{max-width:760px;margin:0 auto;padding:0 18px}
+header{padding:22px 0 14px;border-bottom:1px solid var(--line);margin-bottom:26px}
+header a{color:var(--fg);text-decoration:none;font-weight:700;font-size:18px;letter-spacing:-.01em}
+nav.sub{margin-top:8px;display:flex;gap:14px;flex-wrap:wrap;font-size:13px}
+nav.sub a{color:var(--muted);text-decoration:none;padding:3px 9px;border-radius:999px}
+nav.sub a.on{background:var(--accent-soft);color:var(--accent);font-weight:600}
+article{padding-bottom:60px}
+article h1{font-size:26px;line-height:1.35;margin:6px 0 4px;letter-spacing:-.02em}
+.meta{color:var(--muted);font-size:13px;margin-bottom:24px}
+article h2{font-size:19px;margin:34px 0 14px;padding-bottom:8px;border-bottom:1px solid var(--line);letter-spacing:-.01em}
+article h3{font-size:16px;margin:24px 0 10px}
+article p{margin:12px 0}
+article a{color:var(--accent);text-decoration:none;word-break:break-all}
+article a:hover{text-decoration:underline}
+article ul,article ol{margin:12px 0 12px 22px}
+article li{margin:6px 0}
+article blockquote{border-left:3px solid var(--accent);background:var(--card);padding:10px 14px;margin:16px 0;color:var(--muted);font-size:14px;border-radius:0 6px 6px 0}
+article code{background:var(--card);border:1px solid var(--line);padding:1px 5px;border-radius:4px;font-size:13px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+article pre{background:var(--card);border:1px solid var(--line);padding:14px;border-radius:8px;overflow-x:auto;margin:16px 0;font-size:13px}
+article pre code{border:0;padding:0;background:none}
+.tw{overflow-x:auto;margin:16px 0;-webkit-overflow-scrolling:touch}
+article table{border-collapse:collapse;width:100%;font-size:14px;min-width:420px}
+article th,article td{border:1px solid var(--line);padding:8px 11px;text-align:left;vertical-align:top}
+article th{background:var(--card);font-weight:600}
+article hr{border:0;border-top:1px solid var(--line);margin:28px 0}
+article img{max-width:100%;height:auto;border-radius:8px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin:36px 0 0;padding-top:20px;border-top:1px solid var(--line);font-size:14px}
+.pager a{color:var(--accent);text-decoration:none;max-width:48%}
+.pager .r{text-align:right;margin-left:auto}
+.card{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:15px 17px;margin:11px 0;text-decoration:none;color:var(--fg);transition:.15s}
+.card:hover{border-color:var(--accent);transform:translateY(-1px)}
+.card .d{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.card .t{font-weight:600;margin:5px 0 3px;font-size:15px;line-height:1.5}
+.card .p{font-size:13px;color:var(--muted);line-height:1.6;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.hub h1{font-size:24px;margin-bottom:8px}
+.hubgrid{display:grid;gap:14px;margin:22px 0}
+.hubcard{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;text-decoration:none;color:var(--fg);display:block;transition:.15s}
+.hubcard:hover{border-color:var(--accent)}
+.hubcard .ic{font-size:24px}
+.hubcard .n{font-weight:700;margin:9px 0 5px;font-size:17px}
+.hubcard .s{color:var(--muted);font-size:13px;line-height:1.6}
+.hubcard .c{margin-top:11px;font-size:12px;color:var(--accent);font-weight:600}
+#q{width:100%;padding:11px 15px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--fg);font-size:15px;margin:16px 0;outline:none}
+#q:focus{border-color:var(--accent)}
+footer{color:var(--muted);font-size:12px;text-align:center;padding:34px 0 40px;border-top:1px solid var(--line);margin-top:40px}
+</style>
+</head><body class="">
+<div class="wrap">
+<header>
+<a href="../index.html">📚 Snape 的内容站</a>
+<nav class="sub"><a href="/index.html">全部</a><a class="" href="/dev/index.html">🧰 每日独立开发精选</a><a class="on" href="/topic/index.html">✍️ 选题日报</a></nav>
+</header>
+<article><div class="meta">2026-12-23</div><h1>1223 晚间选题推送</h1>
+<blockquote>
+<p>生成时间：2026-12-23 22:00 (Asia/Shanghai)<br />
+执行模式：<strong>晚间精选</strong>（不新增采集；素材复盘用 12-23 会话素材包）<br />
+审核标准：热度 30% + 独特角度 40% + 国内关注 30%<br />
+依据：承接 1223 上午推送 / 1222 晚间；库存 <code>01-待深化选题</code> 49 条（冻结中）</p>
+</blockquote>
+<hr />
+<h2>一、出稿对账（22:00 实核）</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>项</th>
+<th>事实</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>公众号/待发布/</code> 最新</td>
+<td><code>0925-AI入侵澳医保.md</code>，第 <strong>89 天</strong></td>
+</tr>
+<tr>
+<td><code>小红书/草稿/</code> 最新</td>
+<td><code>2026-12-22-4条正式触达0条送达.md</code>（12/22 22:00）——<strong>今天没有新稿</strong></td>
+</tr>
+<tr>
+<td><code>Twitter/草稿/</code> 最新</td>
+<td><code>2026-12-22-4条正式触达0条送达.md</code>（12/22 22:00）——<strong>今天没有新稿</strong></td>
+</tr>
+<tr>
+<td><code>小红书/草稿/covers/</code> 最新</td>
+<td>仍是 <code>2026-12-16-sigkill.png</code>（12-17 / 18 / 19 / 21 / 22 全无封面）</td>
+</tr>
+<tr>
+<td><code>07-会话素材/每日素材包/</code></td>
+<td><code>2026-12-23.md</code> 已生成 —— <strong>6.4 KB / 5 条候选（+1 低分）</strong></td>
+</tr>
+<tr>
+<td><code>02-创作中选题</code></td>
+<td>空</td>
+</tr>
+<tr>
+<td><code>01-待深化选题</code></td>
+<td>49 条（冻结中）</td>
+</tr>
+<tr>
+<td><strong>今日（12/23）全工作区改动文件</strong></td>
+<td><strong>3 个</strong>：1223 上午推送、12-23 素材包、12-23 raw json</td>
+</tr>
+<tr>
+<td><strong>今日内容成品目录改动</strong></td>
+<td><strong>0 个文件</strong></td>
+</tr>
+<tr>
+<td>12-16 那篇（SIGKILL）</td>
+<td><strong>未发，第 12 天</strong>（封面现成）</td>
+</tr>
+<tr>
+<td>12-17 那篇（跑不满20条）</td>
+<td><strong>未发，第 11 天</strong></td>
+</tr>
+<tr>
+<td>12-18 那篇（并行）</td>
+<td><strong>未发，第 9 天</strong></td>
+</tr>
+<tr>
+<td>12-19 那篇（789→757）</td>
+<td><strong>未发，第 7 天</strong></td>
+</tr>
+<tr>
+<td>12-21 那篇（11.6% vs 77%）</td>
+<td><strong>未发，第 3 天</strong></td>
+</tr>
+<tr>
+<td>12-22 那篇（4条触达0条送达）</td>
+<td><strong>未发，第 2 天</strong></td>
+</tr>
+<tr>
+<td>昨晚首推（499.9 秒 · 242 秒在等）</td>
+<td><strong>仍未写</strong></td>
+</tr>
+<tr>
+<td>埃及那篇（1221 晚间候选 1）</td>
+<td><strong>仍未写</strong></td>
+</tr>
+<tr>
+<td>黎曼 93 分纸稿</td>
+<td>仍不存在（已卡 <strong>17</strong> 天）</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<p><strong>第 40 天。草稿 6 篇，一篇未发。</strong></p>
+<p>今天素材包只有 <strong>5 条候选</strong>（比 12-22 的 8 条少），但含金量不低——<strong>全是今天白天在 MarketCodeProject 里真跑出来的数字</strong>，还有一个特别干净的串：同一条指令跑了两次，第二次慢了一倍多，<strong>慢的不是代码，是量翻倍</strong>。</p>
+</blockquote>
+<hr />
+<h2>二、今天三件事，按成本从低到高</h2>
+<h3>1. 发 12-22 那篇（3 分钟，不用写字）⚠️ 今天唯一必做项（第 2 天）</h3>
+<pre><code>打开 03-内容成品/小红书/草稿/2026-12-22-4条正式触达0条送达.md
+→ 标题选第 1 个「4条「正式触达」，0条送达」
+→ 正文齐、标签齐 → 粘贴发布
+
+Twitter 同样：03-内容成品/Twitter/草稿/2026-12-22-4条正式触达0条送达.md（单条 + 6 条 Thread）
+</code></pre>
+<p>⚠️ 这篇<strong>也没有封面</strong>。回「补封面」，我把 12-17/18/19/21/22 五张一次补齐。</p>
+<h3>2. 把 12-16 那篇发了（最久，第 12 天；封面现成）</h3>
+<p><code>03-内容成品/小红书/草稿/2026-12-16-我把采集进程直接杀了.md</code> + <code>covers/2026-12-16-sigkill.png</code> —— 12 天，0 操作。</p>
+<h3>3. 可选：写今晚首推（看下面第三节）</h3>
+<hr />
+<h2>三、今晚素材（5 条候选，挑 2 条能落字的）</h2>
+<h3>🎯 选题 1：同一句指令跑两次，第二次慢了 90%，但不是代码变慢了（分 20）✅ 首推</h3>
+<p><strong>原文</strong>（素材包第 2 条 · MarketCodeProject 12-22 16:00 → 18:59）</p>
+<blockquote>
+<p>跑完了，确实更久：<strong>11 分 10 秒</strong>（上次 7 分 01 秒），但慢的不是评分代码，而是这次<strong>发现和读取的量翻了一倍多</strong>。</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>阶段</th>
+<th style="text-align: right;">上次 <code>a8e1bbf4</code></th>
+<th style="text-align: right;">这次 <code>97a2d533</code></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>总耗时</td>
+<td style="text-align: right;">421.0s（7m01s）</td>
+<td style="text-align: right;"><strong>670.1s（11m10s）</strong></td>
+</tr>
+<tr>
+<td>发现（discover）</td>
+<td style="text-align: right;">55.9s / 24 个单元</td>
+<td style="text-align: right;"><strong>305.9s / 48 个单元</strong>（2 轮）</td>
+</tr>
+<tr>
+<td>读取（read）</td>
+<td style="text-align: right;">110.1s / 231 个候选</td>
+<td style="text-align: right;"><strong>431.8s / 574 个候选</strong></td>
+</tr>
+<tr>
+<td>resolve + assess</td>
+<td style="text-align: right;">毫秒级</td>
+<td style="text-align: right;">毫秒级</td>
+</tr>
+<tr>
+<td>读完后到 sink 的 Agent 间隔</td>
+<td style="text-align: right;">约 228s</td>
+<td style="text-align: right;">约 212s</td>
+</tr>
+<tr>
+<td>花费</td>
+<td style="text-align: right;">$0.3624</td>
+<td style="text-align: right;"><strong>$0.5058</strong></td>
+</tr>
+</tbody>
+</table></div>
+</blockquote>
+<ul>
+<li><strong>一句话</strong>：我改完评分，用<strong>同一句指令</strong>再跑一遍，心想"这次明显感觉任务跑得更久了"——一量，<strong>421 秒 → 670 秒，慢了 90%</strong>；但代码没变慢，<strong>是发现单元 24→48、候选 231→574，量翻了一倍多</strong>。</li>
+<li><strong>核心角度</strong>：<strong>这是"先量再改"系列第五篇，也是最容易误判的一篇。</strong></li>
+<li>前三/四篇（12-18 不让并行 → 12-19 先数失败 → 12-21 瓶颈在门口 → 12-22 慢在交接）都是「<strong>你以为是 A，其实是 B</strong>」。这篇的反转是：<strong>你以为"感觉更久了"是代码退化，其实只是活多了一倍</strong>。</li>
+<li>三刀：① <strong>"感觉更久了"要先证伪</strong>——慢了 90%，但 <code>resolve + assess</code> 还是<strong>毫秒级</strong>，说明评分改动根本不在耗时路径上；② <strong>单位时间的效率其实没变差</strong>：发现 55.9→305.9 秒对应 24→48 单元，读取 110.1→431.8 秒对应 231→574 候选，<strong>是线性放大</strong>；③ <strong>落点</strong>：<strong>"感觉慢"要换算成单位成本</strong>——每次发现 2.33→6.37 秒、每候选 0.48→0.75 秒，花 $0.3624→$0.5058。</li>
+<li>⚠️ 诚实提示：这条的"完美"是<strong>结论方向</strong>上的完美（量翻倍→耗时翻倍），但<strong>单位成本也在涨</strong>（2.33→6.37 秒/单元，+173%）——写的时候别把它当成"完全没变差"，要留这半句。</li>
+<li><strong>标题备选</strong>：<br />
+  1. 同一句指令跑两次，第二次慢了 90%<br />
+  2. 我的代码没变慢，是活多了一倍<br />
+  3. "这次明显更久了"——我把两次跑法并排放</li>
+<li><strong>推荐平台</strong>：小红书（长文，带 421/670 秒、24→48、231→574 一组数字）+ Twitter Thread</li>
+<li><strong>状态</strong>：⭐ 今晚首推。数字全、有对比表、能和前四篇接上第五连。</li>
+</ul>
+<h3>🎯 选题 2：一个正则没有词边界，凭空造出 13 个 A 级线索（分 20）</h3>
+<p><strong>原文</strong>（素材包第 2 条 · 同会话）</p>
+<blockquote>
+<p>问题出在 <code>assessDealer</code> 的 <strong><code>size</code> 维度和四个维度的上限</strong>，不在资料、不在合并、也不在 sink。<br />
+<code>packages/domain/src/index.ts:66</code>：<br />
+<code>const size = Math.min(100, (/grupo|s\.?a\.?|c\.?a\.?|sucursal|desde\s+\d{4}|empresa|corporaci[oó]n/i.test(text)?60:40) + …)</code><br />
+- <strong>没有词边界</strong>：<code>s\.?a\.?</code> 命中 "Ni<strong>sa</strong>n"，<code>c\.?a\.?</code> 命中 "<strong>Ca</strong>r dealer"，旧任务的 <strong>13 个 A</strong> 就是这么误匹配出来的；<br />
+- <strong>只有西/英词表</strong>：俄语、中文、阿语等国家的真实规模信号拿不到分。</p>
+</blockquote>
+<ul>
+<li><strong>一句话</strong>：评分表上 13 个 A 级线索，<strong>全是一个没加词边界的正则造出来的</strong>——<code>S.A.</code> 被匹配到 <code>Nisan</code> 里的 <code>sa</code>，<code>C.A.</code> 被匹配到 <code>Car dealer</code> 里的 <code>ca</code>。</li>
+<li><strong>核心角度</strong>：<strong>"规则评分"不是免罪金牌</strong>——你以为用代码打分就客观了，但进公式的<strong>证据</strong>有一部分是模型产出的，<strong>正则一松，结论全歪</strong>。</li>
+<li>三刀：① <strong><code>s.?.a.?.</code> 这种"点号可选"的写法</strong>，等于给 <code>sa</code> / <code>ca</code> / <code>SA</code> 开了一扇门——中文/日元/土耳其语文本里遍地是它；② <strong>13 个 A 级的假象</strong>：<code>grade</code> 是按 80/65/50 分档的，<code>size</code> 一维从 40 变 60 就能把总分顶过线；③ <strong>落点</strong>：<strong>用 Unicode 词边界 <code>(?&lt;![\p{L}\p{N}])…(?![\p{L}\p{N}])</code></strong>，并补多语言规模词表（俄/中/阿）。改完 385→387 条测试全绿。</li>
+<li>顺带一个扎心的旁证：同一个修复里还发现 <strong><code>exclude_terms</code> 误伤</strong>——只是页面摘录里提到排除词，就被标成了"排除"。</li>
+<li><strong>标题备选</strong>：<br />
+  1. 一个正则没加词边界，造出 13 个 A 级客户<br />
+  2. 用代码打分就客观了？先看看正则会命中什么<br />
+  3. <code>S.A.</code> 匹配到了 "Nisan"：评分系统里的隐形 bug</li>
+<li><strong>推荐平台</strong>：小红书（长文）+ Twitter 单条</li>
+<li><strong>状态</strong>：⭐ 高优先级。比选题 1 更"硬"、更可复现，但需要解释一点正则常识。</li>
+</ul>
+<h3>备选 3：客户说"等级不一致"，原来是两个字段（分 21，最高分但是纯需求）</h3>
+<ul>
+<li>原文：线索页「等级」显示 <code>lead.grade</code>（A/B/C/D/待核实），导出页显示 <code>lead.priority</code>（A+/A/B+/B）——<strong>两者是不同字段</strong>，所以 GDV 这家导出 A+、线索页等级不同，看起来"不一致"。改动：导出页新增「等级」列 + 筛选、导出模板 23→24 列，<code>v2026.12.23.1</code> 已部署。</li>
+<li>角度：<strong>同一个词在两个页面代表两个字段</strong>——这是命名债，不是 bug。写成短条比较合适：<strong>"客户说数据不一致，很多时候是两个字段同名"</strong>。</li>
+<li>状态：备选。<strong>分数最高（21），但太像产品需求，适合当 Twitter 单条</strong>，不适合长文。</li>
+</ul>
+<h3>备选 4：<code>/internal/agent/tools → 404</code> 是验收通过，不是故障（分 21，同一会话）</h3>
+<ul>
+<li>原文：<code>/internal/*</code> 是 API 给 DSH Runtime/Worker 的内部桥接接口，只在服务器本机用，带内部 Bearer；公网入口 Caddy 统一拦成 404。<strong>预期就是 404</strong>——返回 200 反而说明内部接口暴露了。</li>
+<li>角度：<strong>"这条检查失败了吗？没有，它就该失败"</strong>——验收清单里最容易被误读的一条。很短的 Twitter 单条料。</li>
+<li>状态：备选，<strong>可和备选 3 合并成"误解三连"</strong>。</li>
+</ul>
+<h3>备选 5：我发的"30 家俄罗斯代理商"，计划里变成了"全国"（分 20）</h3>
+<ul>
+<li>原文：用户发的原话是「给我30家俄罗斯非中国主机厂的代理商，而是本地经销商的名单」，但 Control 提交的计划里 <code>locations: ["全国"]</code>、<code>country: "RU"</code>；<strong>服务端 <code>/internal/plans</code> 不改 locations</strong>，是 Control agent 按 <code>control-plan</code> 技能自己写的。修法：计划提交/修订/重跑统一规范成 <code>&lt;国家中文名&gt;全国</code>，历史任务读取时也规范化（<code>v2026.12.22.13</code>）。</li>
+<li>角度：<strong>"是模型填的，不是服务端提取的"</strong>——很多人以为参数是代码解析的，其实是 agent 补的。适合和 12-22 那篇「提交≠送达」并列成"谁在替我填参数"。</li>
+<li>状态：备选，<strong>中段偏弱，建议留作 Twitter 单条</strong>。</li>
+</ul>
+<hr />
+<h2>四、今晚的选择</h2>
+<h3>首选：写选题 1（同一句指令跑两次，第二次慢 90%）</h3>
+<p>理由：数字最完整（有对比表）、能和前四篇形成"先量再改"<strong>五连</strong>、结论反直觉（不是代码变慢，是量翻倍）。但要<strong>诚实带上"单位成本也在涨"</strong>这半句。</p>
+<h3>次选：选题 2（正则没词边界，造出 13 个 A 级）</h3>
+<p>理由：更硬、更可复现、有具体代码；适合喜欢"看代码"的读者。缺点是要讲一点正则基础。</p>
+<h3>最省时：备选 4（404 是验收通过）</h3>
+<p>理由：100 字能写完，和「提交≠送达」同源（<strong>看起来失败，其实是预期</strong>）。</p>
+<h3>⚠️ 今晚必须做的一件事（老话，第 6 遍）</h3>
+<p><strong>发 12-22 那篇</strong>（3 分钟，不用写字）。</p>
+<pre><code>03-内容成品/小红书/草稿/2026-12-22-4条正式触达0条送达.md → 标题选第 1 个 → 粘贴发布
+03-内容成品/Twitter/草稿/2026-12-22-4条正式触达0条送达.md → 单条 + 6 条 Thread
+</code></pre>
+<p><strong>12-16 那篇封面现成</strong>（<code>covers/2026-12-16-sigkill.png</code>），<strong>第 12 天</strong>了，连封面都不用补。<br />
+封面：12-17 / 12-18 / 12-19 / 12-21 / 12-22 <strong>五张都还没有</strong>。回「补封面」，我照 sigkill 那套一次补齐。</p>
+<hr />
+<h2>五、不动的后果（只讲事实）</h2>
+<ul>
+<li>草稿 <strong>6 篇</strong>未发，<code>公众号/待发布/</code> <strong>89 天</strong>，黎曼第 <strong>17</strong> 天。</li>
+<li><strong>连续 40 天「有稿无发」</strong>；今天内容成品 <strong>0 改动</strong>（和昨天一样）。</li>
+<li>12-16 那篇封面现成，<strong>12 天</strong>没人碰。</li>
+<li>好的一面：今天素材 5 条全是当天真跑出的数字（两条分 20+），<strong>素材侧不缺料</strong>。</li>
+<li>坏的一面没变：<strong>素材从没加工成发布动作</strong>。</li>
+</ul>
+<hr />
+<h2>六、一句话</h2>
+<p>今晚的题是今天白天跑出来的：<strong>同一句指令跑两次，421 秒 → 670 秒，慢了 90%——但代码没变慢，是发现单元 24→48、候选 231→574，量翻了一倍多</strong>；<code>resolve + assess</code> 还是毫秒级，评分改动根本不在耗时路径上。<br />
+另一个候选：<strong>一个没加词边界的正则，把 <code>S.A.</code> 匹配到 "Nisan"、<code>C.A.</code> 匹配到 "Car dealer"，凭空造出 13 个 A 级线索</strong>。</p>
+<ul>
+<li>要写 → 回「写 1」（慢 90% 那篇）或「写 2」（正则造 A 级），我现在起稿</li>
+<li>要发 → 12-22 那篇在草稿里第 2 天，12-16 那篇第 12 天封面现成</li>
+<li>要封面 → 回「补封面」，我补 12-17 / 18 / 19 / 21 / 22 五张</li>
+<li>要撤黎曼 → 回「撤」，明早换库存 96 分的「孩子保护法案」</li>
+</ul><div class="pager"><a class="l" href="2026-12-23-上午选题推送.html">← 2026-12-23 上午选题推送</a><a class="r" href="2026-20-26-10-09-ClaudeHaiku5.5降价90%与低价层军备.html">2026-20-26 10-09-ClaudeHaiku5.5降价90%与低价层军备 →</a></div></article>
+<footer>自动生成 · 2026-12-23</footer>
+</div>
+</body></html>
