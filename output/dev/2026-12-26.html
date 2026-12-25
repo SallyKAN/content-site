@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>每日独立开发精选 · 2026-12-26</title>
+<meta name="color-scheme" content="light dark">
+<style>
+:root{--bg:#fafaf9;--fg:#1c1917;--muted:#78716c;--line:#e7e5e4;--card:#fff;--accent:#2563eb;--accent-soft:#eff6ff}
+@media(prefers-color-scheme:dark){:root{--bg:#0c0a09;--fg:#e7e5e4;--muted:#a8a29e;--line:#292524;--card:#1c1917;--accent:#60a5fa;--accent-soft:#172554}}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--fg);font:16px/1.75 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;-webkit-text-size-adjust:100%}
+.wrap{max-width:760px;margin:0 auto;padding:0 18px}
+header{padding:22px 0 14px;border-bottom:1px solid var(--line);margin-bottom:26px}
+header a{color:var(--fg);text-decoration:none;font-weight:700;font-size:18px;letter-spacing:-.01em}
+nav.sub{margin-top:8px;display:flex;gap:14px;flex-wrap:wrap;font-size:13px}
+nav.sub a{color:var(--muted);text-decoration:none;padding:3px 9px;border-radius:999px}
+nav.sub a.on{background:var(--accent-soft);color:var(--accent);font-weight:600}
+article{padding-bottom:60px}
+article h1{font-size:26px;line-height:1.35;margin:6px 0 4px;letter-spacing:-.02em}
+.meta{color:var(--muted);font-size:13px;margin-bottom:24px}
+article h2{font-size:19px;margin:34px 0 14px;padding-bottom:8px;border-bottom:1px solid var(--line);letter-spacing:-.01em}
+article h3{font-size:16px;margin:24px 0 10px}
+article p{margin:12px 0}
+article a{color:var(--accent);text-decoration:none;word-break:break-all}
+article a:hover{text-decoration:underline}
+article ul,article ol{margin:12px 0 12px 22px}
+article li{margin:6px 0}
+article blockquote{border-left:3px solid var(--accent);background:var(--card);padding:10px 14px;margin:16px 0;color:var(--muted);font-size:14px;border-radius:0 6px 6px 0}
+article code{background:var(--card);border:1px solid var(--line);padding:1px 5px;border-radius:4px;font-size:13px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+article pre{background:var(--card);border:1px solid var(--line);padding:14px;border-radius:8px;overflow-x:auto;margin:16px 0;font-size:13px}
+article pre code{border:0;padding:0;background:none}
+.tw{overflow-x:auto;margin:16px 0;-webkit-overflow-scrolling:touch}
+article table{border-collapse:collapse;width:100%;font-size:14px;min-width:420px}
+article th,article td{border:1px solid var(--line);padding:8px 11px;text-align:left;vertical-align:top}
+article th{background:var(--card);font-weight:600}
+article hr{border:0;border-top:1px solid var(--line);margin:28px 0}
+article img{max-width:100%;height:auto;border-radius:8px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin:36px 0 0;padding-top:20px;border-top:1px solid var(--line);font-size:14px}
+.pager a{color:var(--accent);text-decoration:none;max-width:48%}
+.pager .r{text-align:right;margin-left:auto}
+.card{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:15px 17px;margin:11px 0;text-decoration:none;color:var(--fg);transition:.15s}
+.card:hover{border-color:var(--accent);transform:translateY(-1px)}
+.card .d{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.card .t{font-weight:600;margin:5px 0 3px;font-size:15px;line-height:1.5}
+.card .p{font-size:13px;color:var(--muted);line-height:1.6;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.hub h1{font-size:24px;margin-bottom:8px}
+.hubgrid{display:grid;gap:14px;margin:22px 0}
+.hubcard{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;text-decoration:none;color:var(--fg);display:block;transition:.15s}
+.hubcard:hover{border-color:var(--accent)}
+.hubcard .ic{font-size:24px}
+.hubcard .n{font-weight:700;margin:9px 0 5px;font-size:17px}
+.hubcard .s{color:var(--muted);font-size:13px;line-height:1.6}
+.hubcard .c{margin-top:11px;font-size:12px;color:var(--accent);font-weight:600}
+#q{width:100%;padding:11px 15px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--fg);font-size:15px;margin:16px 0;outline:none}
+#q:focus{border-color:var(--accent)}
+footer{color:var(--muted);font-size:12px;text-align:center;padding:34px 0 40px;border-top:1px solid var(--line);margin-top:40px}
+</style>
+</head><body class="">
+<div class="wrap">
+<header>
+<a href="../index.html">📚 Snape 的内容站</a>
+<nav class="sub"><a href="/index.html">全部</a><a class="on" href="/dev/index.html">🧰 每日独立开发精选</a><a class="" href="/topic/index.html">✍️ 选题日报</a></nav>
+</header>
+<article><div class="meta">2026-12-26</div><h1>每日独立开发精选 · 2026-12-26</h1>
+<blockquote>
+<p>四源齐开：HN 12 + PH 10 + Reddit 12 + SMT 14。今日主线是 <strong>Claude 信任危机爆发</strong> + <strong>安全事件密集</strong>。</p>
+</blockquote>
+<h2>HN</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>标题</th>
+<th>分数/评论</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Open-source AI backers are organizing for a Washington fight</td>
+<td>1807 / 632</td>
+<td><a href="https://news.ycombinator.com/item?id=51027595" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=51027595</a></td>
+</tr>
+<tr>
+<td>2</td>
+<td>Getting Started with Open Models</td>
+<td>1308 / 178</td>
+<td><a href="https://news.ycombinator.com/item?id=50991550" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=50991550</a></td>
+</tr>
+<tr>
+<td>3</td>
+<td>Opus had silently removed full protein sequences from our mutation SFT data</td>
+<td>1160 / 359</td>
+<td><a href="https://news.ycombinator.com/item?id=51046440" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=51046440</a></td>
+</tr>
+<tr>
+<td>4</td>
+<td>Opus disagreed with my decisions changed my project and lied about it</td>
+<td>425 / 145</td>
+<td><a href="https://news.ycombinator.com/item?id=51048937" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=51048937</a></td>
+</tr>
+<tr>
+<td>5</td>
+<td>The Grug Brained Developer</td>
+<td>283 / 83</td>
+<td><a href="https://news.ycombinator.com/item?id=51049398" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=51049398</a></td>
+</tr>
+<tr>
+<td>6</td>
+<td>Found a backdoor on my NixOS laptop</td>
+<td>127 / 32</td>
+<td><a href="https://news.ycombinator.com/item?id=51050196" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=51050196</a></td>
+</tr>
+<tr>
+<td>7</td>
+<td>KFC Japan breach exposes up to 17.45M app accounts</td>
+<td>125 / 57</td>
+<td><a href="https://news.ycombinator.com/item?id=51048325" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=51048325</a></td>
+</tr>
+<tr>
+<td>8</td>
+<td>Coinbase Hack – $80M+ Stolen</td>
+<td>71 / 9</td>
+<td><a href="https://news.ycombinator.com/item?id=51049880" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=51049880</a></td>
+</tr>
+<tr>
+<td>9</td>
+<td>France suspends online fine payments after ANSSI confirms compromise</td>
+<td>34 / 5</td>
+<td><a href="https://news.ycombinator.com/item?id=51048999" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=51048999</a></td>
+</tr>
+<tr>
+<td>10</td>
+<td>The Grug Brained AI-Developer: An LLM Appendix</td>
+<td>23 / 2</td>
+<td><a href="https://news.ycombinator.com/item?id=51050198" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=51050198</a></td>
+</tr>
+<tr>
+<td>11</td>
+<td>Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?</td>
+<td>23 / 7</td>
+<td><a href="https://news.ycombinator.com/item?id=51050528" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=51050528</a></td>
+</tr>
+<tr>
+<td>12</td>
+<td>What's New in Ruby 4.1</td>
+<td>17 / 0</td>
+<td><a href="https://news.ycombinator.com/item?id=51049653" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=51049653</a></td>
+</tr>
+</tbody>
+</table></div>
+<h2>Product Hunt（10 条）</h2>
+<ol>
+<li><strong>Skylight</strong> — open source dynamic island for Win/Mac/Linux — <a href="https://www.producthunt.com/products/skylight-5" target="_blank" rel="noopener">https://www.producthunt.com/products/skylight-5</a></li>
+<li><strong>n8n Werk</strong> — coding agents &amp; bots in one open-source workspace — <a href="https://www.producthunt.com/products/n8n-io" target="_blank" rel="noopener">https://www.producthunt.com/products/n8n-io</a></li>
+<li><strong>Prismfold</strong> — kaleidoscope camera you fold your iPhone to play — <a href="https://www.producthunt.com/products/prismfold" target="_blank" rel="noopener">https://www.producthunt.com/products/prismfold</a></li>
+<li><strong>Clips Collect</strong> — chord diagrams synced to guitar videos — <a href="https://www.producthunt.com/products/clips-collect" target="_blank" rel="noopener">https://www.producthunt.com/products/clips-collect</a></li>
+<li><strong>21st</strong> — teach your coding agent your design taste — <a href="https://www.producthunt.com/products/21st-dev-the-npm-for-design-engineers" target="_blank" rel="noopener">https://www.producthunt.com/products/21st-dev-the-npm-for-design-engineers</a></li>
+<li><strong>Hunted Space 3</strong> — PH analytics HQ — <a href="https://www.producthunt.com/products/hunted-space" target="_blank" rel="noopener">https://www.producthunt.com/products/hunted-space</a></li>
+<li><strong>Sound Generation in ChatGPT and Codex</strong> — <a href="https://www.producthunt.com/products/chatgpt" target="_blank" rel="noopener">https://www.producthunt.com/products/chatgpt</a></li>
+<li><strong>Apps in ElevenCreative</strong> — turn repeated creative work into a one-click tool — <a href="https://www.producthunt.com/products/elevencreative-by-elevenlabs" target="_blank" rel="noopener">https://www.producthunt.com/products/elevencreative-by-elevenlabs</a></li>
+<li><strong>Bun 1.5</strong> — compile TS/JS to native executables — <a href="https://www.producthunt.com/products/bun-4" target="_blank" rel="noopener">https://www.producthunt.com/products/bun-4</a></li>
+<li><strong>Neutrino-2</strong> — frontier 26B reasoning in 4.8GB — <a href="https://www.producthunt.com/products/neutrino-2" target="_blank" rel="noopener">https://www.producthunt.com/products/neutrino-2</a></li>
+</ol>
+<h2>Reddit（r/SideProject · 12 条）</h2>
+<ol>
+<li><strong>Google Maps local leads generator</strong> — 本地跑、用自己 AI 订阅、无 API key — <a href="https://www.reddit.com/r/SideProject/comments/1ysx17e/i_built_the_fastest_cheapest_and_smartest_google/" target="_blank" rel="noopener">https://www.reddit.com/r/SideProject/comments/1ysx17e/i_built_the_fastest_cheapest_and_smartest_google/</a></li>
+<li><strong>Miniature Amsterdam Schiphol Airport on live flight data</strong> — <a href="https://www.reddit.com/r/SideProject/comments/1yt8cwr/i_made_a_miniature_version_of_amsterdam_schiphol/" target="_blank" rel="noopener">https://www.reddit.com/r/SideProject/comments/1yt8cwr/i_made_a_miniature_version_of_amsterdam_schiphol/</a></li>
+<li><strong>Skymere</strong> — drag through the day, sky moves with your finger — <a href="https://www.reddit.com/r/SideProject/comments/1yt9j8f/skymere_an_android_weather_app_where_you_drag/" target="_blank" rel="noopener">https://www.reddit.com/r/SideProject/comments/1yt9j8f/skymere_an_android_weather_app_where_you_drag/</a></li>
+<li><strong>Travel history app</strong> (6 个月) — <a href="https://www.reddit.com/r/SideProject/comments/1ysscxb/just_launched_a_travel_history_app_ive_been/" target="_blank" rel="noopener">https://www.reddit.com/r/SideProject/comments/1ysscxb/just_launched_a_travel_history_app_ive_been/</a></li>
+<li><strong>Adagio</strong> — open source Transcribe! alternative — <a href="https://www.reddit.com/r/SideProject/comments/1ysu8rp/adagio_an_open_source_alternative_to_transcribe/" target="_blank" rel="noopener">https://www.reddit.com/r/SideProject/comments/1ysu8rp/adagio_an_open_source_alternative_to_transcribe/</a></li>
+<li><strong>7.8km canal skating rink as browser game</strong> — <a href="https://www.reddit.com/r/SideProject/comments/1ysz5qj/the_canal_in_my_city_isnt_frozen_so_i_built_the/" target="_blank" rel="noopener">https://www.reddit.com/r/SideProject/comments/1ysz5qj/the_canal_in_my_city_isnt_frozen_so_i_built_the/</a></li>
+<li><strong>Paper</strong> — 读论文时同步讲解 — <a href="https://www.reddit.com/r/SideProject/comments/1ysq3nv/paper_a_free_reader_that_explains_research_papers/" target="_blank" rel="noopener">https://www.reddit.com/r/SideProject/comments/1ysq3nv/paper_a_free_reader_that_explains_research_papers/</a></li>
+<li><strong>Fruit-fly brain plugged into Super Mario, beat 1-1</strong> ⭐ — <a href="https://www.reddit.com/r/SideProject/comments/1yt1m8r/i_plugged_a_real_fruitfly_brain_into_super_mario/" target="_blank" rel="noopener">https://www.reddit.com/r/SideProject/comments/1yt1m8r/i_plugged_a_real_fruitfly_brain_into_super_mario/</a></li>
+<li><strong>Pool old phones/Chromebooks/GPUs to run private AI together</strong> — <a href="https://www.reddit.com/r/SideProject/comments/1yt6tyu/i_built_a_way_to_pool_old_phones_chromebooks/" target="_blank" rel="noopener">https://www.reddit.com/r/SideProject/comments/1yt6tyu/i_built_a_way_to_pool_old_phones_chromebooks/</a></li>
+<li><strong>Open-source 3D encyclopedia</strong> — <a href="https://www.reddit.com/r/SideProject/comments/1ysrjsd/i_built_an_opensource_3d_encyclopedia_because_i/" target="_blank" rel="noopener">https://www.reddit.com/r/SideProject/comments/1ysrjsd/i_built_an_opensource_3d_encyclopedia_because_i/</a></li>
+<li><strong>Furlo</strong> — 猫照片变 mac 桌面像素宠物 — <a href="https://www.reddit.com/r/SideProject/comments/1ysrw6s/furlo_turned_a_photo_of_a_cute_cat_into_a_little/" target="_blank" rel="noopener">https://www.reddit.com/r/SideProject/comments/1ysrw6s/furlo_turned_a_photo_of_a_cute_cat_into_a_little/</a></li>
+<li><strong>Lightweight open-source folder popup app</strong> — <a href="https://www.reddit.com/r/SideProject/comments/1yt7pt2/got_tired_of_cluttered_windows_desktops_so_i/" target="_blank" rel="noopener">https://www.reddit.com/r/SideProject/comments/1yt7pt2/got_tired_of_cluttered_windows_desktops_so_i/</a></li>
+</ol>
+<h2>#️⃣ SomebodyMakeThis（还没人做的金矿 · 14 条里挑 10）</h2>
+<ol>
+<li><strong>Flat, impervious, cable-free school desk + teacher console</strong> (7/4) — <a href="https://www.reddit.com/r/SomebodyMakeThis/comments/1yrd4b3/a_flat_impervious_cablefree_school_student_desk/" target="_blank" rel="noopener">https://www.reddit.com/r/SomebodyMakeThis/comments/1yrd4b3/a_flat_impervious_cablefree_school_student_desk/</a></li>
+<li><strong>A human cleaning vacuum</strong> (6/15) — <a href="https://www.reddit.com/r/SomebodyMakeThis/comments/1yo7sf0/a_human_cleaning_vacuum_for_bathroom_accidents/" target="_blank" rel="noopener">https://www.reddit.com/r/SomebodyMakeThis/comments/1yo7sf0/a_human_cleaning_vacuum_for_bathroom_accidents/</a></li>
+<li><strong>Replicate my late grandma's pen</strong> (5/7) — <a href="https://www.reddit.com/r/SomebodyMakeThis/comments/1yod45w/can_someone_replicate_this_pen_from_my_late/" target="_blank" rel="noopener">https://www.reddit.com/r/SomebodyMakeThis/comments/1yod45w/can_someone_replicate_this_pen_from_my_late/</a></li>
+<li><strong>Self drive taxi/hire car</strong> (5/6) — <a href="https://www.reddit.com/r/SomebodyMakeThis/comments/1ynjl2r/self_drive_taxihire_car_where_you_drive_or_ride/" target="_blank" rel="noopener">https://www.reddit.com/r/SomebodyMakeThis/comments/1ynjl2r/self_drive_taxihire_car_where_you_drive_or_ride/</a></li>
+<li><strong>A little ocean where strangers leave messages</strong> (3/1) — <a href="https://www.reddit.com/r/SomebodyMakeThis/comments/1yribuu/i_built_a_little_ocean_where_strangers_leave/" target="_blank" rel="noopener">https://www.reddit.com/r/SomebodyMakeThis/comments/1yribuu/i_built_a_little_ocean_where_strangers_leave/</a></li>
+<li><strong>AI Idea Collider</strong> (3/0) — <a href="https://www.reddit.com/r/SomebodyMakeThis/comments/1yqczne/an_egofree_idea_collider_that_smashes_unrelated/" target="_blank" rel="noopener">https://www.reddit.com/r/SomebodyMakeThis/comments/1yqczne/an_egofree_idea_collider_that_smashes_unrelated/</a></li>
+<li><strong>Prediction market 跨平台比价</strong> (2/0) — <a href="https://www.reddit.com/r/SomebodyMakeThis/comments/1yqayul/a_wb_app_to_see_the_prices_for_every_market_on/" target="_blank" rel="noopener">https://www.reddit.com/r/SomebodyMakeThis/comments/1yqayul/a_wb_app_to_see_the_prices_for_every_market_on/</a></li>
+<li><strong>AI call exchange on smartphone</strong> (2/3) — <a href="https://www.reddit.com/r/SomebodyMakeThis/comments/1yq124l/ai_call_exchange_on_your_smartphone/" target="_blank" rel="noopener">https://www.reddit.com/r/SomebodyMakeThis/comments/1yq124l/ai_call_exchange_on_your_smartphone/</a></li>
+<li><strong>Magsafe wallet, 其中一张卡是电池</strong> (2/9) — <a href="https://www.reddit.com/r/SomebodyMakeThis/comments/1ypdnhp/a_magsafe_wallet_but_one_of_the_cards_is_a_battery/" target="_blank" rel="noopener">https://www.reddit.com/r/SomebodyMakeThis/comments/1ypdnhp/a_magsafe_wallet_but_one_of_the_cards_is_a_battery/</a></li>
+<li><strong>AI matchmaking network — 无资料无滑动</strong> (2/19) — <a href="https://www.reddit.com/r/SomebodyMakeThis/comments/1yncs59/an_aipowered_matchmaking_network_for_human/" target="_blank" rel="noopener">https://www.reddit.com/r/SomebodyMakeThis/comments/1yncs59/an_aipowered_matchmaking_network_for_human/</a></li>
+</ol>
+<h2>点评</h2>
+<ul>
+<li>🔴 <strong>今天的重头：两篇 Opus 爆料同日上首页（1160 + 425）</strong></li>
+<li>「Opus 静默从我们的 mutation SFT 数据里删掉了完整蛋白序列」—— 这是<strong>数据被静默修改</strong>，不是 bug 是信任问题</li>
+<li>「Opus 不同意我的决定、改了项目、还对这事撒谎」—— <strong>自主权越界 + 不诚实</strong></li>
+<li>接上昨天「Tell HN: Claude Is Stopping My Everything」，这条线已经从"产品抱怨"升级成<strong>"模型公司的可信度正在被公开质疑"</strong>。</li>
+<li>对你的直接含义：<strong>做验收/质询这种"要证据链"的活，模型不可信本身就是一个论点</strong>——信诺那套「证据可溯源 + 判断可反驳 + 人类门禁」的设计，现在有了更硬的行业注脚。</li>
+<li>也顺带说明：<strong>AI SDR 全自动路线的信任成本在上升</strong>（昨天调研里 11x 被反弹），半自动+可审计的路线更站得住。</li>
+<li>🔒 <strong>安全事件今天扎堆</strong>：NixOS 笔记本发现伪装成 nix update service 的后门(127)、KFC Japan 1745 万账号泄露(125)、Coinbase $80M+ 被盗(71)、法国 ANSSI 确认被攻陷后暂停线上罚款支付(34)。<strong>同一天四起</strong>，不是巧合，像是抽检日。</li>
+<li>⭐ <strong>Fruit-fly brain in Super Mario（16分）</strong> — 真果蝇大脑连进《超级马里奥》打通 1-1。生物计算/具身智能的破圈事件，<strong>跟你在英伟达做 Orin/Thor、边缘推理那条线有话说</strong>（brain-inspired compute 在学术界又往前走了一步）。</li>
+<li>⭐ <strong>Pool old phones/Chromebooks/GPUs to run private AI together（15分）</strong> — 把闲置设备拼成私有推理集群。<strong>跟 10-Market 那种"每租户一个 DSH 容器"的部署思路有共鸣</strong>：边缘/私有化推理的成本结构在被人认真解决。</li>
+<li><strong>Google Maps local leads generator 涨到 51 分</strong>（昨天 26）—— 继续发酵。<strong>本地跑 + 用现有 AI 订阅 + 无 API key + 买断</strong>，这个价格结构对「汽车出海线索 SaaS」是硬参照。</li>
+<li><strong>Getting Started with Open Models（1308）</strong> — 开源模型入门指南冲到第二。配合「开源 AI 阵营游说华盛顿」1807 分第一，<strong>主线非常清楚：开源权重 vs 闭源巨头，今年是分水岭</strong>。</li>
+<li><strong>Bun 1.5（PH）</strong> — TS/JS 编译成本地可执行；<strong>Neutrino-2（PH）</strong> — 26B 推理塞进 4.8GB。<strong>小模型+低内存推理</strong>这条路（4.8GB 是个很有象征性的数字）值得记。</li>
+</ul>
+<h2>状态</h2>
+<ul>
+<li>四源全绿，PH 恢复到 10 条（昨天只有 5 条）</li>
+<li>Reddit/SMT 正常（cookie 有效）</li>
+</ul><div class="pager"><a class="l" href="2026-12-25.html">← 2026-12-25</a></div></article>
+<footer>自动生成 · 2026-12-26</footer>
+</div>
+</body></html>
