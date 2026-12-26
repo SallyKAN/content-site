@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>1226 上午选题推送</title>
+<meta name="color-scheme" content="light dark">
+<style>
+:root{--bg:#fafaf9;--fg:#1c1917;--muted:#78716c;--line:#e7e5e4;--card:#fff;--accent:#2563eb;--accent-soft:#eff6ff}
+@media(prefers-color-scheme:dark){:root{--bg:#0c0a09;--fg:#e7e5e4;--muted:#a8a29e;--line:#292524;--card:#1c1917;--accent:#60a5fa;--accent-soft:#172554}}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--fg);font:16px/1.75 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;-webkit-text-size-adjust:100%}
+.wrap{max-width:760px;margin:0 auto;padding:0 18px}
+header{padding:22px 0 14px;border-bottom:1px solid var(--line);margin-bottom:26px}
+header a{color:var(--fg);text-decoration:none;font-weight:700;font-size:18px;letter-spacing:-.01em}
+nav.sub{margin-top:8px;display:flex;gap:14px;flex-wrap:wrap;font-size:13px}
+nav.sub a{color:var(--muted);text-decoration:none;padding:3px 9px;border-radius:999px}
+nav.sub a.on{background:var(--accent-soft);color:var(--accent);font-weight:600}
+article{padding-bottom:60px}
+article h1{font-size:26px;line-height:1.35;margin:6px 0 4px;letter-spacing:-.02em}
+.meta{color:var(--muted);font-size:13px;margin-bottom:24px}
+article h2{font-size:19px;margin:34px 0 14px;padding-bottom:8px;border-bottom:1px solid var(--line);letter-spacing:-.01em}
+article h3{font-size:16px;margin:24px 0 10px}
+article p{margin:12px 0}
+article a{color:var(--accent);text-decoration:none;word-break:break-all}
+article a:hover{text-decoration:underline}
+article ul,article ol{margin:12px 0 12px 22px}
+article li{margin:6px 0}
+article blockquote{border-left:3px solid var(--accent);background:var(--card);padding:10px 14px;margin:16px 0;color:var(--muted);font-size:14px;border-radius:0 6px 6px 0}
+article code{background:var(--card);border:1px solid var(--line);padding:1px 5px;border-radius:4px;font-size:13px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+article pre{background:var(--card);border:1px solid var(--line);padding:14px;border-radius:8px;overflow-x:auto;margin:16px 0;font-size:13px}
+article pre code{border:0;padding:0;background:none}
+.tw{overflow-x:auto;margin:16px 0;-webkit-overflow-scrolling:touch}
+article table{border-collapse:collapse;width:100%;font-size:14px;min-width:420px}
+article th,article td{border:1px solid var(--line);padding:8px 11px;text-align:left;vertical-align:top}
+article th{background:var(--card);font-weight:600}
+article hr{border:0;border-top:1px solid var(--line);margin:28px 0}
+article img{max-width:100%;height:auto;border-radius:8px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin:36px 0 0;padding-top:20px;border-top:1px solid var(--line);font-size:14px}
+.pager a{color:var(--accent);text-decoration:none;max-width:48%}
+.pager .r{text-align:right;margin-left:auto}
+.card{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:15px 17px;margin:11px 0;text-decoration:none;color:var(--fg);transition:.15s}
+.card:hover{border-color:var(--accent);transform:translateY(-1px)}
+.card .d{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.card .t{font-weight:600;margin:5px 0 3px;font-size:15px;line-height:1.5}
+.card .p{font-size:13px;color:var(--muted);line-height:1.6;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.hub h1{font-size:24px;margin-bottom:8px}
+.hubgrid{display:grid;gap:14px;margin:22px 0}
+.hubcard{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;text-decoration:none;color:var(--fg);display:block;transition:.15s}
+.hubcard:hover{border-color:var(--accent)}
+.hubcard .ic{font-size:24px}
+.hubcard .n{font-weight:700;margin:9px 0 5px;font-size:17px}
+.hubcard .s{color:var(--muted);font-size:13px;line-height:1.6}
+.hubcard .c{margin-top:11px;font-size:12px;color:var(--accent);font-weight:600}
+#q{width:100%;padding:11px 15px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--fg);font-size:15px;margin:16px 0;outline:none}
+#q:focus{border-color:var(--accent)}
+footer{color:var(--muted);font-size:12px;text-align:center;padding:34px 0 40px;border-top:1px solid var(--line);margin-top:40px}
+</style>
+</head><body class="">
+<div class="wrap">
+<header>
+<a href="../index.html">📚 Snape 的内容站</a>
+<nav class="sub"><a href="/index.html">全部</a><a class="" href="/dev/index.html">🧰 每日独立开发精选</a><a class="on" href="/topic/index.html">✍️ 选题日报</a></nav>
+</header>
+<article><div class="meta">2026-12-26</div><h1>1226 上午选题推送</h1>
+<blockquote>
+<p>生成时间：2026-12-26 10:00 (Asia/Shanghai)<br />
+执行模式：<strong>上午精选</strong>（素材 = 12-25 会话素材包；12-26 素材包要到今晚 22:00 才生成）<br />
+审核标准：热度 30% + 独特角度 40% + 国内关注 30%<br />
+依据：承接 1225 晚间；库存 <code>01-待深化选题</code> 49 条（冻结中）</p>
+</blockquote>
+<hr />
+<h2>一、10:00 实核</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>项</th>
+<th>事实</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>小红书/草稿/</code> 最新</td>
+<td><code>2026-12-24-接微信群得自己搭桥.md</code>（12/24 22:00）——<strong>昨晚没有新稿</strong></td>
+</tr>
+<tr>
+<td><code>Twitter/草稿/</code> 最新</td>
+<td><code>2026-12-24-接微信群得自己搭桥.md</code>（12/24 22:00）</td>
+</tr>
+<tr>
+<td><code>公众号/待发布/</code> 最新</td>
+<td><code>0925-AI入侵澳医保.md</code>，第 <strong>92 天</strong></td>
+</tr>
+<tr>
+<td><code>小红书/草稿/covers/</code> 最新</td>
+<td>仍是 <code>2026-12-16-sigkill.png</code>（12-17 起 <strong>7 张</strong>没有封面）</td>
+</tr>
+<tr>
+<td><code>07-会话素材/每日素材包/</code> 最新</td>
+<td><code>2026-12-25.md</code>（2.3 KB / 4 会话 / 可写候选 2 / 低分 2）</td>
+</tr>
+<tr>
+<td><code>02-创作中选题</code></td>
+<td>空</td>
+</tr>
+<tr>
+<td><code>01-待深化选题</code></td>
+<td>49 条（冻结中）</td>
+</tr>
+<tr>
+<td>今天（12/26）全工作区改动</td>
+<td><strong>0 个文件</strong> —— 到此刻为止</td>
+</tr>
+<tr>
+<td>草稿未发</td>
+<td><strong>8 篇</strong>（12-16 / 17 / 18 / 19 / 21 / 22 / 23 / 24）</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>未发天数</strong>：12-16 → <strong>15 天</strong>｜12-17 → 13 天｜12-18 → 12 天｜12-19 → 10 天｜12-21 → 6 天｜12-22 → 5 天｜12-23 → 3 天｜12-24 → 2 天</p>
+<blockquote>
+<p><strong>第 44 天。草稿 8 篇，一篇未发。公众号 92 天。</strong><br />
+昨晚（1225 晚间）没有落新稿——这是<strong>连续第 2 天零落稿</strong>。上一稿还是 12-24 那篇。</p>
+</blockquote>
+<hr />
+<h2>二、今天只做一件事（顺序固定）</h2>
+<h3>⚠️ 1. 发 12-24 那篇（内容完整，只缺封面，2 分钟）</h3>
+<pre><code>03-内容成品/小红书/草稿/2026-12-24-接微信群得自己搭桥.md
+→ 标题选第 1 个「Claude Code 进微信群的三条路」
+03-内容成品/Twitter/草稿/2026-12-24-接微信群得自己搭桥.md
+</code></pre>
+<p>标题 4 选 1 ✓ / 正文齐 ✓ / 标签齐 ✓ —— <strong>不用写字，纯粘贴。</strong></p>
+<h3>2. 12-16 那篇（封面现成，第 15 天）</h3>
+<p><code>03-内容成品/小红书/草稿/2026-12-16-我把采集进程直接杀了.md</code> + <code>covers/2026-12-16-sigkill.png</code><br />
+—— 不用写、不用补图，连封面都不用。</p>
+<h3>3. 补封面（回「补封面」，一次补齐）</h3>
+<p>缺 <strong>12-17 / 18 / 19 / 21 / 22 / 23 / 24 = 7 张</strong>。模板现成：<code>covers/2026-12-16-sigkill.html</code>。</p>
+<hr />
+<h2>三、今天的选题池（素材池实际为 0）</h2>
+<p>昨晚素材包 <code>2026-12-25.md</code> 只有 2 条候选，<strong>两条昨晚已判过</strong>：</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>素材</th>
+<th>分</th>
+<th>昨晚结论</th>
+<th>今早复核</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>素材生成器昨晚把自己写进素材包（扫描窗口 30h 的副作用）</td>
+<td>10</td>
+<td>备选 · <strong>不推</strong>（工程内部，撑不起长文）</td>
+<td>判"不推"成立</td>
+</tr>
+<tr>
+<td>2</td>
+<td>AI 汽车出口全链路（拼装式组合）</td>
+<td>6</td>
+<td><strong>已过滤</strong>（行业研究，和号调性不搭）</td>
+<td>判"不推"成立</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>另外三条历史首推仍未写</strong>（今天想写只能从这些里挑，不算新料）：<br />
+- 1225 上午首推：<strong>报障"登录不了" → 查完是密码输错</strong>（分 11，排障顺序那篇）<br />
+- 1223 晚间首推：<strong>同一句指令跑两次，慢了 90%</strong>（分 20）<br />
+- 1221 晚间候选：埃及那篇</p>
+<h3>🎯 今日首推：不写新稿，去发存稿</h3>
+<p>理由很短：<strong>素材包 0 条新料。</strong> 硬写只会产出第 9 篇躺在草稿箱的稿子 —— 草稿箱已经有 8 篇了。<br />
+<strong>今天把动作换成"发"，不是"写"。</strong> 发一篇，比写十篇有用。</p>
+<h3>如果你还是想写</h3>
+<ul>
+<li>回「写 1」→ 我起「报障登录不了 → 查完是密码输错」（排障顺序，小红书长文 + X Thread）</li>
+<li>回「写 2」→ 我起「同一句指令跑两次慢 90%」（效率线性放大那篇）</li>
+<li>回「发」→ 我给你贴可直接复制的标题+正文</li>
+<li>回「补封面」→ 12-17/18/19/21/22/23/24 七张一次补齐</li>
+</ul>
+<hr />
+<h2>四、时间账（只讲事实）</h2>
+<ul>
+<li>草稿 <strong>8 篇</strong>未发，<strong>连续 44 天「有稿无发」</strong>，<code>公众号/待发布/</code> <strong>92 天</strong>。</li>
+<li>今天 0 改动（到 10:00 为止）。连续第 2 天零落稿。</li>
+<li>卡点从来不是写字：12-24 那篇成品质量够，唯一缺一张封面。</li>
+<li>12-16 那篇封面现成，<strong>15 天</strong>没人碰。</li>
+</ul>
+<hr />
+<h2>五、一句话</h2>
+<p><strong>今天不用写字。</strong> 打开 12-24 那篇 → 标题选第 1 个「Claude Code 进微信群的三条路」→ 粘贴发布。<br />
+顺手把 12-16 那篇也发了（封面现成，第 15 天）。缺的 7 张封面回一句「补封面」我一起补齐。</p><div class="pager"><a class="l" href="2026-12-25-晚间选题推送.html">← 2026-12-25 晚间选题推送</a><a class="r" href="2026-20-26-10-09-ClaudeHaiku5.5降价90%与低价层军备.html">2026-20-26 10-09-ClaudeHaiku5.5降价90%与低价层军备 →</a></div></article>
+<footer>自动生成 · 2026-12-26</footer>
+</div>
+</body></html>
