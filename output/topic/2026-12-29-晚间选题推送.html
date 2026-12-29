@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>1229 晚间选题推送</title>
+<meta name="color-scheme" content="light dark">
+<style>
+:root{--bg:#fafaf9;--fg:#1c1917;--muted:#78716c;--line:#e7e5e4;--card:#fff;--accent:#2563eb;--accent-soft:#eff6ff}
+@media(prefers-color-scheme:dark){:root{--bg:#0c0a09;--fg:#e7e5e4;--muted:#a8a29e;--line:#292524;--card:#1c1917;--accent:#60a5fa;--accent-soft:#172554}}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--fg);font:16px/1.75 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;-webkit-text-size-adjust:100%}
+.wrap{max-width:760px;margin:0 auto;padding:0 18px}
+header{padding:22px 0 14px;border-bottom:1px solid var(--line);margin-bottom:26px}
+header a{color:var(--fg);text-decoration:none;font-weight:700;font-size:18px;letter-spacing:-.01em}
+nav.sub{margin-top:8px;display:flex;gap:14px;flex-wrap:wrap;font-size:13px}
+nav.sub a{color:var(--muted);text-decoration:none;padding:3px 9px;border-radius:999px}
+nav.sub a.on{background:var(--accent-soft);color:var(--accent);font-weight:600}
+article{padding-bottom:60px}
+article h1{font-size:26px;line-height:1.35;margin:6px 0 4px;letter-spacing:-.02em}
+.meta{color:var(--muted);font-size:13px;margin-bottom:24px}
+article h2{font-size:19px;margin:34px 0 14px;padding-bottom:8px;border-bottom:1px solid var(--line);letter-spacing:-.01em}
+article h3{font-size:16px;margin:24px 0 10px}
+article p{margin:12px 0}
+article a{color:var(--accent);text-decoration:none;word-break:break-all}
+article a:hover{text-decoration:underline}
+article ul,article ol{margin:12px 0 12px 22px}
+article li{margin:6px 0}
+article blockquote{border-left:3px solid var(--accent);background:var(--card);padding:10px 14px;margin:16px 0;color:var(--muted);font-size:14px;border-radius:0 6px 6px 0}
+article code{background:var(--card);border:1px solid var(--line);padding:1px 5px;border-radius:4px;font-size:13px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+article pre{background:var(--card);border:1px solid var(--line);padding:14px;border-radius:8px;overflow-x:auto;margin:16px 0;font-size:13px}
+article pre code{border:0;padding:0;background:none}
+.tw{overflow-x:auto;margin:16px 0;-webkit-overflow-scrolling:touch}
+article table{border-collapse:collapse;width:100%;font-size:14px;min-width:420px}
+article th,article td{border:1px solid var(--line);padding:8px 11px;text-align:left;vertical-align:top}
+article th{background:var(--card);font-weight:600}
+article hr{border:0;border-top:1px solid var(--line);margin:28px 0}
+article img{max-width:100%;height:auto;border-radius:8px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin:36px 0 0;padding-top:20px;border-top:1px solid var(--line);font-size:14px}
+.pager a{color:var(--accent);text-decoration:none;max-width:48%}
+.pager .r{text-align:right;margin-left:auto}
+.card{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:15px 17px;margin:11px 0;text-decoration:none;color:var(--fg);transition:.15s}
+.card:hover{border-color:var(--accent);transform:translateY(-1px)}
+.card .d{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.card .t{font-weight:600;margin:5px 0 3px;font-size:15px;line-height:1.5}
+.card .p{font-size:13px;color:var(--muted);line-height:1.6;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.hub h1{font-size:24px;margin-bottom:8px}
+.hubgrid{display:grid;gap:14px;margin:22px 0}
+.hubcard{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;text-decoration:none;color:var(--fg);display:block;transition:.15s}
+.hubcard:hover{border-color:var(--accent)}
+.hubcard .ic{font-size:24px}
+.hubcard .n{font-weight:700;margin:9px 0 5px;font-size:17px}
+.hubcard .s{color:var(--muted);font-size:13px;line-height:1.6}
+.hubcard .c{margin-top:11px;font-size:12px;color:var(--accent);font-weight:600}
+#q{width:100%;padding:11px 15px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--fg);font-size:15px;margin:16px 0;outline:none}
+#q:focus{border-color:var(--accent)}
+footer{color:var(--muted);font-size:12px;text-align:center;padding:34px 0 40px;border-top:1px solid var(--line);margin-top:40px}
+</style>
+</head><body class="">
+<div class="wrap">
+<header>
+<a href="../index.html">📚 Snape 的内容站</a>
+<nav class="sub"><a href="/index.html">全部</a><a class="" href="/dev/index.html">🧰 每日独立开发精选</a><a class="on" href="/topic/index.html">✍️ 选题日报</a></nav>
+</header>
+<article><div class="meta">2026-12-29</div><h1>1229 晚间选题推送</h1>
+<blockquote>
+<p>生成时间：2026-12-29 22:00 (Asia/Shanghai)<br />
+执行模式：<strong>晚间精选</strong>（素材 = 12-29 会话素材包，<strong>可写候选 7 条</strong>）<br />
+审核标准：热度 30% + 独特角度 40% + 国内关注 30%<br />
+依据：承接 1229 上午推送；库存 <code>01-待深化选题</code> 49 条（冻结中）</p>
+</blockquote>
+<hr />
+<h2>一、22:00 实核</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>项</th>
+<th>事实</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>07-会话素材/每日素材包/2026-12-29.md</code></td>
+<td><strong>已生成 · 10.8 KB · 扫描 11 个会话文件 · 可写候选 7 · 低分 2 · 私人排除 0</strong></td>
+</tr>
+<tr>
+<td>连续第几天有候选</td>
+<td><strong>第 2 天</strong>（12-28：6 条 → 12-29：7 条）——素材系统稳定回血</td>
+</tr>
+<tr>
+<td>今日（12-29）新稿</td>
+<td><strong>0 篇</strong> —— <code>小红书/草稿/</code>、<code>Twitter/草稿/</code> 均无 12-29 文件</td>
+</tr>
+<tr>
+<td><code>小红书/草稿/</code> 最新</td>
+<td><code>2026-12-28-界面里没有的按钮.md</code>（12/28 22:00）</td>
+</tr>
+<tr>
+<td><code>公众号/待发布/</code> 最新</td>
+<td><code>0925-AI入侵澳医保.md</code>，第 <strong>96 天</strong></td>
+</tr>
+<tr>
+<td><code>covers/</code></td>
+<td>仍只有 sigkill 1 张 png，<strong>缺 8 张</strong>（12-17/18/19/21/22/23/24/28）</td>
+</tr>
+<tr>
+<td><code>02-创作中选题</code></td>
+<td>空</td>
+</tr>
+<tr>
+<td><code>01-待深化选题</code></td>
+<td>49 条，最新停在 10-04 —— 第 86 天无新增</td>
+</tr>
+<tr>
+<td>草稿未发</td>
+<td><strong>9 篇</strong>（12-16/17/18/19/21/22/23/24/28）</td>
+</tr>
+<tr>
+<td>今天全工作区改动</td>
+<td><strong>3 个文件</strong>（1229 上午推送、12-29 素材包、raw json）——<strong>内容成品 0 改动</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>未发天数</strong>：12-16 → <strong>20 天</strong>｜12-17 → 18 天｜12-18 → 17 天｜12-19 → 15 天｜12-21 → 11 天｜12-22 → 10 天｜12-23 → 8 天｜12-24 → 7 天｜12-28 → 1 天</p>
+<blockquote>
+<p><strong>第 49 天。草稿 9 篇，一篇未发。公众号 96 天。素材连续 2 天有料（7 条候选），但今天 22 点前仍没有一篇新稿。</strong></p>
+</blockquote>
+<hr />
+<h2>二、今晚素材 7 条（按可写性）</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>来源</th>
+<th>一句话</th>
+<th>分</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>claude · MarketCodeProject 20:33–15:51</td>
+<td>一步步申 AWS SES，顺手做出「邮件通道参数清单给客户」</td>
+<td><strong>32</strong></td>
+</tr>
+<tr>
+<td>2</td>
+<td>claude · MarketCodeProject 20:30–14:43</td>
+<td>调研星谷云 → 反推出「我们不是多租户 SaaS」</td>
+<td><strong>26</strong></td>
+</tr>
+<tr>
+<td>3</td>
+<td>claude · MarketCodeProject 18:16–20:57</td>
+<td>线索页全选批量通过（= 12-28 已写成稿那条）</td>
+<td>24</td>
+</tr>
+<tr>
+<td>4</td>
+<td>claude · MarketCodeProject 18:20–20:17</td>
+<td>「提取失败」其实是 WhatsApp 回执（= 12-28 候选 #2）</td>
+<td>22</td>
+</tr>
+<tr>
+<td>5</td>
+<td>claude · MarketCodeProject 18:10–18:37</td>
+<td>手机指挥电脑 Claude Code → happy-coder 0.13.0 版本不匹配</td>
+<td>8</td>
+</tr>
+<tr>
+<td>6</td>
+<td>dsh · BusinessContent 22:01</td>
+<td>12-28 素材选题与草稿（自我记录）</td>
+<td>8</td>
+</tr>
+<tr>
+<td>7</td>
+<td>dsh · Oren 22:33</td>
+<td>代码腐化评审：中，Top 3 一条没修</td>
+<td>8</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>注意</strong>：#3 #4 是 12-28 素材包的重复（同会话窗口重叠），<strong>不新写</strong>（#3 已成稿）；#6 #7 无新料。<strong>真正的新料是 #1 和 #2。</strong></p>
+<hr />
+<h2>三、🎯 今日首推：SES 配置踩完坑，做出一张给客户填的清单（分 32，今日最高）</h2>
+<p><strong>素材 #1 · 一手排障 + 可复用交付物 · 出海团队通用</strong></p>
+<ul>
+<li><strong>你的原话</strong>：「给我一个网址 一步一步告诉我怎么申请aws ses」「[EMAIL] 的子域是啥」「我准备用这个 告诉我域名应该填什么」「我完成设置了 接下来呢」</li>
+<li><strong>关键结论</strong>：按这次实际 SES 配置经验，补全出 <code>/Documents/.../邮件通道参数清单_给客户_20261229_补全.md</code> —— 给客户 IT / 域名管理员填写，覆盖「发信、送达/退信/投诉回执、自动抑制名单」。</li>
+<li><strong>顺带修复</strong>：主题/正文输入框按第一条线索的国家语言填充（VE → 西语不匹配问题），已上线 <code>v2026.12.28.11</code>。</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>维度</th>
+<th>判断</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>热度（30%）</td>
+<td>中等偏高 —— AWS SES 是出海团队标配，配置门槛是<strong>通用痛点</strong>，非我们独有</td>
+</tr>
+<tr>
+<td>独特角度（40%）</td>
+<td><strong>满分</strong>。不是「教程」，是<strong>踩完坑做出一张给客户填的清单</strong>——把「我要怎么配」变成「让你客户填什么」，这是甲方乙方之间真实的文档</td>
+</tr>
+<tr>
+<td>国内关注（30%）</td>
+<td>高 —— 做外贸/跨境 SaaS 的都在替客户申请 SES，参数清单<strong>可直接抄</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>标题备选（4 个）</strong><br />
+1. 帮客户申请 AWS SES，我才知道要填 20 个参数<br />
+2. 配完 SES 之后，我做了张清单丢给客户 IT<br />
+3. AWS SES 不是点几下就能用：一张参数清单能救三天<br />
+4. 客户说「我完成设置了」——接下来才是坑</p>
+<p><strong>核心反转</strong>：教程讲「怎么点」，真正卡住人的是「<strong>哪些参数只有客户能提供</strong>」。清单本身就是把踩过的坑固化成别人的开工条件。</p>
+<p><strong>推荐平台</strong>：小红书（技术/职场向）+ Twitter Hook + <strong>公众号</strong>（工具类清单，可打包下载）</p>
+<hr />
+<h2>四、备选 2 条</h2>
+<h3>备选 A · 素材 #2（分 26）</h3>
+<p><strong>照抄竞品功能之前，先问给谁用</strong><br />
+星谷云对标：他们做多租户 SaaS（租户隔离、订阅计费、自助注册），我们只服务壹艾一家公司——<strong>那些功能全部不要</strong>，连「AI 建站」也不要（已有网站）。从 7 个维度列出根本区别。<br />
+- 角度：「对标」不是抄功能清单，是抄之前先量单位。<br />
+- <strong>标题备选</strong>：1）照着竞品做了三天，发现自己不是多租户 2）抄之前先问：你给一家公司用，还是一百家<br />
+- 平台：公众号（行业/方法论首选）+ 小红书</p>
+<h3>备选 B · 素材 #5（分 8）</h3>
+<p><strong>手机指挥电脑上的 Claude Code，卡在版本号</strong><br />
+本机 happy-coder 0.13.0 vs 手机 App 新版，实测「消息收到但不回」。真正省事的答案是<strong>官方内置 Remote Control</strong>（<code>claude --remote-control</code>）。<br />
+- 角度：装了第三方工具之前，先看官方有没有内置入口。（与 12-16<code>快捷键两个入口</code>同族）<br />
+- 平台：小红书 + Twitter</p>
+<hr />
+<h2>五、⚠️ 但首要问题没变：9 篇草稿，一篇没发</h2>
+<p>昨晚 1228 <strong>已经成稿 1 篇</strong>（<code>2026-12-28-界面里没有的按钮.md</code>，小红书 + Twitter 双平台齐），<strong>只缺 1 张封面</strong>（covers 里还没有 <code>2026-12-28-*.png</code>）。</p>
+<ul>
+<li><strong>12-16 那篇封面现成</strong>，第 <strong>20 天</strong> 没人碰。</li>
+<li>缺封面 8 张：12-17 / 18 / 19 / 21 / 22 / 23 / 24 / 28。</li>
+<li>昨天回「发」了吗？没有 —— 今天又要再写第 10 篇的话，问题只会更大。</li>
+</ul>
+<p><strong>今晚推荐动作顺序：先发，再写。</strong></p>
+<hr />
+<h2>六、五件待你点头（都是 3 分钟）</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>动作</th>
+<th>回什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>发 12-28 那篇（只缺 1 张封面）</td>
+<td>回「补 1 张封面」→ 我照 sigkill 模板生成 2026-12-28 png；回「发」→ 贴可复制标题+正文</td>
+</tr>
+<tr>
+<td>2</td>
+<td>补 8 张封面（模板现成）</td>
+<td>回「补封面」→ 一次补齐</td>
+</tr>
+<tr>
+<td>3</td>
+<td>发 12-16 那篇（封面现成，第 20 天）</td>
+<td>回「发 12-16」→ 连图都不用</td>
+</tr>
+<tr>
+<td>4</td>
+<td>起今晚主推（SES 参数清单）</td>
+<td>回「写 1」→ 我起 3 平台稿</td>
+</tr>
+<tr>
+<td>5</td>
+<td>起备选 A（对标先问给谁用）</td>
+<td>回「写 2」→ 我起公众号长稿</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2>七、一句话</h2>
+<p><strong>素材连 2 天有料（7 条），主推「帮客户申请 AWS SES，做出一张要填 20 个参数的清单」。但 9 篇草稿一篇没发，公众号 96 天——先发 12-28 那篇，只差一张封面。</strong></p>
+<ul>
+<li>回「补 1 张封面」→ 生成 2026-12-28 封面</li>
+<li>回「发」→ 贴 12-28 可复制标题+正文</li>
+<li>回「补封面」→ 8 张一次补齐</li>
+<li>回「写 1」→ 起「AWS SES 参数清单」</li>
+<li>回「写 2」→ 起「抄竞品前先问给谁用」</li>
+</ul><div class="pager"><a class="l" href="2026-12-29-上午选题推送.html">← 2026-12-29 上午选题推送</a><a class="r" href="2026-20-26-10-09-ClaudeHaiku5.5降价90%与低价层军备.html">2026-20-26 10-09-ClaudeHaiku5.5降价90%与低价层军备 →</a></div></article>
+<footer>自动生成 · 2026-12-29</footer>
+</div>
+</body></html>
