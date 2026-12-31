@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>每日独立开发精选 · 2027-01-01</title>
+<meta name="color-scheme" content="light dark">
+<style>
+:root{--bg:#fafaf9;--fg:#1c1917;--muted:#78716c;--line:#e7e5e4;--card:#fff;--accent:#2563eb;--accent-soft:#eff6ff}
+@media(prefers-color-scheme:dark){:root{--bg:#0c0a09;--fg:#e7e5e4;--muted:#a8a29e;--line:#292524;--card:#1c1917;--accent:#60a5fa;--accent-soft:#172554}}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--fg);font:16px/1.75 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;-webkit-text-size-adjust:100%}
+.wrap{max-width:760px;margin:0 auto;padding:0 18px}
+header{padding:22px 0 14px;border-bottom:1px solid var(--line);margin-bottom:26px}
+header a{color:var(--fg);text-decoration:none;font-weight:700;font-size:18px;letter-spacing:-.01em}
+nav.sub{margin-top:8px;display:flex;gap:14px;flex-wrap:wrap;font-size:13px}
+nav.sub a{color:var(--muted);text-decoration:none;padding:3px 9px;border-radius:999px}
+nav.sub a.on{background:var(--accent-soft);color:var(--accent);font-weight:600}
+article{padding-bottom:60px}
+article h1{font-size:26px;line-height:1.35;margin:6px 0 4px;letter-spacing:-.02em}
+.meta{color:var(--muted);font-size:13px;margin-bottom:24px}
+article h2{font-size:19px;margin:34px 0 14px;padding-bottom:8px;border-bottom:1px solid var(--line);letter-spacing:-.01em}
+article h3{font-size:16px;margin:24px 0 10px}
+article p{margin:12px 0}
+article a{color:var(--accent);text-decoration:none;word-break:break-all}
+article a:hover{text-decoration:underline}
+article ul,article ol{margin:12px 0 12px 22px}
+article li{margin:6px 0}
+article blockquote{border-left:3px solid var(--accent);background:var(--card);padding:10px 14px;margin:16px 0;color:var(--muted);font-size:14px;border-radius:0 6px 6px 0}
+article code{background:var(--card);border:1px solid var(--line);padding:1px 5px;border-radius:4px;font-size:13px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+article pre{background:var(--card);border:1px solid var(--line);padding:14px;border-radius:8px;overflow-x:auto;margin:16px 0;font-size:13px}
+article pre code{border:0;padding:0;background:none}
+.tw{overflow-x:auto;margin:16px 0;-webkit-overflow-scrolling:touch}
+article table{border-collapse:collapse;width:100%;font-size:14px;min-width:420px}
+article th,article td{border:1px solid var(--line);padding:8px 11px;text-align:left;vertical-align:top}
+article th{background:var(--card);font-weight:600}
+article hr{border:0;border-top:1px solid var(--line);margin:28px 0}
+article img{max-width:100%;height:auto;border-radius:8px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin:36px 0 0;padding-top:20px;border-top:1px solid var(--line);font-size:14px}
+.pager a{color:var(--accent);text-decoration:none;max-width:48%}
+.pager .r{text-align:right;margin-left:auto}
+.card{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:15px 17px;margin:11px 0;text-decoration:none;color:var(--fg);transition:.15s}
+.card:hover{border-color:var(--accent);transform:translateY(-1px)}
+.card .d{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.card .t{font-weight:600;margin:5px 0 3px;font-size:15px;line-height:1.5}
+.card .p{font-size:13px;color:var(--muted);line-height:1.6;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.hub h1{font-size:24px;margin-bottom:8px}
+.hubgrid{display:grid;gap:14px;margin:22px 0}
+.hubcard{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;text-decoration:none;color:var(--fg);display:block;transition:.15s}
+.hubcard:hover{border-color:var(--accent)}
+.hubcard .ic{font-size:24px}
+.hubcard .n{font-weight:700;margin:9px 0 5px;font-size:17px}
+.hubcard .s{color:var(--muted);font-size:13px;line-height:1.6}
+.hubcard .c{margin-top:11px;font-size:12px;color:var(--accent);font-weight:600}
+#q{width:100%;padding:11px 15px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--fg);font-size:15px;margin:16px 0;outline:none}
+#q:focus{border-color:var(--accent)}
+footer{color:var(--muted);font-size:12px;text-align:center;padding:34px 0 40px;border-top:1px solid var(--line);margin-top:40px}
+</style>
+</head><body class="">
+<div class="wrap">
+<header>
+<a href="../index.html">📚 Snape 的内容站</a>
+<nav class="sub"><a href="/index.html">全部</a><a class="on" href="/dev/index.html">🧰 每日独立开发精选</a><a class="" href="/topic/index.html">✍️ 选题日报</a></nav>
+</header>
+<article><div class="meta">2027-01-01</div><h1>每日独立开发精选 · 2027-01-01</h1>
+<blockquote>
+<p>四源齐开：HN 12 + PH 10 + Reddit 10 + SMT 10。<br />
+新年第一期。今日头条：<strong>「Claude Sift Beacon Evidence」970/366</strong>、<strong>ChatGPT 桌面版在关掉训练的情况下上传本地代码</strong>、<strong>Firecrawl People Search 2.5 亿人搜索</strong>、<strong>京东要训练 10 万工程师远程操控机器人</strong>。</p>
+</blockquote>
+<h2>HN</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>标题</th>
+<th>分数/评论</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Claude Sift Beacon Evidence</td>
+<td>970 / 366</td>
+<td><a href="https://news.ycombinator.com/item?id=51130170" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=51130170</a></td>
+</tr>
+<tr>
+<td>2</td>
+<td>Tell HN: Happy New Year</td>
+<td>388 / 148</td>
+<td><a href="https://news.ycombinator.com/item?id=51130763" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=51130763</a></td>
+</tr>
+<tr>
+<td>3</td>
+<td>ChatGPT Desktop uploads local code with training and analytics off</td>
+<td>261 / 100</td>
+<td><a href="https://news.ycombinator.com/item?id=51133672" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=51133672</a></td>
+</tr>
+<tr>
+<td>4</td>
+<td>Chromium is in F-Droid</td>
+<td>173 / 55</td>
+<td><a href="https://news.ycombinator.com/item?id=51129807" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=51129807</a></td>
+</tr>
+<tr>
+<td>5</td>
+<td>Performance Prompts</td>
+<td>121 / 24</td>
+<td><a href="https://news.ycombinator.com/item?id=51131787" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=51131787</a></td>
+</tr>
+<tr>
+<td>6</td>
+<td>9,502 programming languages in one self-reproducing loop</td>
+<td>75 / 57</td>
+<td><a href="https://news.ycombinator.com/item?id=51132740" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=51132740</a></td>
+</tr>
+<tr>
+<td>7</td>
+<td>"Good Enough" Local Inference on Mac</td>
+<td>69 / 33</td>
+<td><a href="https://news.ycombinator.com/item?id=51132881" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=51132881</a></td>
+</tr>
+<tr>
+<td>8</td>
+<td>JD.com to train 100k engineers to run robots remotely</td>
+<td>47 / 41</td>
+<td><a href="https://news.ycombinator.com/item?id=51119503" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=51119503</a></td>
+</tr>
+<tr>
+<td>9</td>
+<td>Maybe We're All a Bit Liable?</td>
+<td>46 / 27</td>
+<td><a href="https://news.ycombinator.com/item?id=51132243" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=51132243</a></td>
+</tr>
+<tr>
+<td>10</td>
+<td>Home Assistant, beyond the light switch</td>
+<td>36 / 12</td>
+<td><a href="https://news.ycombinator.com/item?id=51133521" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=51133521</a></td>
+</tr>
+<tr>
+<td>11</td>
+<td>Niri 26.12 Released</td>
+<td>28 / 6</td>
+<td><a href="https://news.ycombinator.com/item?id=51133629" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=51133629</a></td>
+</tr>
+<tr>
+<td>12</td>
+<td>Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record</td>
+<td>19 / 5</td>
+<td><a href="https://news.ycombinator.com/item?id=51103500" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=51103500</a></td>
+</tr>
+</tbody>
+</table></div>
+<h2>Product Hunt（10 条）</h2>
+<ol>
+<li><strong>Outpost</strong> — 给「造软件的机器」做安全 — <a href="https://www.producthunt.com/products/outpost-7" target="_blank" rel="noopener">https://www.producthunt.com/products/outpost-7</a></li>
+<li><strong>Fumadocs Factory</strong> — 代码变了，文档别过期 — <a href="https://www.producthunt.com/products/fumadocs" target="_blank" rel="noopener">https://www.producthunt.com/products/fumadocs</a></li>
+<li><strong>Magic Middle Click</strong> — 给 Apple Magic Mouse 加中键 — <a href="https://www.producthunt.com/products/magic-middle-click" target="_blank" rel="noopener">https://www.producthunt.com/products/magic-middle-click</a></li>
+<li><strong>Anvil</strong> — 用 Claude Code / Codex / 任意 agent 训练开源模型 — <a href="https://www.producthunt.com/products/anvil-9" target="_blank" rel="noopener">https://www.producthunt.com/products/anvil-9</a></li>
+<li>🔥 <strong>Tencent Hy Hypa</strong> — coding agent harness 改造成控制机器人 — <a href="https://www.producthunt.com/products/hunyuan-a13b" target="_blank" rel="noopener">https://www.producthunt.com/products/hunyuan-a13b</a></li>
+<li><strong>Unsloth Creative Studio</strong> — 本地 AI 生成图像/视频/音频 — <a href="https://www.producthunt.com/products/unsloth" target="_blank" rel="noopener">https://www.producthunt.com/products/unsloth</a></li>
+<li>⭐ <strong>0security</strong> — 开源 AI agent：找漏洞并修漏洞 — <a href="https://www.producthunt.com/products/0security" target="_blank" rel="noopener">https://www.producthunt.com/products/0security</a></li>
+<li>🔥 <strong>Firecrawl People Search</strong> — 在 ChatGPT/Claude 里直接搜 2.5 亿+ 人 — <a href="https://www.producthunt.com/products/extract-by-firecrawl" target="_blank" rel="noopener">https://www.producthunt.com/products/extract-by-firecrawl</a></li>
+<li><strong>Stem Fission by Meta</strong> — 任意歌曲拆成 人声/鼓/贝斯/其他 — <a href="https://www.producthunt.com/products/meta" target="_blank" rel="noopener">https://www.producthunt.com/products/meta</a></li>
+<li><strong>blood-dav</strong> — 一个二进制的 WebDAV，用 Blood 写的 — <a href="https://www.producthunt.com/products/blood-dav" target="_blank" rel="noopener">https://www.producthunt.com/products/blood-dav</a></li>
+</ol>
+<h2>Reddit（r/SideProject · 10 条）</h2>
+<ol>
+<li>⭐ <strong>一个轻量 Windows app 顶掉五个：3.3TB 盘 1.4 秒扫完</strong> (60) — <a href="https://www.reddit.com/r/SideProject/comments/1yxijat/i_made_one_fast_and_lightweight_windows_app_that/" target="_blank" rel="noopener">https://www.reddit.com/r/SideProject/comments/1yxijat/i_made_one_fast_and_lightweight_windows_app_that/</a></li>
+<li>⭐ <strong>1.7MB 的开源 Postman 替代品</strong> (53) — <a href="https://www.reddit.com/r/SideProject/comments/1yy3m4k/i_built_a_17mb_opensource_alternative_to_postman/" target="_blank" rel="noopener">https://www.reddit.com/r/SideProject/comments/1yy3m4k/i_built_a_17mb_opensource_alternative_to_postman/</a></li>
+<li><strong>把相册变成「我去过哪儿」的地球仪</strong> (22) — <a href="https://www.reddit.com/r/SideProject/comments/1yxfq31/i_turned_my_photo_library_into_a_globe_of/" target="_blank" rel="noopener">https://www.reddit.com/r/SideProject/comments/1yxfq31/i_turned_my_photo_library_into_a_globe_of/</a></li>
+<li><strong>Mofu — 3MB 原生猫光标，macOS + Windows</strong> (15) — <a href="https://www.reddit.com/r/SideProject/comments/1yy4f8s/i_loved_cat_cursor_so_i_built_a_100_free_3_mb/" target="_blank" rel="noopener">https://www.reddit.com/r/SideProject/comments/1yy4f8s/i_loved_cat_cursor_so_i_built_a_100_free_3_mb/</a></li>
+<li>⭐ <strong>「大家现在狂发 app，有没有人有安全担忧？」</strong> (14) — <a href="https://www.reddit.com/r/SideProject/comments/1yxmef5/does_anyone_feels_security_concern_with_all_the/" target="_blank" rel="noopener">https://www.reddit.com/r/SideProject/comments/1yxmef5/does_anyone_feels_security_concern_with_all_the/</a></li>
+<li><strong>用数学做音乐，WASM 转视觉</strong> (13) — <a href="https://www.reddit.com/r/SideProject/comments/1yxuq9l/making_music_from_math_and_turning_it_into/" target="_blank" rel="noopener">https://www.reddit.com/r/SideProject/comments/1yxuq9l/making_music_from_math_and_turning_it_into/</a></li>
+<li>🔥 <strong>这台笔记本不用 Windows 也不用 Linux 跑 Windows 程序 —— 内核大部分是 Claude 写的</strong> (12) — <a href="https://www.reddit.com/r/SideProject/comments/1yy4q6a/this_laptop_is_opening_windows_programs_without/" target="_blank" rel="noopener">https://www.reddit.com/r/SideProject/comments/1yy4q6a/this_laptop_is_opening_windows_programs_without/</a></li>
+<li><strong>文件管理器：首周 450 stars + 7000 下载</strong> (12) — <a href="https://www.reddit.com/r/SideProject/comments/1yy31pu/i_built_a_file_explorer_that_hit_450_github_stars/" target="_blank" rel="noopener">https://www.reddit.com/r/SideProject/comments/1yy31pu/i_built_a_file_explorer_that_hit_450_github_stars/</a></li>
+<li><strong>「我和儿子在车道投篮，做了个 app 告诉你像哪个 NBA 球员」</strong> (12) — <a href="https://www.reddit.com/r/SideProject/comments/1yxth8f/my_son_and_i_were_shooting_hoops_in_our_driveway/" target="_blank" rel="noopener">https://www.reddit.com/r/SideProject/comments/1yxth8f/my_son_and_i_were_shooting_hoops_in_our_driveway/</a></li>
+<li>⭐ <strong>「翻自己旧点子比刷末日信息流强」—— 今天起这个 app 免费</strong> (10) — <a href="https://www.reddit.com/r/SideProject/comments/1yxz1cg/scrolling_your_own_old_ideas_beats_doomscrolling/" target="_blank" rel="noopener">https://www.reddit.com/r/SideProject/comments/1yxz1cg/scrolling_your_own_old_ideas_beats_doomscrolling/</a></li>
+</ol>
+<h2>#️⃣ SomebodyMakeThis（10 条）</h2>
+<ol>
+<li>🔥 <strong>「一百万人每人出 1 块钱，民主决定做什么」</strong> (10/22) — <a href="https://www.reddit.com/r/SomebodyMakeThis/comments/1ywqliu/what_if_a_million_people_each_contributed_1_and/" target="_blank" rel="noopener">https://www.reddit.com/r/SomebodyMakeThis/comments/1ywqliu/what_if_a_million_people_each_contributed_1_and/</a></li>
+<li><strong>7 个想看到被做出来的随机点子</strong> (7/5) — <a href="https://www.reddit.com/r/SomebodyMakeThis/comments/1ywtwbu/7_random_ideas_id_love_to_see_built/" target="_blank" rel="noopener">https://www.reddit.com/r/SomebodyMakeThis/comments/1ywtwbu/7_random_ideas_id_love_to_see_built/</a></li>
+<li><strong>「你会用这个吗，还是毫无意义？」</strong> (5/4) — <a href="https://www.reddit.com/r/SomebodyMakeThis/comments/1yviy8e/would_you_use_this_or_is_it_pointless/" target="_blank" rel="noopener">https://www.reddit.com/r/SomebodyMakeThis/comments/1yviy8e/would_you_use_this_or_is_it_pointless/</a></li>
+<li><strong>Software wish: Epub Bookview Editor</strong> (5/4) — <a href="https://www.reddit.com/r/SomebodyMakeThis/comments/1yst0db/software_wish_epub_bookview_editor/" target="_blank" rel="noopener">https://www.reddit.com/r/SomebodyMakeThis/comments/1yst0db/software_wish_epub_bookview_editor/</a></li>
+<li><strong>自托管开源的 Notion 替代</strong> (2/3) — <a href="https://www.reddit.com/r/SomebodyMakeThis/comments/1yx6x1x/alternative_to_notion_selfhosted_open_source/" target="_blank" rel="noopener">https://www.reddit.com/r/SomebodyMakeThis/comments/1yx6x1x/alternative_to_notion_selfhosted_open_source/</a></li>
+<li><strong>现实版 Joyful Burger + Gumball 汽水店</strong> (2/0) — <a href="https://www.reddit.com/r/SomebodyMakeThis/comments/1yvzzdq/somebody_needs_to_make_a_reallife_joyful_burger/" target="_blank" rel="noopener">https://www.reddit.com/r/SomebodyMakeThis/comments/1yvzzdq/somebody_needs_to_make_a_reallife_joyful_burger/</a></li>
+<li><strong>非营利互助社交避难所</strong> (2/1) — <a href="https://www.reddit.com/r/SomebodyMakeThis/comments/1yuonut/idea_a_peaceful_nonmonetized_social_refuge/" target="_blank" rel="noopener">https://www.reddit.com/r/SomebodyMakeThis/comments/1yuonut/idea_a_peaceful_nonmonetized_social_refuge/</a></li>
+<li><strong>「试驾一份工作」模拟器</strong> (2/1) — <a href="https://www.reddit.com/r/SomebodyMakeThis/comments/1ytubii/a_testdrive_a_job_simulator_so_people_stop/" target="_blank" rel="noopener">https://www.reddit.com/r/SomebodyMakeThis/comments/1ytubii/a_testdrive_a_job_simulator_so_people_stop/</a></li>
+<li><strong>无孩族约会 app</strong> (1/0) — <a href="https://www.reddit.com/r/SomebodyMakeThis/comments/1yxbnp1/childfree_dating_app/" target="_blank" rel="noopener">https://www.reddit.com/r/SomebodyMakeThis/comments/1yxbnp1/childfree_dating_app/</a></li>
+<li><strong>portfolio 求反馈</strong> (1/3) — <a href="https://www.reddit.com/r/SomebodyMakeThis/comments/1yx5i0m/portfolio_feedback/" target="_blank" rel="noopener">https://www.reddit.com/r/SomebodyMakeThis/comments/1yx5i0m/portfolio_feedback/</a></li>
+</ol>
+<h2>点评</h2>
+<ul>
+<li>🔴 <strong>「Claude Sift Beacon Evidence」970/366 登顶</strong> —— 跨年了这条还在第一。「Sift Beacon」这名字指向的是<strong>取证/信标类证据</strong>。这几天 Claude 那条线（删防欺诈测试 → 静默扫描设备 → 静默破坏项目 → 现在到「证据」）<strong>已经变成一场持续的信任战</strong>，而且没有降温的意思。</li>
+<li>🔴 <strong>「ChatGPT 桌面版在关掉训练和分析的情况下上传本地代码」（261/100）</strong> —— 明确说明了「关掉了还是传」。<strong>「你关的开关不等于它真关」</strong>。这跟几天前那批 Claude 帖是同一类：<strong>客户端上传行为的透明度</strong>。</li>
+<li>🔥 <strong>Firecrawl People Search（PH）— 在 ChatGPT/Claude 里直接搜 2.5 亿+ 人</strong> —— <strong>跟你的线索采集直接撞上</strong>：Firecrawl 本来就是信诺一期网页线的主 API，现在它自己出了「人物搜索」。<strong>这是竞品也是上游供应商</strong>，值得点进去看数据来源和合规口径。</li>
+<li>🔥 <strong>京东要训练 10 万工程师远程操控机器人（47/41）</strong> —— <strong>10 万人</strong>。国内大厂在铺「人远程控机器人」的规模化。跟腾讯 Hy Hypa（agent harness 控机器人）连着看：<strong>中国这边机器人 + agent 的落地路径已经和西方不一样了</strong>（西方在卷模型，这边在卷人机协同的产能）。</li>
+<li>🔥 <strong>「这台笔记本不用 Windows 不用 Linux 跑 Windows 程序 —— 内核大部分是 Claude 写的」（12）</strong> —— <strong>Claude 写内核</strong>。这是今天最有想象力的帖子。</li>
+<li>🔥 <strong>「一百万人每人 1 块钱民主决定做什么」评论涨到 22</strong> —— 跨年夜还是 SMT 第一。</li>
+<li>⭐ <strong>「大家现在狂发 app，有没有人有安全担忧？」（14）</strong> —— 跟这几天 vibe coding 不可信、ChatGPT 偷传代码是同一个池子。</li>
+<li>⭐ <strong>0security（PH）— 开源 AI agent 找漏洞并修漏洞</strong> —— 安全 agent 的产品化。跟你安全出身 + 自动化测试的交叉点。</li>
+<li>⭐ <strong>1.7MB 开源 Postman 替代（53）</strong> + <strong>3.3TB 1.4 秒的 Windows 神器（60）</strong> —— 「把臃肿工具换成一个小的」这条老路，新年第一天两条同时上榜。</li>
+<li>⭐ <strong>「翻自己旧点子比刷末日信息流强」（10）</strong> —— 一个反 doomscrolling 的 app，免费了。</li>
+<li><strong>「Good Enough」Mac 本地推理（69）</strong>、<strong>9502 种编程语言的自复制循环（75）</strong>、<strong>用 iPhone 摄像头从黑胶唱片还原声音（19）</strong>、<strong>Chromium 上 F-Droid（173）</strong>。</li>
+</ul><div class="pager"><a class="l" href="2026-12-31.html">← 2026-12-31</a></div></article>
+<footer>自动生成 · 2027-01-01</footer>
+</div>
+</body></html>
