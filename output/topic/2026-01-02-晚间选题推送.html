@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>0102 晚间选题推送</title>
+<meta name="color-scheme" content="light dark">
+<style>
+:root{--bg:#fafaf9;--fg:#1c1917;--muted:#78716c;--line:#e7e5e4;--card:#fff;--accent:#2563eb;--accent-soft:#eff6ff}
+@media(prefers-color-scheme:dark){:root{--bg:#0c0a09;--fg:#e7e5e4;--muted:#a8a29e;--line:#292524;--card:#1c1917;--accent:#60a5fa;--accent-soft:#172554}}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--fg);font:16px/1.75 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;-webkit-text-size-adjust:100%}
+.wrap{max-width:760px;margin:0 auto;padding:0 18px}
+header{padding:22px 0 14px;border-bottom:1px solid var(--line);margin-bottom:26px}
+header a{color:var(--fg);text-decoration:none;font-weight:700;font-size:18px;letter-spacing:-.01em}
+nav.sub{margin-top:8px;display:flex;gap:14px;flex-wrap:wrap;font-size:13px}
+nav.sub a{color:var(--muted);text-decoration:none;padding:3px 9px;border-radius:999px}
+nav.sub a.on{background:var(--accent-soft);color:var(--accent);font-weight:600}
+article{padding-bottom:60px}
+article h1{font-size:26px;line-height:1.35;margin:6px 0 4px;letter-spacing:-.02em}
+.meta{color:var(--muted);font-size:13px;margin-bottom:24px}
+article h2{font-size:19px;margin:34px 0 14px;padding-bottom:8px;border-bottom:1px solid var(--line);letter-spacing:-.01em}
+article h3{font-size:16px;margin:24px 0 10px}
+article p{margin:12px 0}
+article a{color:var(--accent);text-decoration:none;word-break:break-all}
+article a:hover{text-decoration:underline}
+article ul,article ol{margin:12px 0 12px 22px}
+article li{margin:6px 0}
+article blockquote{border-left:3px solid var(--accent);background:var(--card);padding:10px 14px;margin:16px 0;color:var(--muted);font-size:14px;border-radius:0 6px 6px 0}
+article code{background:var(--card);border:1px solid var(--line);padding:1px 5px;border-radius:4px;font-size:13px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+article pre{background:var(--card);border:1px solid var(--line);padding:14px;border-radius:8px;overflow-x:auto;margin:16px 0;font-size:13px}
+article pre code{border:0;padding:0;background:none}
+.tw{overflow-x:auto;margin:16px 0;-webkit-overflow-scrolling:touch}
+article table{border-collapse:collapse;width:100%;font-size:14px;min-width:420px}
+article th,article td{border:1px solid var(--line);padding:8px 11px;text-align:left;vertical-align:top}
+article th{background:var(--card);font-weight:600}
+article hr{border:0;border-top:1px solid var(--line);margin:28px 0}
+article img{max-width:100%;height:auto;border-radius:8px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin:36px 0 0;padding-top:20px;border-top:1px solid var(--line);font-size:14px}
+.pager a{color:var(--accent);text-decoration:none;max-width:48%}
+.pager .r{text-align:right;margin-left:auto}
+.card{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:15px 17px;margin:11px 0;text-decoration:none;color:var(--fg);transition:.15s}
+.card:hover{border-color:var(--accent);transform:translateY(-1px)}
+.card .d{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.card .t{font-weight:600;margin:5px 0 3px;font-size:15px;line-height:1.5}
+.card .p{font-size:13px;color:var(--muted);line-height:1.6;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.hub h1{font-size:24px;margin-bottom:8px}
+.hubgrid{display:grid;gap:14px;margin:22px 0}
+.hubcard{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;text-decoration:none;color:var(--fg);display:block;transition:.15s}
+.hubcard:hover{border-color:var(--accent)}
+.hubcard .ic{font-size:24px}
+.hubcard .n{font-weight:700;margin:9px 0 5px;font-size:17px}
+.hubcard .s{color:var(--muted);font-size:13px;line-height:1.6}
+.hubcard .c{margin-top:11px;font-size:12px;color:var(--accent);font-weight:600}
+#q{width:100%;padding:11px 15px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--fg);font-size:15px;margin:16px 0;outline:none}
+#q:focus{border-color:var(--accent)}
+footer{color:var(--muted);font-size:12px;text-align:center;padding:34px 0 40px;border-top:1px solid var(--line);margin-top:40px}
+</style>
+</head><body class="">
+<div class="wrap">
+<header>
+<a href="../index.html">📚 Snape 的内容站</a>
+<nav class="sub"><a href="/index.html">全部</a><a class="" href="/dev/index.html">🧰 每日独立开发精选</a><a class="on" href="/topic/index.html">✍️ 选题日报</a></nav>
+</header>
+<article><div class="meta">2026-01-02</div><h1>0102 晚间选题推送</h1>
+<blockquote>
+<p>生成时间：2027-01-02 22:00 (Asia/Shanghai)<br />
+执行模式：<strong>晚间精选</strong>（素材 = 01-02 会话素材包，1368 B，22:00 生成）<br />
+审核标准：热度 30% + 独特角度 40% + 国内关注 30%<br />
+依据：承接 0102 上午推送；库存 <code>01-待深化选题</code> 49 条（冻结中）</p>
+</blockquote>
+<hr />
+<h2>一、22:00 实核</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>项</th>
+<th>事实</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>07-会话素材/每日素材包/2027-01-02.md</code></td>
+<td><strong>已生成 · 1368 B（昨 1310 B）· 扫描 3 个会话 · 可写候选 1 · 低分 2 · 私人排除 0</strong></td>
+</tr>
+<tr>
+<td>唯一可写候选</td>
+<td><code>[dsh] BusinessContent</code> ·「每日独立开发精选发 X」· 16:42–16:10 · <strong>分 6</strong> · <strong>原话 0 条</strong></td>
+</tr>
+<tr>
+<td>信号</td>
+<td>踩坑/排障：<strong>失败、修好、修复</strong></td>
+</tr>
+<tr>
+<td>低分 2 条</td>
+<td>① 昨晚 22:00 选题 cron（分 2，只是汇报）② <code>[dsh] Oren</code> 架构评审（分 2，只读报告）</td>
+</tr>
+<tr>
+<td>素材连续有料</td>
+<td>12-29：7 → 12-30：0 → 12-31：0 → 01-01：1（6 分）→ <strong>01-02：1（6 分，连续第 2 天有料）</strong></td>
+</tr>
+<tr>
+<td>今日（01-02）全工作区改动</td>
+<td><strong>3 个文件</strong>（0102 上午推送、01-02 素材包、raw json）— <strong>内容成品 0 改动</strong></td>
+</tr>
+<tr>
+<td>今日新稿</td>
+<td><strong>0 篇</strong></td>
+</tr>
+<tr>
+<td><code>小红书/草稿/</code> 最新</td>
+<td><code>2026-12-29-只服务一家公司.md</code>（12/29 22:01），<strong>已 4 天无新稿</strong></td>
+</tr>
+<tr>
+<td><code>公众号/待发布/</code> 最新</td>
+<td><code>0925-AI入侵澳医保.md</code>，第 <strong>99 天</strong></td>
+</tr>
+<tr>
+<td><code>covers/</code></td>
+<td>仍只有 <code>2026-12-16-sigkill.png</code> + html，<strong>缺 9 张</strong></td>
+</tr>
+<tr>
+<td><code>02-创作中选题</code></td>
+<td>空（0101 晚间那条新料<strong>仍未落卡片</strong>，0102 上午又报了 1 次）</td>
+</tr>
+<tr>
+<td>草稿未发</td>
+<td><strong>10 篇</strong>（12-16/17/18/19/21/22/23/24/28/29）</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>未发天数（截至 01-02 晚间）</strong>：12-16 → <strong>17 天</strong>｜12-17 → 16｜12-18 → 15｜12-19 → 14｜12-21 → 12｜12-22 → 11｜12-23 → 10｜12-24 → 9｜12-28 → 5｜12-29 → 4</p>
+<hr />
+<h2>二、🎯 今晚首推：这条素材自己把「反转」又演了一遍</h2>
+<p><strong>今天的素材不是新故事，是昨天那个故事的第二次翻车 —— 而且更狠。</strong></p>
+<p>昨天的结论是：<code>x-pending.json</code> 写错，把重试变成「永远重发第一条」，修好后 17:12 全完。<br />
+今天同一条流水线<strong>又断了一次</strong>，这次断在<strong>新位置</strong>：</p>
+<ul>
+<li>10:30 首轮撞 <strong>226 限流</strong>，11:00–15:30 反复 226 + 6 秒级重试</li>
+<li>12:31 发出 <strong>2 条</strong> → 15:32–15:43 发到 <strong>5 条</strong> → 15:59 发出第 <strong>6 条</strong></li>
+<li>脚本原排 <strong>10 条</strong>，实发只有 <strong>6 条</strong></li>
+<li>缺口：<strong>Product Hunt 7–9</strong> 和<strong>整个 SomebodyMakeThis（10 条）</strong>没进推文</li>
+<li>原因：<strong>续发时重新排版，尾部 block 被截掉</strong></li>
+<li>最刺的一点：<strong>脚本写了 <code>ok: true</code></strong>，<code>x-posted.json</code> 按 6 条记录，<code>x-pending.json</code> 清空</li>
+<li>首条：<a href="https://x.com/SillyK8/status/2139218055322591507" target="_blank" rel="noopener">https://x.com/SillyK8/status/2139218055322591507</a></li>
+</ul>
+<h3>角度（这条的全部价值）</h3>
+<blockquote>
+<p><strong>「发完了」和「发全了」是两件事。脚本告诉你它成功了，内容少了 4 段。</strong></p>
+</blockquote>
+<p>昨天是「以为限流，其实本地状态错」；今天是「以为发了 10 条，其实发了 6 条还报 ok」。<br />
+<strong>同一个模块，两天里两次「成功」都是假的。</strong></p>
+<p><strong>备选标题（小红书）</strong></p>
+<ol>
+<li>脚本说 ok，其实只发了 6 条 —— 中间 4 段掉了</li>
+<li>昨天断点是假的，今天的「发完了」也是假的</li>
+<li>尾部 block 被截掉，却写了 <code>ok: true</code></li>
+</ol>
+<p>⚠️ <strong>你的原话 0 条</strong> —— 要么接受纯技术复盘语气（我不编第一人称细节），要么补一句「我是怎么发现只发了 6 条」进开头钩子。</p>
+<hr />
+<h2>三、一个可以直接成立的选题结构（两条合一篇）</h2>
+<p>昨天 + 今天 = 一条更硬的稿子：</p>
+<p><strong>「我的发帖脚本连续两天骗我说成功了」</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>天</th>
+<th>假象</th>
+<th>真相</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>01-01</td>
+<td>报 <code>Status is a duplicate (187)</code>，看着像平台在拒</td>
+<td><code>x-pending.json</code> 被写成 <code>ids: []</code>，每轮重试都在重发第 1 条</td>
+</tr>
+<tr>
+<td>01-02</td>
+<td>脚本 <code>ok: true</code>，线程 6 条发完</td>
+<td>续发重新排版，尾部 block 被截，PH 7–9 + 整个 SMT 蒸发</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>共同点</strong>：成功信号（<code>ok: true</code> / 「已发完」）来自脚本自己的记账，<strong>不是来自平台返回</strong>。<br />
+<strong>落点</strong>：断点续发的状态机，最难的不是重试，是<strong>「我到底发到哪了」这个事实由谁认定</strong>。</p>
+<p>这条比单写任何一天都强 —— 而且素材是现成的，不需要新料。</p>
+<hr />
+<h2>四、五件待你点头（都是 3 分钟）</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>动作</th>
+<th>回什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><strong>写这条</strong>（01-01+01-02 合并，「连续两天骗我说成功」，素材最硬）</td>
+<td>回「写 7」→ 起小红书 + Twitter + 公众号三平台稿</td>
+</tr>
+<tr>
+<td>2</td>
+<td><strong>发 12-16</strong>（封面现成，第 17 天，零成本，今天打开手机就能发）</td>
+<td>回「发 12-16」→ 贴可复制标题+正文</td>
+</tr>
+<tr>
+<td>3</td>
+<td>补 9 张封面（模板 <code>covers/2026-12-16-sigkill.html</code> 现成）</td>
+<td>回「补封面」→ 10 篇全部具备发布条件</td>
+</tr>
+<tr>
+<td>4</td>
+<td>发 12-29 新稿（只缺 1 张封面）</td>
+<td>回「补封面 1229」→ 生成 png</td>
+</tr>
+<tr>
+<td>5</td>
+<td>公众号 <strong>99 天</strong>：推 <code>0925-AI入侵澳医保.md</code></td>
+<td>回「推公众号」→ 走 wechat-publisher</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2>五、不动的后果（只讲事实）</h2>
+<ul>
+<li>草稿 <strong>10 篇</strong>未发，<strong>连续 57 天「有稿无发」</strong>，<code>公众号/待发布/</code> <strong>99 天</strong>。</li>
+<li><strong>素材连续第 2 天有料</strong>（01-01 分 6、01-02 分 6），但 <code>02-创作中选题</code> <strong>仍是空的</strong> —— 连续两天的新料，一条都没进生产线。</li>
+<li>今天全工作区只动了 3 个文件，全是推送和素材包本身 —— <strong>内容成品 0 改动</strong>；今天新稿 0 篇。</li>
+<li>12-16 那篇封面现成，已经躺了 <strong>17 天</strong>。</li>
+<li><strong>同一个脚本模块，两天两次「报成功」但实际出错</strong>：昨天 9/10，今天 6/10。这不是偶发，是这条流水线的记账不可信 —— 而这个恰好是最好的选题。</li>
+</ul>
+<hr />
+<h2>六、一句话</h2>
+<p><strong>素材这两天连着给料（两次都是「假成功」），料比稿多，稿比发布多。今天最省力的仍是打开 12-16，复制，粘贴，发出去。</strong></p>
+<hr />
+<p><em>0102 晚间 · 22:00 · 素材 1 条候选（分 6，连续第 2 天有料）· 新稿 0 · 草稿 10 未发 · 公众号 99 天 · 推送第 57 天</em></p><div class="pager"><a class="l" href="2026-01-02-上午选题推送.html">← 2026-01-02 上午选题推送</a><a class="r" href="2026-02-12-今日AI热点.html">2026-02-12 今日AI热点 →</a></div></article>
+<footer>自动生成 · 2027-01-02</footer>
+</div>
+</body></html>
